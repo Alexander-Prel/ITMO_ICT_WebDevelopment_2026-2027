@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        <link rel="canonical" href="https://alexander-prel.github.io/ITMO_ICT_WebDevelopment_2026-2027/lr2/report.html">
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>Отчёт - Веб-программирование · Прель Александр · К3441</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="../index.html">Веб-программирование · Прель Александр · К3441</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="../index.html" class="nav-link">Главная</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Лабораторная работа 1</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../lr1/index.html" class="dropdown-item">Обзор</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/report.html" class="dropdown-item">Отчёт</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/guide.html" class="dropdown-item">Запуск</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/evidence.html" class="dropdown-item">Проверка</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/source.html" class="dropdown-item">Код</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Лабораторная работа 2</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="index.html" class="dropdown-item">Обзор</a>
+</li>
+                                    
+<li>
+    <a href="report.html" class="dropdown-item active" aria-current="page">Отчёт</a>
+</li>
+                                    
+<li>
+    <a href="guide.html" class="dropdown-item">Запуск</a>
+</li>
+                                    
+<li>
+    <a href="practices.html" class="dropdown-item">Практики</a>
+</li>
+                                    
+<li>
+    <a href="evidence.html" class="dropdown-item">Проверка</a>
+</li>
+                                    
+<li>
+    <a href="source.html" class="dropdown-item">Код</a>
+</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="index.html" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="guide.html" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#no2" class="nav-link">Отчёт по лабораторной работе №2</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#_1" class="nav-link">Цель и требования</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_2" class="nav-link">Среда</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_3" class="nav-link">Соответствие варианту</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_4" class="nav-link">Модель данных</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_5" class="nav-link">Архитектура и обработка запросов</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_6" class="nav-link">Роли</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_7" class="nav-link">Интерфейсы</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#browser" class="nav-link">Проверка в браузере {#browser}</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_12" class="nav-link">Запуск, хранение и сдача</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="no2">Отчёт по лабораторной работе №2</h1>
+<p><strong>Дисциплина:</strong> Web-программирование. <strong>Студент:</strong> Прель Александр. <strong>Группа:</strong> К3441.</p>
+<p><strong>Тема:</strong> простой сайт на Django. <strong>Вариант 1:</strong> список отелей и бронирование номеров.</p>
+<h2 id="_1">Цель и требования</h2>
+<p>Цель — реализовать web-сервис с моделями, формами, шаблонами, авторизацией и реляционной базой данных. Основание: <a href="https://rendex85.github.io/ITMO_ICT_WebDevelopment_Docs/lab2/assignment/">официальное задание ЛР2</a>, <a href="https://rendex85.github.io/ITMO_ICT_WebDevelopment_Docs/lab2/practice1/">практика 2.1</a>, <a href="https://rendex85.github.io/ITMO_ICT_WebDevelopment_Docs/lab2/practice2/">практика 2.2</a>, <a href="https://rendex85.github.io/ITMO_ICT_WebDevelopment_Docs/lab2/practice3/">практика 2.3</a>.</p>
+<p>Вариант выбран студентом. Назначение варианта преподавателем пока не подтверждено.</p>
+<h2 id="_2">Среда</h2>
+<table>
+<thead>
+<tr>
+<th>Компонент</th>
+<th>Использовано</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Python</td>
+<td>3.9.6, отдельное окружение <code>.venv-lr2</code></td>
+</tr>
+<tr>
+<td>Django</td>
+<td>3.2.25, согласно требованию «Django 3»</td>
+</tr>
+<tr>
+<td>Шаблоны сайта</td>
+<td>Jinja2 3.1.6</td>
+</tr>
+<tr>
+<td>Шаблоны Admin</td>
+<td>Штатный Django Template Language</td>
+</tr>
+<tr>
+<td>СУБД</td>
+<td>PostgreSQL 16.14, поддержка ICU для поиска кириллицы</td>
+</tr>
+<tr>
+<td>Драйвер</td>
+<td>psycopg2-binary 2.9.11</td>
+</tr>
+<tr>
+<td>Документация</td>
+<td>MkDocs 1.6.1 в отдельном окружении <code>.venv</code></td>
+</tr>
+<tr>
+<td>Адрес сайта</td>
+<td><code>127.0.0.1:9020</code></td>
+</tr>
+<tr>
+<td>Адрес БД</td>
+<td><code>127.0.0.1:55432</code>, база <code>prel_lr2</code></td>
+</tr>
+</tbody>
+</table>
+<p>Django 3.2 больше не поддерживается: <a href="https://docs.djangoproject.com/en/3.2/releases/3.2.25/">официальная страница версии</a>. Проект подготовлен как локальная учебная работа, с <code>DEBUG=True</code>, демонстрационными аккаунтами и запуском только на loopback-адресе. Для публичного сервиса потребуется обновление платформы и настройка эксплуатации.</p>
+<h2 id="_3">Соответствие варианту</h2>
+<table>
+<thead>
+<tr>
+<th>Требование</th>
+<th>Реализация</th>
+<th>Проверка</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Название, владелец, адрес, описание отеля</td>
+<td><code>Hotel</code>, карточка номера</td>
+<td>Каталог/карточка в браузере</td>
+</tr>
+<tr>
+<td>Тип, цена, вместимость, удобства номера</td>
+<td><code>Room</code>, <code>Amenity</code>, связь M:N</td>
+<td>Карточка и фильтры</td>
+</tr>
+<tr>
+<td>Регистрация</td>
+<td><code>RegistrationForm</code>, <code>UserCreationForm</code>, вход по сессии</td>
+<td>Хеш пароля; нельзя присвоить себе роль staff</td>
+</tr>
+<tr>
+<td>Просмотр и резервирование</td>
+<td>Каталог, детальная страница, <code>BookingForm</code></td>
+<td>Бронь создаётся в PostgreSQL</td>
+</tr>
+<tr>
+<td>Изменение/удаление своих броней</td>
+<td>Страницы личного кабинета, ограничение по <code>request.user</code></td>
+<td>Собственная бронь меняется; чужая возвращает 404</td>
+</tr>
+<tr>
+<td>Отзывы</td>
+<td><code>Review</code>: номер, автор, даты, текст, оценка 1–10</td>
+<td>Некорректные даты/оценки отвергаются</td>
+</tr>
+<tr>
+<td>Заселение/выселение через Admin</td>
+<td><code>BookingAdmin</code>, изменение состояния</td>
+<td>Автоматический тест POST и сценарий в браузере</td>
+</tr>
+<tr>
+<td>Таблица постояльцев за месяц</td>
+<td><code>/hotels/staff/guests/</code></td>
+<td>Фактические периоды за последние 30 суток</td>
+</tr>
+<tr>
+<td>Разные возможности ролей на сайте</td>
+<td>Управление и отчёт доступны staff, ссылки скрыты у гостей</td>
+<td>Проверка HTML и прямых запросов</td>
+</tr>
+<tr>
+<td>Оформление</td>
+<td>Собственный CSS, карточки, формы, таблицы, сообщения</td>
+<td>Визуальная проверка в браузере</td>
+</tr>
+<tr>
+<td>Поиск/фильтры/пагинация</td>
+<td>Каталог, свои брони, управление, отчёт; практики</td>
+<td>Сохранение фильтров при переходе страниц</td>
+</tr>
+<tr>
+<td>Практики 2.1–2.3</td>
+<td>Отдельное приложение <code>project_first_app</code></td>
+<td><a href="practices.html">Отчёт по практикам</a></td>
+</tr>
+<tr>
+<td>MkDocs</td>
+<td>Этот сайт документации</td>
+<td>Строгая сборка <code>mkdocs build --strict</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="_4">Модель данных</h2>
+<pre><code class="language-text">Hotel 1 ── N Room N ── M Amenity
+              │
+              ├── 1 ── N Booking N ── 1 User
+              └── 1 ── N Review  N ── 1 User
+
+User 1 ── N Ownership N ── 1 Car
+User 1 ── N DriverLicense
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Модель</th>
+<th>Основные поля и назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>User</code></td>
+<td>Наследник AbstractUser; имя, фамилия, логин, хеш пароля, роли; дополнительные поля практики</td>
+</tr>
+<tr>
+<td><code>Hotel</code></td>
+<td>name, owner_name, city, address, description</td>
+</tr>
+<tr>
+<td><code>Room</code></td>
+<td>hotel, number, room_type, price, capacity, description, amenities</td>
+</tr>
+<tr>
+<td><code>Amenity</code></td>
+<td>Уникальное название удобства</td>
+</tr>
+<tr>
+<td><code>Booking</code></td>
+<td>user, room, check_in, check_out, guests, status, price_per_night, фактическое время заселения/выселения</td>
+</tr>
+<tr>
+<td><code>Review</code></td>
+<td>user, room, stay_start, stay_end, rating, text, время публикации</td>
+</tr>
+</tbody>
+</table>
+<p>Номер комнаты уникален внутри отеля. В базе есть ограничения положительной цены/вместимости, корректного порядка дат и рейтинга 1–10. Денежные поля используют DecimalField. Бронь ссылается на пользователя и номер через <code>PROTECT</code>, чтобы удаление связанных объектов не уничтожило историю проживания.</p>
+<p>Дата выезда не входит в занятый интервал: <code>[check_in, check_out)</code>. Это допускает новый заезд в день предыдущего выезда. При записи брони блокируется строка номера в транзакции; повторная проверка пересечения защищает от двух одновременных заявок через приложение. Прямые SQL-записи и <code>bulk_create</code> не используют эту бизнес-валидацию, поэтому для обычных операций применяется <code>save()</code> и формы. Исторические фикстуры используют контролируемое обновление фактических дат только в команде подготовки демо-данных.</p>
+<h2 id="_5">Архитектура и обработка запросов</h2>
+<p><code>django_project_prel</code> содержит общие настройки и маршрутизацию. <code>hotels</code> реализует вариант. <code>project_first_app</code> реализует практики и общую модель пользователя.</p>
+<p>Для GET-запроса представление получает записи через ORM, применяет условия, передаёт страницу данных в Jinja2 и возвращает HTML. Для POST-запроса Django проверяет CSRF, представление проверяет роль и владельца объекта, форма проверяет значения, модель — правила связанных данных. После успешного сохранения выполняется перенаправление, чтобы обновление страницы не повторяло операцию.</p>
+<p>Каталог показывает по 6 номеров; отзывы — по 5; свои брони — по 6; административные таблицы — по 10 строк. Параметры поиска сохраняются в ссылках пагинации. Для русскоязычного поиска используется <code>Lower(Collate(..., 'und-x-icu'))</code>; это устраняет зависимость сравнения букв от системной локали C. <code>select_related</code> и <code>prefetch_related</code> уменьшают число запросов к связанным данным.</p>
+<h2 id="_6">Роли</h2>
+<table>
+<thead>
+<tr>
+<th>Действие</th>
+<th>Без входа</th>
+<th>Пользователь</th>
+<th>Администратор</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Каталог и отзывы</td>
+<td>Да</td>
+<td>Да</td>
+<td>Да</td>
+</tr>
+<tr>
+<td>Создать бронь/отзыв</td>
+<td>Переход ко входу</td>
+<td>Да</td>
+<td>Да</td>
+</tr>
+<tr>
+<td>Изменить/удалить бронь</td>
+<td>Нет</td>
+<td>Только свою до заселения</td>
+<td>Свою в личном кабинете; общие записи через Admin</td>
+</tr>
+<tr>
+<td>Управление заселениями на сайте</td>
+<td>Нет</td>
+<td>403</td>
+<td>Да</td>
+</tr>
+<tr>
+<td>Отчёт о постояльцах</td>
+<td>Нет</td>
+<td>403</td>
+<td>Да</td>
+</tr>
+<tr>
+<td>Практики с паспортными полями</td>
+<td>Нет</td>
+<td>403</td>
+<td>Да</td>
+</tr>
+<tr>
+<td>Django Admin</td>
+<td>Нет</td>
+<td>Нет</td>
+<td>Да, с правами Django; демо-admin — superuser</td>
+</tr>
+</tbody>
+</table>
+<p>Пользователь не выбирает автора отзыва/владельца брони: они устанавливаются из сессии. Поля роли и состояния исключены из пользовательских форм. Все изменяющие действия сайта отправляются POST-запросами. Текст отзывов экранируется шаблонизатором.</p>
+<h2 id="_7">Интерфейсы</h2>
+<h3 id="_8">Каталог <code>/</code></h3>
+<p>Фильтры: название/город/описание, отель, тип, число гостей, максимальная цена, удобство, даты свободного проживания. При ошибке фильтра отображается пояснение. Карточка показывает цену, вместимость, удобства и среднюю оценку отзывов. Отсутствие оценки не считается нулевой оценкой.</p>
+<p><img alt="Каталог отелей" src="images/catalog.jpg" /></p>
+<h3 id="hotelsroomsid">Номер <code>/hotels/rooms/&lt;id&gt;/</code></h3>
+<p>Описание отеля и номера, адрес, владелец, цена, вместимость, удобства, средняя оценка, список отзывов. Кнопки ведут к выбору дат и написанию отзыва.</p>
+<p><img alt="Карточка номера" src="images/room.jpg" /></p>
+<h3 id="_9">Регистрация и вход</h3>
+<p><code>/accounts/register/</code> запрашивает логин, имя, фамилию, необязательный email и пароль с повторением. <code>/accounts/login/</code> выполняет вход. Выход — POST на <code>/accounts/logout/</code>. После регистрации роль обычная, паспортные данные не запрашиваются.</p>
+<h3 id="_10">Бронирования</h3>
+<p><code>/hotels/rooms/&lt;id&gt;/book/</code> — даты и число гостей. <code>/hotels/my-bookings/</code> — список своих броней, статус, даты, число ночей и итоговая стоимость. <code>/hotels/bookings/&lt;id&gt;/edit/</code> — изменение; <code>/hotels/bookings/&lt;id&gt;/delete/</code> — подтверждение удаления. GET на страницу удаления ничего не удаляет.</p>
+<p><img alt="Личный кабинет после изменения брони" src="images/bookings.jpg" /></p>
+<h3 id="_11">Отзыв</h3>
+<p><code>/hotels/rooms/&lt;id&gt;/review/</code> — период завершившегося проживания, рейтинг и текст. Автор сохраняется автоматически. Даты не должны описывать будущее или нулевой интервал. Подтверждение факта проживания отдельной бронью не входит в выбранную реализацию.</p>
+<h3 id="django-admin">Управление и Django Admin</h3>
+<p><code>/hotels/staff/bookings/</code> показывает все брони с поиском по гостю, фильтрами отеля/состояния и кнопками заселения/выселения. Разрешён порядок <code>booked → checked_in → checked_out</code>. Заселение возможно, когда <code>check_in ≤ сегодня &lt; check_out</code>. После заселения условия брони сохраняются неизменными. Удаление в Admin отключено для сохранения истории; пользователь удаляет ещё не использованную бронь через свой кабинет.</p>
+<p><img alt="Управление в клиентском интерфейсе" src="images/staff.jpg" /></p>
+<p><code>/admin/</code> предоставляет CRUD отелей, номеров, удобств и отзывов; работу с пользователями, владениями и удостоверениями; создание и изменение броней. При изменении статуса проставляется фактическое время.</p>
+<p><img alt="Выселение в Django Admin" src="images/admin.jpg" /></p>
+<h3 id="hotelsstaffguests">Постояльцы <code>/hotels/staff/guests/</code></h3>
+<p>«Последний месяц» определён как скользящие 30 суток до текущего момента. В таблицу входят проживания с <code>checked_in_at ≤ сейчас</code> и незавершённым выселением либо <code>checked_out_at ≥ начало окна</code>. Будущие брони не входят. Есть фильтр по отелю, поиск по гостю и пагинация. Выводятся основной зарегистрированный гость, число людей в его брони и фактические даты; отдельные паспортные анкеты спутников не ведутся.</p>
+<p><img alt="Отчёт о постояльцах" src="images/guests.jpg" /></p>
+<h2 id="browser">Проверка в браузере {#browser}</h2>
+<p>22.11.2026 в локальном браузере выполнен сценарий:</p>
+<ol>
+<li>Открыт каталог с 9 номерами и двумя страницами.</li>
+<li>Выполнен вход как <code>student</code>, открыта карточка «Дом на холме», №101.</li>
+<li>Создана бронь №6 на 22–23 ноября, 2 гостя: 3900 ₽.</li>
+<li>Выезд изменён на 24 ноября: стоимость пересчитана до 7800 ₽.</li>
+<li>Выполнен выход и вход как <code>admin</code>; появились дополнительные разделы.</li>
+<li>Бронь №6 заселена из обычного интерфейса. Гость появился в отчёте за месяц.</li>
+<li>Через Django Admin состояние изменено на «Выселен», сохранено фактическое время.</li>
+<li>Открыты список автовладельцев и карточка с тремя автомобилями и дополнительными полями.</li>
+</ol>
+<p>Снимки выше сделаны в ходе этого сценария. Отдельные серверные проверки покрывают удаление брони и автомобиля, регистрацию, отзывы, CSRF, неверные даты, права доступа и параллельные заявки. <a href="evidence.html">Полный протокол</a>.</p>
+<h2 id="_12">Запуск, хранение и сдача</h2>
+<p>Команды приведены в <a href="guide.html">кратком руководстве</a>. <code>tools/lr2.py setup</code> создаёт отдельный кластер PostgreSQL в <code>.local/lr2/postgres</code>, генерирует локальные секреты, применяет миграции и создаёт фиктивные демонстрационные данные. Кластер не использует системные базы на порту 5432. <code>.local/</code>, окружения и сгенерированные служебные файлы исключены из Git.</p>
+<p>Код находится в требуемой папке <code>students/K3441/laboratory_works/Prel_Alexander/laboratory_work_2/</code>. Скрипты управления и MkDocs лежат в каталоге этой работы. При переносе нужно сохранить всю структуру; бинарную папку PostgreSQL и виртуальные окружения переносить не требуется — их создаёт подготовка окружения.</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

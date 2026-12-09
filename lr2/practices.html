@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        <link rel="canonical" href="https://alexander-prel.github.io/ITMO_ICT_WebDevelopment_2026-2027/lr2/practices.html">
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>Практики - Веб-программирование · Прель Александр · К3441</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="../index.html">Веб-программирование · Прель Александр · К3441</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="../index.html" class="nav-link">Главная</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Лабораторная работа 1</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../lr1/index.html" class="dropdown-item">Обзор</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/report.html" class="dropdown-item">Отчёт</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/guide.html" class="dropdown-item">Запуск</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/evidence.html" class="dropdown-item">Проверка</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/source.html" class="dropdown-item">Код</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Лабораторная работа 2</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="index.html" class="dropdown-item">Обзор</a>
+</li>
+                                    
+<li>
+    <a href="report.html" class="dropdown-item">Отчёт</a>
+</li>
+                                    
+<li>
+    <a href="guide.html" class="dropdown-item">Запуск</a>
+</li>
+                                    
+<li>
+    <a href="practices.html" class="dropdown-item active" aria-current="page">Практики</a>
+</li>
+                                    
+<li>
+    <a href="evidence.html" class="dropdown-item">Проверка</a>
+</li>
+                                    
+<li>
+    <a href="source.html" class="dropdown-item">Код</a>
+</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="guide.html" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="evidence.html" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#2123" class="nav-link">Практики 2.1–2.3</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#21-admin-url" class="nav-link">2.1. Проект, модели, Admin, представления, URL</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#22-mn-fbv-cbv" class="nav-link">2.2. M:N, FBV, CBV, формы</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#23" class="nav-link">2.3. Собственный пользователь</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_1" class="nav-link">Как показать</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="2123">Практики 2.1–2.3</h1>
+<p><strong>Прель Александр · К3441.</strong> Код: <code>laboratory_work_2/project_first_app/</code>.</p>
+<h2 id="21-admin-url">2.1. Проект, модели, Admin, представления, URL</h2>
+<p>Создан проект <code>django_project_prel</code> и приложение <code>project_first_app</code>. Зарегистрированы модели <code>User</code>, <code>Car</code>, <code>Ownership</code>, <code>DriverLicense</code>; начальная миграция применена к PostgreSQL. Собственный пользователь предусмотрен с первой миграции, чтобы результат практики 2.3 не требовал замены уже созданной таблицы пользователей.</p>
+<table>
+<thead>
+<tr>
+<th>Сущность исходного задания</th>
+<th>Реализация</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Автовладелец</td>
+<td><code>User</code>: имя, фамилия, дата рождения, признак <code>is_car_owner</code></td>
+</tr>
+<tr>
+<td>Автомобиль</td>
+<td><code>Car</code>: госномер, марка, модель, цвет</td>
+</tr>
+<tr>
+<td>Владение</td>
+<td><code>Ownership</code>: владелец, автомобиль, начало и конец владения</td>
+</tr>
+<tr>
+<td>Водительское удостоверение</td>
+<td><code>DriverLicense</code>: владелец, номер, категория, дата выдачи</td>
+</tr>
+</tbody>
+</table>
+<p>Дата рождения хранится как DateField, без ненужного времени суток. Начало/конец владения и выдача удостоверения используют DateTimeField. Имена и фамилии наследуются от стандартного AbstractUser.</p>
+<p><code>seed_demo</code> создаёт суперпользователя и отправляет запросы в реальные формы Django Admin через Django Client: <strong>3 владельца и 4 автомобиля</strong>. Каждому из первых двух владельцев назначены <strong>3 автомобиля</strong>. Две общие машины переходят от первого владельца ко второму в один момент — 01.01.2022 12:00 по Москве. Полуоткрытые интервалы не пересекаются. Все шесть связей также созданы через форму Admin.</p>
+<p>Это воспроизводимое заполнение через контроллеры и формы; оно не выдается за ручной ввод. Во время проверки в браузере открыты Admin, список владельцев и карточка первого демонстрационного владельца.</p>
+<p>Функция <code>owner_detail(request, owner_id)</code> извлекает владельца по идентификатору или возвращает 404. Шаблон <strong><code>templates/owner.html</code></strong> наследует детальную страницу на Jinja2. Доступны <code>/practice/owner/&lt;id&gt;/</code> и совместимый маршрут <code>/owner/&lt;id&gt;/</code>. Идентификаторы генерируются базой и не обязаны начинаться с 1; нужный адрес удобно открыть из списка владельцев.</p>
+<p><img alt="Карточка автовладельца" src="images/owner.jpg" /></p>
+<h2 id="22-mn-fbv-cbv">2.2. M:N, FBV, CBV, формы</h2>
+<p>Связь <code>Car.owners = ManyToManyField(User, through='Ownership')</code> хранит дополнительные даты в промежуточной модели. <code>Ownership.clean()</code> отклоняет обратный порядок дат и пересечение периодов одной машины. В <code>save()</code> используется транзакционная блокировка автомобиля.</p>
+<table>
+<thead>
+<tr>
+<th>Страница</th>
+<th>Реализация</th>
+<th>Адрес</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Список владельцев</td>
+<td>FBV <code>owner_list</code>, поиск, пагинация</td>
+<td><code>/practice/owners/</code></td>
+</tr>
+<tr>
+<td>Владелец по id</td>
+<td>FBV <code>owner_detail</code></td>
+<td><code>/practice/owner/&lt;id&gt;/</code></td>
+</tr>
+<tr>
+<td>Создание владельца</td>
+<td>FBV <code>owner_create</code>, <code>OwnerCreationForm</code></td>
+<td><code>/practice/owners/create/</code></td>
+</tr>
+<tr>
+<td>Список автомобилей</td>
+<td>CBV <code>CarListView</code></td>
+<td><code>/practice/cars/</code></td>
+</tr>
+<tr>
+<td>Автомобиль</td>
+<td>CBV <code>CarDetailView</code></td>
+<td><code>/practice/cars/&lt;id&gt;/</code></td>
+</tr>
+<tr>
+<td>Создание</td>
+<td>CBV <code>CarCreateView</code></td>
+<td><code>/practice/cars/create/</code></td>
+</tr>
+<tr>
+<td>Изменение</td>
+<td>CBV <code>CarUpdateView</code></td>
+<td><code>/practice/cars/&lt;id&gt;/edit/</code></td>
+</tr>
+<tr>
+<td>Удаление</td>
+<td>CBV <code>CarDeleteView</code></td>
+<td><code>/practice/cars/&lt;id&gt;/delete/</code></td>
+</tr>
+</tbody>
+</table>
+<p>Через форму FBV добавлены ещё <strong>3 владельца</strong>; через форму CBV — ещё <strong>3 автомобиля</strong>. Итого в начальном наборе: <strong>6 владельцев, 7 автомобилей, 6 периодов владения и 6 удостоверений</strong>. Для списка есть три исходных владельца и ещё три добавленных через форму. Создание, изменение и удаление автомобиля проверены тестом с реальными POST-запросами к CBV; GET на страницу удаления не меняет данные.</p>
+<p><img alt="Список автовладельцев" src="images/owners.jpg" /></p>
+<h2 id="23">2.3. Собственный пользователь</h2>
+<p><code>User(AbstractUser)</code> расширен полями <code>passport_number</code>, <code>home_address</code>, <code>nationality</code>, <code>birth_date</code>, <code>is_car_owner</code>. Настройка <code>AUTH_USER_MODEL = 'project_first_app.User'</code> установлена до первой миграции. Внешние ключи ссылаются на <code>settings.AUTH_USER_MODEL</code>.</p>
+<p>Новые поля включены в <code>fieldsets</code> и <code>add_fieldsets</code> класса <code>CustomUserAdmin</code>, отображаются в карточке владельца и доступны в форме его создания. <code>OwnerCreationForm</code> наследует UserCreationForm: пароль валидируется и хешируется стандартным механизмом Django. Дата рождения из будущего отклоняется.</p>
+<p>Практики с личными данными доступны только staff/superuser. Обычная регистрация на сайте отелей не требует паспорт и не делает пользователя автовладельцем. Все учебные номера вида <code>DEMO-0001</code> и адреса «Учебный город» вымышлены.</p>
+<h2 id="_1">Как показать</h2>
+<p>Войти как <code>admin</code>, затем воспользоваться ссылками «Практики: автовладельцы» и «Автомобили» внизу сайта. Открыть первого/второго демонстрационного владельца и показать три машины, даты без пересечения и поля паспорта/адреса/национальности. Добавить ещё одну вымышленную запись через форму. В списке автомобилей показать поиск, вторую страницу, редактирование и удаление пробной машины.</p>
+<p>Проверки входят в общую команду <code>python3 tools/verify_lr2.py</code>; отдельно можно запустить <code>python3 tools/lr2.py test project_first_app</code>.</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

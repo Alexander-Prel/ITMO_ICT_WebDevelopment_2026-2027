@@ -1,0 +1,1586 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        <link rel="canonical" href="https://alexander-prel.github.io/ITMO_ICT_WebDevelopment_2026-2027/lr1/source.html">
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>Код - Веб-программирование · Прель Александр · К3441</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="../index.html">Веб-программирование · Прель Александр · К3441</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="../index.html" class="nav-link">Главная</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Лабораторная работа 1</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="index.html" class="dropdown-item">Обзор</a>
+</li>
+                                    
+<li>
+    <a href="report.html" class="dropdown-item">Отчёт</a>
+</li>
+                                    
+<li>
+    <a href="guide.html" class="dropdown-item">Запуск</a>
+</li>
+                                    
+<li>
+    <a href="evidence.html" class="dropdown-item">Проверка</a>
+</li>
+                                    
+<li>
+    <a href="source.html" class="dropdown-item active" aria-current="page">Код</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Лабораторная работа 2</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../lr2/index.html" class="dropdown-item">Обзор</a>
+</li>
+                                    
+<li>
+    <a href="../lr2/report.html" class="dropdown-item">Отчёт</a>
+</li>
+                                    
+<li>
+    <a href="../lr2/guide.html" class="dropdown-item">Запуск</a>
+</li>
+                                    
+<li>
+    <a href="../lr2/practices.html" class="dropdown-item">Практики</a>
+</li>
+                                    
+<li>
+    <a href="../lr2/evidence.html" class="dropdown-item">Проверка</a>
+</li>
+                                    
+<li>
+    <a href="../lr2/source.html" class="dropdown-item">Код</a>
+</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="evidence.html" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="../lr2/index.html" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#1" class="nav-link">Исходный код ЛР1</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#calc_clientpy" class="nav-link">calc_client.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#calc_serverpy" class="nav-link">calc_server.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#chat_clientpy" class="nav-link">chat_client.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#chat_serverpy" class="nav-link">chat_server.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#grades_serverpy" class="nav-link">grades_server.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#html_serverpy" class="nav-link">html_server.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#http_utilspy" class="nav-link">http_utils.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#indexhtml" class="nav-link">index.html</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#net_utilspy" class="nav-link">net_utils.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#runpy" class="nav-link">run.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#teststest_labpy" class="nav-link">tests/test_lab.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#toolsverifypy" class="nav-link">tools/verify.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#udp_clientpy" class="nav-link">udp_client.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#udp_serverpy" class="nav-link">udp_server.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="1">Исходный код ЛР1</h1>
+<p>Прель Александр · К3441</p>
+<h2 id="calc_clientpy">calc_client.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Ввод катетов с клавиатуры; вычисления выполняет сервер.&quot;&quot;&quot;
+
+import json
+import math
+import socket
+from net_utils import arguments, read_line, send_line
+
+
+def enter_leg(label):
+    while True:
+        try:
+            value = float(input(label).strip().replace(&quot;,&quot;, &quot;.&quot;))
+            if not math.isfinite(value) or value &lt;= 0:
+                raise ValueError
+            return value
+        except ValueError:
+            print(&quot;Введите конечное положительное число.&quot;)
+
+
+def main(argv=None):
+    args = arguments(&quot;TCP-клиент: теорема Пифагора&quot;, 9002).parse_args(argv)
+    try:
+        request = {&quot;a&quot;: enter_leg(&quot;Катет a: &quot;), &quot;b&quot;: enter_leg(&quot;Катет b: &quot;)}
+    except EOFError:
+        print(&quot;Ввод завершён.&quot;)
+        return
+    with socket.create_connection((args.host, args.port), timeout=5) as client:
+        send_line(client, json.dumps(request, allow_nan=False))
+        with client.makefile(&quot;rb&quot;) as stream:
+            line = read_line(stream)
+        if line is None:
+            raise ValueError(&quot;Сервер закрыл соединение без ответа&quot;)
+        response = json.loads(line)
+        if response[&quot;ok&quot;]:
+            print(&quot;Гипотенуза c = {:g}&quot;.format(response[&quot;c&quot;]))
+        else:
+            print(&quot;Ошибка сервера: {}&quot;.format(response[&quot;error&quot;]))
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre>
+<h2 id="calc_serverpy">calc_server.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Задание 2, вариант 1. Гипотенуза по двум катетам, TCP + JSON Lines.&quot;&quot;&quot;
+
+import json
+import math
+from net_utils import arguments, listener, read_line, send_line
+
+
+def calculate(request):
+    if not isinstance(request, dict) or set(request) != {&quot;a&quot;, &quot;b&quot;}:
+        raise ValueError(&quot;Нужен объект JSON с двумя катетами: a и b&quot;)
+    values = [request[&quot;a&quot;], request[&quot;b&quot;]]
+    for value in values:
+        if isinstance(value, bool) or not isinstance(value, (int, float)):
+            raise ValueError(&quot;Катеты должны быть числами&quot;)
+        try:
+            valid = math.isfinite(value) and value &gt; 0
+        except OverflowError:
+            valid = False
+        if not valid:
+            raise ValueError(&quot;Катеты должны быть конечными положительными числами&quot;)
+    result = math.hypot(*values)
+    if not math.isfinite(result):
+        raise ValueError(&quot;Результат слишком велик&quot;)
+    return result
+
+
+def handle(connection):
+    connection.settimeout(5)
+    with connection.makefile(&quot;rb&quot;) as stream:
+        try:
+            line = read_line(stream)
+            if line is None:
+                return
+            result = calculate(json.loads(line))
+            response = {&quot;ok&quot;: True, &quot;c&quot;: result}
+        except (ValueError, OSError) as error:
+            response = {&quot;ok&quot;: False, &quot;error&quot;: str(error)}
+        send_line(connection, json.dumps(response, ensure_ascii=False, allow_nan=False))
+        print(&quot;Ответ: {}&quot;.format(response), flush=True)
+
+
+def main(argv=None):
+    args = arguments(&quot;TCP-сервер: теорема Пифагора&quot;, 9002).parse_args(argv)
+    with listener(args.host, args.port) as server:
+        print(&quot;TCP-калькулятор {}:{}&quot;.format(args.host, args.port), flush=True)
+        while True:
+            connection, _ = server.accept()
+            with connection:
+                try:
+                    handle(connection)
+                except OSError as error:
+                    print(&quot;Клиент отключился: {}&quot;.format(error), flush=True)
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre>
+<h2 id="chat_clientpy">chat_client.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Один клиент для любого пользователя. Запускается в нескольких терминалах.&quot;&quot;&quot;
+
+import json
+import socket
+import threading
+from net_utils import arguments, read_line, send_line
+
+
+def send_input(connection, stopped):
+    while not stopped.is_set():
+        try:
+            text = input()
+        except EOFError:
+            text = &quot;/quit&quot;
+        try:
+            if text == &quot;/quit&quot;:
+                send_line(connection, json.dumps({&quot;type&quot;: &quot;quit&quot;}))
+                return
+            if not text.strip():
+                continue
+            if len(text.encode(&quot;utf-8&quot;)) &gt; 6000 or not all(c.isprintable() for c in text):
+                print(&quot;Сообщение слишком длинное или содержит управляющие символы.&quot;, flush=True)
+                continue
+            send_line(connection, json.dumps({&quot;type&quot;: &quot;message&quot;, &quot;text&quot;: text}, ensure_ascii=False))
+        except (OSError, ValueError):
+            return
+
+
+def main(argv=None):
+    parser = arguments(&quot;Клиент TCP-чата&quot;, 9004)
+    parser.add_argument(&quot;--name&quot;, help=&quot;Имя пользователя; если не задано, запросим с клавиатуры&quot;)
+    args = parser.parse_args(argv)
+    try:
+        name = args.name if args.name is not None else input(&quot;Имя: &quot;)
+    except EOFError:
+        return
+    stopped = threading.Event()
+    with socket.create_connection((args.host, args.port), timeout=5) as client:
+        try:
+            send_line(client, json.dumps({&quot;name&quot;: name}, ensure_ascii=False))
+            with client.makefile(&quot;rb&quot;) as stream:
+                line = read_line(stream)
+                if line is None:
+                    raise ValueError(&quot;Сервер не ответил&quot;)
+                event = json.loads(line)
+                if event[&quot;type&quot;] == &quot;error&quot;:
+                    print(&quot;Ошибка: {}&quot;.format(event[&quot;text&quot;]))
+                    return
+                print(
+                    &quot;Вы вошли как {}. Пишите сообщения; /quit — выход.&quot;.format(event[&quot;name&quot;]),
+                    flush=True,
+                )
+                client.settimeout(None)
+                threading.Thread(target=send_input, args=(client, stopped), daemon=True).start()
+                while True:
+                    line = read_line(stream)
+                    if line is None:
+                        print(&quot;Соединение закрыто сервером.&quot;, flush=True)
+                        break
+                    event = json.loads(line)
+                    kind = event[&quot;type&quot;]
+                    if kind == &quot;message&quot;:
+                        print(&quot;{}: {}&quot;.format(event[&quot;name&quot;], event[&quot;text&quot;]), flush=True)
+                    elif kind in (&quot;join&quot;, &quot;leave&quot;):
+                        print(
+                            &quot;* {} {}&quot;.format(event[&quot;name&quot;], &quot;вошёл&quot; if kind == &quot;join&quot; else &quot;вышел&quot;),
+                            flush=True,
+                        )
+                    elif kind == &quot;error&quot;:
+                        print(&quot;Ошибка: {}&quot;.format(event[&quot;text&quot;]), flush=True)
+                    elif kind == &quot;bye&quot;:
+                        print(&quot;Вы вышли из чата.&quot;, flush=True)
+                        break
+        finally:
+            stopped.set()
+            try:
+                client.shutdown(socket.SHUT_RDWR)
+            except OSError:
+                pass
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre>
+<h2 id="chat_serverpy">chat_server.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Задание 4. Многопользовательский TCP-чат: поток на подключение.&quot;&quot;&quot;
+
+import json
+import socket
+import threading
+from net_utils import arguments, listener, read_line, send_line
+
+
+class Peer:
+    def __init__(self, connection):
+        self.connection = connection
+        self.name = &quot;&quot;
+        # Несколько обработчиков могут одновременно отправлять этому клиенту.
+        self.send_lock = threading.Lock()
+
+    def send(self, event):
+        with self.send_lock:
+            send_line(self.connection, json.dumps(event, ensure_ascii=False))
+
+
+class Chat:
+    def __init__(self):
+        self.peers = {}  # имя -&gt; Peer
+        self.lock = threading.Lock()
+
+    def broadcast(self, event, exclude=None):
+        with self.lock:
+            recipients = [peer for peer in self.peers.values() if peer is not exclude]
+        # Сетевые операции не удерживают общий lock словаря пользователей.
+        for peer in recipients:
+            try:
+                peer.send(event)
+            except OSError:
+                try:
+                    peer.connection.shutdown(socket.SHUT_RDWR)
+                except OSError:
+                    pass
+
+    def handle(self, connection, address):
+        peer = Peer(connection)
+        registered = False
+        with connection:
+            connection.settimeout(30)
+            try:
+                with connection.makefile(&quot;rb&quot;) as stream:
+                    line = read_line(stream)
+                    if line is None:
+                        return
+                    greeting = json.loads(line)
+                    name = greeting.get(&quot;name&quot;) if isinstance(greeting, dict) else None
+                    if not isinstance(name, str):
+                        raise ValueError(&quot;Первое сообщение должно содержать имя name&quot;)
+                    name = name.strip()
+                    if not 1 &lt;= len(name) &lt;= 32 or not all(c.isprintable() for c in name):
+                        raise ValueError(&quot;Имя: 1–32 печатных символа&quot;)
+                    peer.name = name
+                    # Welcome должен прийти раньше любых сообщений других клиентов.
+                    with peer.send_lock:
+                        with self.lock:
+                            if name in self.peers:
+                                raise ValueError(&quot;Имя уже занято&quot;)
+                            self.peers[name] = peer
+                            registered = True
+                        send_line(
+                            connection,
+                            json.dumps({&quot;type&quot;: &quot;welcome&quot;, &quot;name&quot;: name}, ensure_ascii=False),
+                        )
+                    connection.settimeout(None)
+                    print(&quot;Вход: {} ({})&quot;.format(name, address), flush=True)
+                    self.broadcast({&quot;type&quot;: &quot;join&quot;, &quot;name&quot;: name}, exclude=peer)
+                    while True:
+                        line = read_line(stream)
+                        if line is None:
+                            break
+                        message = json.loads(line)
+                        if not isinstance(message, dict):
+                            raise ValueError(&quot;Нужен объект JSON&quot;)
+                        if message.get(&quot;type&quot;) == &quot;quit&quot;:
+                            peer.send({&quot;type&quot;: &quot;bye&quot;})
+                            break
+                        text = message.get(&quot;text&quot;)
+                        if message.get(&quot;type&quot;) != &quot;message&quot; or not isinstance(text, str):
+                            raise ValueError(&quot;Нужно сообщение с type=message и полем text&quot;)
+                        if (
+                            not text.strip()
+                            or len(text.encode(&quot;utf-8&quot;)) &gt; 6000
+                            or not all(c.isprintable() for c in text)
+                        ):
+                            raise ValueError(
+                                &quot;Сообщение: непустая строка, до 6000 байт, без управляющих символов&quot;
+                            )
+                        self.broadcast(
+                            {&quot;type&quot;: &quot;message&quot;, &quot;name&quot;: name, &quot;text&quot;: text}, exclude=peer
+                        )
+            except (ValueError, OSError) as error:
+                try:
+                    peer.send({&quot;type&quot;: &quot;error&quot;, &quot;text&quot;: str(error)})
+                except OSError:
+                    pass
+            finally:
+                if registered:
+                    with self.lock:
+                        self.peers.pop(peer.name, None)
+                    print(&quot;Выход: {}&quot;.format(peer.name), flush=True)
+                    self.broadcast({&quot;type&quot;: &quot;leave&quot;, &quot;name&quot;: peer.name}, exclude=peer)
+
+    def close(self):
+        with self.lock:
+            peers = list(self.peers.values())
+        for peer in peers:
+            try:
+                peer.connection.shutdown(socket.SHUT_RDWR)
+            except OSError:
+                pass
+
+
+def main(argv=None):
+    args = arguments(&quot;Многопользовательский TCP-чат&quot;, 9004).parse_args(argv)
+    chat = Chat()
+    try:
+        with listener(args.host, args.port) as server:
+            print(&quot;Чат {}:{}&quot;.format(args.host, args.port), flush=True)
+            while True:
+                connection, address = server.accept()
+                threading.Thread(
+                    target=chat.handle, args=(connection, address), daemon=True
+                ).start()
+    finally:
+        chat.close()
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre>
+<h2 id="grades_serverpy">grades_server.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Задание 5. GET/POST на socket; словарь предмет -&gt; список оценок в JSON.&quot;&quot;&quot;
+
+import json
+import os
+import re
+import tempfile
+from html import escape
+from pathlib import Path
+from urllib.parse import parse_qs
+from http_utils import HTTPError, respond, serve
+from net_utils import arguments
+
+DEFAULT_DATA = Path(__file__).resolve().parent / &quot;data/grades.json&quot;
+
+
+class GradeBook:
+    def __init__(self, path):
+        self.path = Path(path)
+        self.grades = {}
+        if self.path.exists():
+            data = json.loads(self.path.read_text(encoding=&quot;utf-8&quot;))
+            if not isinstance(data, dict) or not all(
+                isinstance(k, str)
+                and k.strip()
+                and isinstance(v, list)
+                and all(type(grade) is int and 2 &lt;= grade &lt;= 5 for grade in v)
+                for k, v in data.items()
+            ):
+                raise ValueError(&quot;Некорректный файл журнала: {}&quot;.format(self.path))
+            self.grades = data
+
+    def add(self, subject, grade):
+        # Новый снимок становится текущим только после успешной записи файла.
+        updated = self.grades.copy()
+        updated[subject] = [*updated.get(subject, []), grade]
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        temporary = None
+        try:
+            with tempfile.NamedTemporaryFile(
+                mode=&quot;w&quot;,
+                encoding=&quot;utf-8&quot;,
+                dir=self.path.parent,
+                prefix=&quot;grades-&quot;,
+                suffix=&quot;.tmp&quot;,
+                delete=False,
+            ) as output:
+                temporary = output.name
+                json.dump(updated, output, ensure_ascii=False, indent=2)
+                output.write(&quot;\n&quot;)
+            os.replace(temporary, self.path)
+        finally:
+            if temporary and os.path.exists(temporary):
+                os.unlink(temporary)
+        self.grades = updated
+
+    def page(self):
+        rows = &quot;&quot;.join(
+            &quot;&lt;tr&gt;&lt;td&gt;{}&lt;/td&gt;&lt;td&gt;{}&lt;/td&gt;&lt;/tr&gt;&quot;.format(escape(subject), &quot;, &quot;.join(map(str, grades)))
+            for subject, grades in sorted(self.grades.items())
+        )
+        if not rows:
+            rows = '&lt;tr&gt;&lt;td colspan=&quot;2&quot;&gt;Оценок пока нет. Добавьте первую.&lt;/td&gt;&lt;/tr&gt;'
+        return (
+            &quot;&quot;&quot;&lt;!doctype html&gt;
+&lt;html lang=&quot;ru&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;ЛР1 · Журнал оценок&lt;/title&gt;
+&lt;style&gt;
+body { margin:0; background:#f0f4f8; color:#183046; font:17px/1.6 system-ui,sans-serif; }
+main { max-width:850px; margin:40px auto; padding:32px; background:white; border-radius:16px; }
+h1 { line-height:1.2; } .tag { color:#246f67; font-weight:700; }
+form { display:flex; flex-wrap:wrap; gap:16px; align-items:end; padding:24px 0; }
+label { display:flex; flex-direction:column; gap:6px; }
+input,select,button { font:inherit; padding:9px 12px; border:1px solid #8497aa; border-radius:6px; }
+input { max-width:100%; box-sizing:border-box; } button { background:#195b53; color:white; cursor:pointer; }
+table { width:100%; border-collapse:collapse; } th,td { text-align:left; padding:12px; border-bottom:1px solid #dce4ec; overflow-wrap:anywhere; }
+.table-wrap { overflow-x:auto; } .note { font-size:14px; color:#526477; }
+@media(max-width:600px) { main { margin:16px; padding:20px; } form,label { width:100%; } }
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;main&gt;
+&lt;p class=&quot;tag&quot;&gt;ЛР1 / ЗАДАНИЕ 5&lt;/p&gt;&lt;h1&gt;Журнал оценок&lt;/h1&gt;
+&lt;p&gt;Прель Александр · К3441&lt;/p&gt;
+&lt;form method=&quot;post&quot; action=&quot;/grades&quot; accept-charset=&quot;utf-8&quot;&gt;
+&lt;label for=&quot;subject&quot;&gt;Дисциплина&lt;input id=&quot;subject&quot; name=&quot;subject&quot; maxlength=&quot;80&quot; placeholder=&quot;Математика&quot; required&gt;&lt;/label&gt;
+&lt;label for=&quot;grade&quot;&gt;Оценка&lt;select id=&quot;grade&quot; name=&quot;grade&quot;&gt;&lt;option&gt;5&lt;/option&gt;&lt;option&gt;4&lt;/option&gt;&lt;option&gt;3&lt;/option&gt;&lt;option&gt;2&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;
+&lt;button type=&quot;submit&quot;&gt;Добавить оценку&lt;/button&gt;&lt;/form&gt;
+&lt;div class=&quot;table-wrap&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Дисциплина&lt;/th&gt;&lt;th&gt;Оценки&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+&lt;tbody&gt;&quot;&quot;&quot;
+            + rows
+            + &quot;&quot;&quot;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p class=&quot;note&quot;&gt;GET / — просмотр · POST /grades — добавление. Оценки сохраняются в JSON-файл.
+Для одинакового названия дисциплины оценки объединяются в одну строку; регистр букв учитывается.&lt;/p&gt;
+&lt;/main&gt;&lt;/body&gt;&lt;/html&gt;&quot;&quot;&quot;
+        )
+
+    def handle(self, connection, request):
+        path = request.target.partition(&quot;?&quot;)[0]
+        if path not in (&quot;/&quot;, &quot;/grades&quot;):
+            raise HTTPError(404, &quot;Страница не найдена&quot;)
+        if request.method == &quot;GET&quot; and path == &quot;/&quot;:
+            respond(connection, 200, self.page())
+            return
+        if request.method != &quot;POST&quot; or path != &quot;/grades&quot;:
+            respond(
+                connection,
+                405,
+                &quot;Метод не поддерживается&quot;,
+                {&quot;Allow&quot;: &quot;GET&quot; if path == &quot;/&quot; else &quot;POST&quot;},
+            )
+            return
+        content_type = request.headers.get(&quot;content-type&quot;, &quot;&quot;).split(&quot;;&quot;, 1)[0].strip().lower()
+        if content_type != &quot;application/x-www-form-urlencoded&quot;:
+            raise HTTPError(415, &quot;Нужна HTML-форма application/x-www-form-urlencoded&quot;)
+        try:
+            encoded = request.body.decode(&quot;utf-8&quot;)
+            if re.search(r&quot;%(?![0-9a-fA-F]{2})&quot;, encoded):
+                raise ValueError
+            fields = parse_qs(
+                encoded,
+                keep_blank_values=True,
+                strict_parsing=True,
+                encoding=&quot;utf-8&quot;,
+                errors=&quot;strict&quot;,
+                max_num_fields=4,
+            )
+            if set(fields) != {&quot;subject&quot;, &quot;grade&quot;} or any(len(v) != 1 for v in fields.values()):
+                raise ValueError
+            subject = &quot; &quot;.join(fields[&quot;subject&quot;][0].split())
+            raw_grade = fields[&quot;grade&quot;][0]
+            if (
+                not 1 &lt;= len(subject) &lt;= 80
+                or not all(c.isprintable() for c in subject)
+                or raw_grade not in (&quot;2&quot;, &quot;3&quot;, &quot;4&quot;, &quot;5&quot;)
+            ):
+                raise ValueError
+            grade = int(raw_grade)
+        except (ValueError, UnicodeError):
+            raise HTTPError(400, &quot;Нужны название дисциплины (1–80 символов) и оценка от 2 до 5&quot;)
+        try:
+            self.add(subject, grade)
+        except OSError:
+            raise HTTPError(500, &quot;Не удалось сохранить журнал&quot;)
+        # Перенаправление предотвращает повторный POST при обновлении страницы.
+        respond(connection, 303, &quot;Оценка сохранена&quot;, {&quot;Location&quot;: &quot;/&quot;})
+
+
+def main(argv=None):
+    parser = arguments(&quot;HTTP-журнал оценок&quot;, 9005)
+    parser.add_argument(&quot;--data&quot;, type=Path, default=DEFAULT_DATA, help=&quot;Путь к JSON-файлу журнала&quot;)
+    args = parser.parse_args(argv)
+    book = GradeBook(args.data)
+    print(&quot;Файл данных: {}&quot;.format(book.path), flush=True)
+    serve(args.host, args.port, book.handle)
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre>
+<h2 id="html_serverpy">html_server.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Задание 3. Загрузка HTML из файла и ручное формирование HTTP-ответа.&quot;&quot;&quot;
+
+from pathlib import Path
+from http_utils import HTTPError, respond, serve
+from net_utils import arguments
+
+PAGE = Path(__file__).resolve().parent / &quot;index.html&quot;
+
+
+def handle(connection, request):
+    if request.method != &quot;GET&quot;:
+        respond(connection, 405, &quot;Метод не поддерживается&quot;, {&quot;Allow&quot;: &quot;GET&quot;})
+        return
+    if request.target.partition(&quot;?&quot;)[0] not in (&quot;/&quot;, &quot;/index.html&quot;):
+        raise HTTPError(404, &quot;Страница не найдена&quot;)
+    try:
+        page = PAGE.read_bytes()
+    except OSError:
+        raise HTTPError(500, &quot;Не удалось прочитать index.html&quot;)
+    respond(connection, 200, page)
+
+
+def main(argv=None):
+    args = arguments(&quot;HTTP-сервер статической страницы&quot;, 9003).parse_args(argv)
+    serve(args.host, args.port, handle)
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre>
+<h2 id="http_utilspy">http_utils.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Минимальный HTTP/1.0–1.1 поверх socket. Один запрос на соединение.&quot;&quot;&quot;
+
+from dataclasses import dataclass
+from html import escape
+import socket
+from net_utils import listener
+
+MAX_HEADERS = 16384
+MAX_BODY = 65536
+REASONS = {
+    200: &quot;OK&quot;,
+    303: &quot;See Other&quot;,
+    400: &quot;Bad Request&quot;,
+    404: &quot;Not Found&quot;,
+    405: &quot;Method Not Allowed&quot;,
+    408: &quot;Request Timeout&quot;,
+    411: &quot;Length Required&quot;,
+    413: &quot;Content Too Large&quot;,
+    415: &quot;Unsupported Media Type&quot;,
+    431: &quot;Request Header Fields Too Large&quot;,
+    500: &quot;Internal Server Error&quot;,
+    501: &quot;Not Implemented&quot;,
+}
+
+
+class HTTPError(Exception):
+    def __init__(self, status, message):
+        self.status = status
+        super().__init__(message)
+
+
+@dataclass
+class Request:
+    method: str
+    target: str
+    headers: dict
+    body: bytes
+
+
+def read_request(connection):
+    data = bytearray()
+    while b&quot;\r\n\r\n&quot; not in data:
+        chunk = connection.recv(4096)
+        if not chunk:
+            raise HTTPError(400, &quot;Неполные заголовки&quot;)
+        data.extend(chunk)
+        if len(data) &gt; MAX_HEADERS and b&quot;\r\n\r\n&quot; not in data:
+            raise HTTPError(431, &quot;Заголовки слишком большие&quot;)
+    raw_headers, body = bytes(data).split(b&quot;\r\n\r\n&quot;, 1)
+    if len(raw_headers) &gt; MAX_HEADERS:
+        raise HTTPError(431, &quot;Заголовки слишком большие&quot;)
+    try:
+        lines = raw_headers.decode(&quot;ascii&quot;).split(&quot;\r\n&quot;)
+        method, target, version = lines[0].split(&quot; &quot;)
+        if version not in (&quot;HTTP/1.0&quot;, &quot;HTTP/1.1&quot;) or not target.startswith(&quot;/&quot;):
+            raise ValueError
+        headers = {}
+        for line in lines[1:]:
+            key, value = line.split(&quot;:&quot;, 1)
+            key = key.lower()
+            if not key or any(c.isspace() for c in key) or key in headers:
+                raise ValueError
+            headers[key] = value.strip()
+    except (ValueError, UnicodeError):
+        raise HTTPError(400, &quot;Неверный формат HTTP-запроса&quot;)
+    if &quot;transfer-encoding&quot; in headers:
+        raise HTTPError(501, &quot;Transfer-Encoding не поддерживается; нужен Content-Length&quot;)
+    if &quot;expect&quot; in headers:
+        raise HTTPError(501, &quot;Expect не поддерживается&quot;)
+    if method == &quot;POST&quot; and &quot;content-length&quot; not in headers:
+        raise HTTPError(411, &quot;Для POST нужен Content-Length&quot;)
+    length_text = headers.get(&quot;content-length&quot;, &quot;0&quot;)
+    if not length_text.isascii() or not length_text.isdecimal():
+        raise HTTPError(400, &quot;Некорректный Content-Length&quot;)
+    # Ограничиваем число цифр до int(), в том числе на Python 3.9.
+    if len(length_text) &gt; 6:
+        raise HTTPError(413, &quot;Тело запроса слишком большое&quot;)
+    length = int(length_text)
+    if length &gt; MAX_BODY:
+        raise HTTPError(413, &quot;Тело запроса слишком большое&quot;)
+    while len(body) &lt; length:
+        chunk = connection.recv(min(4096, length - len(body)))
+        if not chunk:
+            raise HTTPError(400, &quot;Тело короче Content-Length&quot;)
+        body += chunk
+    return Request(method, target, headers, body[:length])
+
+
+def respond(connection, status, text, extra_headers=None):
+    body = text.encode(&quot;utf-8&quot;) if isinstance(text, str) else text
+    headers = {
+        &quot;Content-Type&quot;: &quot;text/html; charset=utf-8&quot;,
+        &quot;Content-Length&quot;: str(len(body)),
+        &quot;Connection&quot;: &quot;close&quot;,
+        &quot;X-Content-Type-Options&quot;: &quot;nosniff&quot;,
+    }
+    headers.update(extra_headers or {})
+    head = &quot;HTTP/1.1 {} {}\r\n&quot;.format(status, REASONS[status])
+    head += &quot;&quot;.join(&quot;{}: {}\r\n&quot;.format(k, v) for k, v in headers.items())
+    connection.sendall(head.encode(&quot;ascii&quot;) + b&quot;\r\n&quot; + body)
+
+
+def error_response(connection, error):
+    respond(
+        connection,
+        error.status,
+        '&lt;!doctype html&gt;&lt;meta charset=&quot;utf-8&quot;&gt;'
+        '&lt;h1&gt;{}&lt;/h1&gt;&lt;p&gt;{}&lt;/p&gt;&lt;a href=&quot;/&quot;&gt;На главную&lt;/a&gt;'.format(error.status, escape(str(error))),
+    )
+
+
+def serve(host, port, handler):
+    &quot;&quot;&quot;Последовательный сервер достаточен для учебных заданий 3 и 5.&quot;&quot;&quot;
+    with listener(host, port) as server:
+        print(&quot;HTTP-сервер http://{}:{}&quot;.format(host, port), flush=True)
+        while True:
+            connection, _ = server.accept()
+            with connection:
+                connection.settimeout(5)
+                try:
+                    request = read_request(connection)
+                    print(&quot;{} {}&quot;.format(request.method, request.target), flush=True)
+                    handler(connection, request)
+                except (socket.timeout, TimeoutError):
+                    try:
+                        error_response(connection, HTTPError(408, &quot;Время ожидания истекло&quot;))
+                    except OSError:
+                        pass
+                except HTTPError as error:
+                    try:
+                        error_response(connection, error)
+                    except OSError:
+                        pass
+                except OSError as error:
+                    print(&quot;Ошибка соединения или файла: {}&quot;.format(error), flush=True)
+</code></pre>
+<h2 id="indexhtml">index.html</h2>
+<pre><code class="language-html">&lt;!doctype html&gt;
+&lt;html lang=&quot;ru&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+  &lt;title&gt;ЛР1 · HTTP на сокетах&lt;/title&gt;
+  &lt;style&gt;
+    body { margin: 0; background: #f0f4f8; color: #183046; font: 18px/1.65 system-ui, sans-serif; }
+    main { max-width: 760px; margin: 8vh auto; padding: 40px; background: white; border-radius: 16px; }
+    .tag { color: #246f67; font-weight: 700; letter-spacing: .05em; }
+    h1 { font-size: 36px; line-height: 1.2; }
+    code { background: #edf3f6; padding: 3px 6px; border-radius: 4px; }
+    @media (max-width: 600px) { main { margin: 20px; padding: 24px; } h1 { font-size: 28px; } }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;&lt;main&gt;
+  &lt;p class=&quot;tag&quot;&gt;ЛР1 / ЗАДАНИЕ 3&lt;/p&gt;
+  &lt;h1&gt;Страница получена через сокет&lt;/h1&gt;
+  &lt;p&gt;Прель Александр · К3441&lt;/p&gt;
+  &lt;p&gt;Браузер отправил HTTP-запрос. Python-сервер прочитал файл &lt;code&gt;index.html&lt;/code&gt;
+     и вернул ответ со статусом &lt;code&gt;200 OK&lt;/code&gt;.&lt;/p&gt;
+  &lt;p&gt;HTML передан в UTF-8. Заголовок &lt;code&gt;Content-Length&lt;/code&gt; содержит длину тела
+     в байтах, включая русские символы.&lt;/p&gt;
+  &lt;p&gt;Сервер написан на стандартной библиотеке &lt;code&gt;socket&lt;/code&gt;.&lt;/p&gt;
+&lt;/main&gt;&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+<h2 id="net_utilspy">net_utils.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Общие параметры запуска и разделение TCP-потока на строки.&quot;&quot;&quot;
+
+import argparse
+import socket
+
+MAX_LINE = 8192
+
+
+def arguments(description, port):
+    parser = argparse.ArgumentParser(description=description)
+    parser.add_argument(&quot;--host&quot;, default=&quot;127.0.0.1&quot;, help=&quot;Адрес (по умолчанию 127.0.0.1)&quot;)
+    parser.add_argument(&quot;--port&quot;, type=int, default=port, help=&quot;Порт (по умолчанию %(default)s)&quot;)
+    return parser
+
+
+def listener(host, port):
+    server = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    try:
+        server.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+        server.bind((host, port))
+        server.listen(16)
+    except OSError:
+        server.close()
+        raise
+    return server
+
+
+def read_line(stream):
+    &quot;&quot;&quot;Возвращает строку, None при EOF; не считает один recv целым сообщением.&quot;&quot;&quot;
+    raw = stream.readline(MAX_LINE + 1)
+    if not raw:
+        return None
+    if len(raw) &gt; MAX_LINE or not raw.endswith(b&quot;\n&quot;):
+        raise ValueError(&quot;Слишком длинная или незавершённая строка&quot;)
+    return raw[:-1].decode(&quot;utf-8&quot;).rstrip(&quot;\r&quot;)
+
+
+def send_line(connection, text):
+    if &quot;\n&quot; in text or &quot;\r&quot; in text:
+        raise ValueError(&quot;Сообщение должно занимать одну строку&quot;)
+    data = (text + &quot;\n&quot;).encode(&quot;utf-8&quot;)
+    if len(data) &gt; MAX_LINE:
+        raise ValueError(&quot;Слишком длинное сообщение&quot;)
+    connection.sendall(data)
+</code></pre>
+<h2 id="runpy">run.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Единая точка запуска ЛР1: python3 run.py &lt;команда&gt; [параметры].&quot;&quot;&quot;
+
+import argparse
+import importlib
+import sys
+from pathlib import Path
+
+LAB = Path(__file__).resolve().parent
+COMMANDS = {
+    &quot;udp-server&quot;: &quot;udp_server&quot;,
+    &quot;udp-client&quot;: &quot;udp_client&quot;,
+    &quot;calc-server&quot;: &quot;calc_server&quot;,
+    &quot;calc-client&quot;: &quot;calc_client&quot;,
+    &quot;html-server&quot;: &quot;html_server&quot;,
+    &quot;chat-server&quot;: &quot;chat_server&quot;,
+    &quot;chat-client&quot;: &quot;chat_client&quot;,
+    &quot;grades-server&quot;: &quot;grades_server&quot;,
+}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=&quot;ЛР1 — Прель Александр, К3441&quot;)
+    parser.add_argument(&quot;command&quot;, choices=COMMANDS)
+    parser.add_argument(&quot;args&quot;, nargs=argparse.REMAINDER)
+    args = parser.parse_args()
+    sys.path.insert(0, str(LAB))
+    importlib.import_module(COMMANDS[args.command]).main(args.args)
+
+
+if __name__ == &quot;__main__&quot;:
+    try:
+        main()
+    except KeyboardInterrupt:
+        print(&quot;\nРабота завершена.&quot;)
+    except (OSError, ValueError) as error:
+        print(&quot;Ошибка: {}&quot;.format(error), file=sys.stderr)
+        sys.exit(1)
+</code></pre>
+<h2 id="teststest_labpy">tests/test_lab.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Интеграционные проверки: запускают настоящие серверы и обмениваются по сети.&quot;&quot;&quot;
+
+import concurrent.futures
+import json
+from pathlib import Path
+import socket
+import subprocess
+import sys
+import tempfile
+import time
+import unittest
+from urllib.parse import urlencode
+
+ROOT = Path(__file__).resolve().parents[1]
+RUN = ROOT / &quot;run.py&quot;
+
+
+def free_port():
+    with socket.socket() as sock:
+        sock.bind((&quot;127.0.0.1&quot;, 0))
+        return sock.getsockname()[1]
+
+
+class LiveServer:
+    def __init__(self, command, directory, *extra):
+        self.port = free_port()
+        self.log = Path(directory) / (command + &quot;-&quot; + str(self.port) + &quot;.log&quot;)
+        self.output = self.log.open(&quot;w&quot;, encoding=&quot;utf-8&quot;)
+        self.process = subprocess.Popen(
+            [sys.executable, &quot;-u&quot;, str(RUN), command, &quot;--port&quot;, str(self.port), *map(str, extra)],
+            cwd=ROOT,
+            stdout=self.output,
+            stderr=subprocess.STDOUT,
+        )
+        deadline = time.monotonic() + 5
+        while time.monotonic() &lt; deadline:
+            if self.process.poll() is not None:
+                self.output.close()
+                raise RuntimeError(self.log.read_text())
+            if str(self.port) in self.log.read_text():
+                return
+            time.sleep(0.01)
+        self.close()
+        raise RuntimeError(&quot;Сервер не запустился: &quot; + self.log.read_text())
+
+    def connect(self):
+        return socket.create_connection((&quot;127.0.0.1&quot;, self.port), timeout=3)
+
+    def close(self):
+        if self.process.poll() is None:
+            self.process.terminate()
+            try:
+                self.process.wait(timeout=3)
+            except subprocess.TimeoutExpired:
+                self.process.kill()
+                self.process.wait(timeout=3)
+        self.output.close()
+
+
+def http_exchange(server, request, fragmented=False, eof=False):
+    with server.connect() as sock:
+        if fragmented:
+            for start in range(0, len(request), 7):
+                sock.sendall(request[start : start + 7])
+        else:
+            sock.sendall(request)
+        if eof:
+            sock.shutdown(socket.SHUT_WR)
+        chunks = []
+        while True:
+            chunk = sock.recv(4096)
+            if not chunk:
+                break
+            chunks.append(chunk)
+    header, body = b&quot;&quot;.join(chunks).split(b&quot;\r\n\r\n&quot;, 1)
+    lines = header.decode(&quot;ascii&quot;).split(&quot;\r\n&quot;)
+    headers = dict(line.split(&quot;: &quot;, 1) for line in lines[1:])
+    assert int(headers[&quot;Content-Length&quot;]) == len(body), &quot;Неверная длина HTTP-тела&quot;
+    return int(lines[0].split()[1]), headers, body
+
+
+def post_form(server, subject, grade, fragmented=False):
+    body = urlencode({&quot;subject&quot;: subject, &quot;grade&quot;: grade}).encode()
+    head = (
+        (
+            &quot;POST /grades HTTP/1.1\r\nHost: localhost\r\n&quot;
+            &quot;Content-Type: application/x-www-form-urlencoded\r\nContent-Length: {}\r\n\r\n&quot;
+        )
+        .format(len(body))
+        .encode()
+    )
+    return http_exchange(server, head + body, fragmented)
+
+
+class ChatPeer:
+    def __init__(self, server, name):
+        self.sock = server.connect()
+        self.stream = self.sock.makefile(&quot;rb&quot;)
+        self.send({&quot;name&quot;: name})
+        self.welcome = self.receive()
+
+    def send(self, event):
+        self.sock.sendall((json.dumps(event, ensure_ascii=False) + &quot;\n&quot;).encode())
+
+    def receive(self):
+        line = self.stream.readline()
+        if not line:
+            raise EOFError(&quot;Нет сообщения от чата&quot;)
+        return json.loads(line)
+
+    def until(self, kind):
+        for _ in range(30):
+            event = self.receive()
+            if event[&quot;type&quot;] == kind:
+                return event
+        raise AssertionError(&quot;Не получено событие &quot; + kind)
+
+    def close(self):
+        try:
+            self.sock.shutdown(socket.SHUT_RDWR)
+        except OSError:
+            pass
+        self.stream.close()
+        self.sock.close()
+
+
+class LabTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory(prefix=&quot;lr1-test-&quot;)
+        self.addCleanup(self.temp.cleanup)
+
+    def server(self, command, *extra):
+        result = LiveServer(command, self.temp.name, *extra)
+        self.addCleanup(result.close)
+        return result
+
+    def peer(self, server, name):
+        result = ChatPeer(server, name)
+        self.addCleanup(result.close)
+        return result
+
+    def test_udp_real_client_and_server(self):
+        server = self.server(&quot;udp-server&quot;)
+        result = subprocess.run(
+            [sys.executable, str(RUN), &quot;udp-client&quot;, &quot;--port&quot;, str(server.port)],
+            capture_output=True,
+            text=True,
+            timeout=5,
+        )
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(result.stdout.strip(), &quot;Hello, client&quot;)
+        self.assertIn(&quot;Hello, server&quot;, server.log.read_text())
+
+    def test_udp_server_survives_invalid_utf8(self):
+        server = self.server(&quot;udp-server&quot;)
+        with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as sock:
+            sock.settimeout(2)
+            for data, expected in [
+                (b&quot;\xff&quot;, b&quot;Invalid UTF-8&quot;),
+                (b&quot;Hello, server&quot;, b&quot;Hello, client&quot;),
+            ]:
+                sock.sendto(data, (&quot;127.0.0.1&quot;, server.port))
+                self.assertEqual(sock.recvfrom(4096)[0], expected)
+
+    def calc(self, server, payload, fragmented=False):
+        with server.connect() as sock:
+            if fragmented:
+                for byte in payload:
+                    sock.sendall(bytes([byte]))
+            else:
+                sock.sendall(payload)
+            with sock.makefile(&quot;rb&quot;) as stream:
+                return json.loads(stream.readline())
+
+    def test_pythagoras_fragmented_tcp(self):
+        server = self.server(&quot;calc-server&quot;)
+        self.assertEqual(self.calc(server, b'{&quot;a&quot;:3,&quot;b&quot;:4}\n', True), {&quot;ok&quot;: True, &quot;c&quot;: 5.0})
+
+    def test_calculator_real_keyboard_client(self):
+        server = self.server(&quot;calc-server&quot;)
+        result = subprocess.run(
+            [sys.executable, str(RUN), &quot;calc-client&quot;, &quot;--port&quot;, str(server.port)],
+            input=&quot;oops\n-1\n3\n4\n&quot;,
+            capture_output=True,
+            text=True,
+            timeout=5,
+        )
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn(&quot;Гипотенуза c = 5&quot;, result.stdout)
+        self.assertEqual(result.stdout.count(&quot;Введите конечное положительное число&quot;), 2)
+
+    def test_calculator_rejects_invalid_input_and_keeps_running(self):
+        server = self.server(&quot;calc-server&quot;)
+        for payload in [
+            b&quot;[]\n&quot;,
+            b'{&quot;a&quot;:-1,&quot;b&quot;:4}\n',
+            b'{&quot;a&quot;:true,&quot;b&quot;:4}\n',
+            b'{&quot;a&quot;:0,&quot;b&quot;:4}\n',
+            b'{&quot;a&quot;:&quot;3&quot;,&quot;b&quot;:4}\n',
+            b&quot;bad\n&quot;,
+            b'{&quot;a&quot;:NaN,&quot;b&quot;:4}\n',
+            b'{&quot;a&quot;:1e309,&quot;b&quot;:4}\n',
+        ]:
+            with self.subTest(payload=payload):
+                self.assertFalse(self.calc(server, payload)[&quot;ok&quot;])
+        self.assertEqual(self.calc(server, b'{&quot;a&quot;:5,&quot;b&quot;:12}\n')[&quot;c&quot;], 13)
+
+    def test_calculator_large_finite_values(self):
+        server = self.server(&quot;calc-server&quot;)
+        self.assertTrue(self.calc(server, b'{&quot;a&quot;:1e200,&quot;b&quot;:1e200}\n')[&quot;ok&quot;])
+        self.assertFalse(self.calc(server, b'{&quot;a&quot;:1.7e308,&quot;b&quot;:1.7e308}\n')[&quot;ok&quot;])
+
+    def test_static_html_from_disk_and_byte_length(self):
+        server = self.server(&quot;html-server&quot;)
+        status, headers, body = http_exchange(
+            server, b&quot;GET / HTTP/1.1\r\nHost: localhost\r\n\r\n&quot;, True
+        )
+        self.assertEqual(status, 200)
+        path = ROOT / &quot;index.html&quot;
+        self.assertEqual(body, path.read_bytes())
+        self.assertIn(&quot;charset=utf-8&quot;, headers[&quot;Content-Type&quot;])
+
+    def test_static_unknown_path_and_method(self):
+        server = self.server(&quot;html-server&quot;)
+        for request, expected in [
+            (b&quot;GET /missing HTTP/1.1\r\n\r\n&quot;, 404),
+            (b&quot;DELETE / HTTP/1.1\r\n\r\n&quot;, 405),
+            (b&quot;GET /../../README.md HTTP/1.1\r\n\r\n&quot;, 404),
+        ]:
+            self.assertEqual(http_exchange(server, request)[0], expected)
+
+    def test_http_invalid_headers(self):
+        server = self.server(&quot;html-server&quot;)
+        for request in [
+            b&quot;broken\r\n\r\n&quot;,
+            b&quot;GET / HTTP/1.1\r\nContent-Length: -1\r\n\r\n&quot;,
+            b&quot;GET / HTTP/1.1\r\nContent-Length: 0\r\nContent-Length: 1\r\n\r\n&quot;,
+        ]:
+            self.assertEqual(http_exchange(server, request)[0], 400)
+
+    def test_http_request_limits(self):
+        server = self.server(&quot;grades-server&quot;, &quot;--data&quot;, Path(self.temp.name) / &quot;grades.json&quot;)
+        cases = [
+            (b&quot;POST /grades HTTP/1.1\r\n\r\n&quot;, 411),
+            (b&quot;POST /grades HTTP/1.1\r\nContent-Length: 100000\r\n\r\n&quot;, 413),
+            (b&quot;POST /grades HTTP/1.1\r\nTransfer-Encoding: chunked\r\n\r\n&quot;, 501),
+        ]
+        for request, expected in cases:
+            self.assertEqual(http_exchange(server, request)[0], expected)
+
+    def test_http_partial_body_rejected(self):
+        server = self.server(&quot;grades-server&quot;, &quot;--data&quot;, Path(self.temp.name) / &quot;grades.json&quot;)
+        response = http_exchange(
+            server, b&quot;POST /grades HTTP/1.1\r\nContent-Length: 10\r\n\r\nx&quot;, eof=True
+        )
+        self.assertEqual(response[0], 400)
+
+    def test_chat_three_clients_unicode_and_sender_identity(self):
+        server = self.server(&quot;chat-server&quot;)
+        a = self.peer(server, &quot;Александр&quot;)
+        b = self.peer(server, &quot;Борис&quot;)
+        c = self.peer(server, &quot;Вера&quot;)
+        a.send({&quot;type&quot;: &quot;message&quot;, &quot;text&quot;: &quot;Привет, мир 👋&quot;, &quot;name&quot;: &quot;Подмена&quot;})
+        for peer in [b, c]:
+            event = peer.until(&quot;message&quot;)
+            self.assertEqual(
+                event, {&quot;type&quot;: &quot;message&quot;, &quot;name&quot;: &quot;Александр&quot;, &quot;text&quot;: &quot;Привет, мир 👋&quot;}
+            )
+
+    def test_chat_duplicate_name_and_quit(self):
+        server = self.server(&quot;chat-server&quot;)
+        a = self.peer(server, &quot;Александр&quot;)
+        duplicate = self.peer(server, &quot;Александр&quot;)
+        self.assertEqual(duplicate.welcome[&quot;type&quot;], &quot;error&quot;)
+        b = self.peer(server, &quot;Борис&quot;)
+        a.send({&quot;type&quot;: &quot;quit&quot;})
+        self.assertEqual(a.until(&quot;bye&quot;)[&quot;type&quot;], &quot;bye&quot;)
+        self.assertEqual(b.until(&quot;leave&quot;)[&quot;name&quot;], &quot;Александр&quot;)
+        replacement = self.peer(server, &quot;Александр&quot;)
+        self.assertEqual(replacement.welcome[&quot;type&quot;], &quot;welcome&quot;)
+
+    def test_chat_abrupt_disconnect(self):
+        server = self.server(&quot;chat-server&quot;)
+        a = self.peer(server, &quot;Александр&quot;)
+        b = self.peer(server, &quot;Борис&quot;)
+        a.close()
+        self.assertEqual(b.until(&quot;leave&quot;)[&quot;name&quot;], &quot;Александр&quot;)
+        c = self.peer(server, &quot;Вера&quot;)
+        c.send({&quot;type&quot;: &quot;message&quot;, &quot;text&quot;: &quot;Чат работает&quot;})
+        self.assertEqual(b.until(&quot;message&quot;)[&quot;text&quot;], &quot;Чат работает&quot;)
+
+    def test_chat_parallel_messages_are_not_mixed(self):
+        server = self.server(&quot;chat-server&quot;)
+        a = self.peer(server, &quot;A&quot;)
+        b = self.peer(server, &quot;B&quot;)
+        c = self.peer(server, &quot;C&quot;)
+
+        def send_many(peer, prefix):
+            for i in range(10):
+                peer.send({&quot;type&quot;: &quot;message&quot;, &quot;text&quot;: prefix + str(i)})
+
+        with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+            futures = [pool.submit(send_many, a, &quot;A&quot;), pool.submit(send_many, b, &quot;B&quot;)]
+            for future in futures:
+                future.result(timeout=3)
+        messages = [c.until(&quot;message&quot;)[&quot;text&quot;] for _ in range(20)]
+        self.assertEqual(set(messages), {prefix + str(i) for prefix in &quot;AB&quot; for i in range(10)})
+
+    def test_chat_fragmented_and_combined_frames(self):
+        server = self.server(&quot;chat-server&quot;)
+        a = self.peer(server, &quot;A&quot;)
+        b = self.peer(server, &quot;B&quot;)
+        payload = (
+            '{&quot;type&quot;:&quot;message&quot;,&quot;text&quot;:&quot;Привет&quot;}\n' + '{&quot;type&quot;:&quot;message&quot;,&quot;text&quot;:&quot;Второе&quot;}\n'
+        ).encode()
+        for byte in payload:
+            a.sock.sendall(bytes([byte]))
+        self.assertEqual(b.until(&quot;message&quot;)[&quot;text&quot;], &quot;Привет&quot;)
+        self.assertEqual(b.until(&quot;message&quot;)[&quot;text&quot;], &quot;Второе&quot;)
+
+    def test_chat_real_client(self):
+        server = self.server(&quot;chat-server&quot;)
+        observer = self.peer(server, &quot;Наблюдатель&quot;)
+        result = subprocess.run(
+            [
+                sys.executable,
+                str(RUN),
+                &quot;chat-client&quot;,
+                &quot;--port&quot;,
+                str(server.port),
+                &quot;--name&quot;,
+                &quot;Александр&quot;,
+            ],
+            input=&quot;Проверка клиента\n/quit\n&quot;,
+            text=True,
+            capture_output=True,
+            timeout=5,
+        )
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn(&quot;Вы вышли из чата&quot;, result.stdout)
+        self.assertEqual(observer.until(&quot;message&quot;)[&quot;text&quot;], &quot;Проверка клиента&quot;)
+
+    def test_grades_grouping_redirect_and_persistence(self):
+        data = Path(self.temp.name) / &quot;grades.json&quot;
+        server = self.server(&quot;grades-server&quot;, &quot;--data&quot;, data)
+        for subject, grade in [(&quot;Математика&quot;, 5), (&quot;Математика&quot;, 4), (&quot;Физика&quot;, 3)]:
+            status, headers, _ = post_form(server, subject, grade, True)
+            self.assertEqual(status, 303)
+            self.assertEqual(headers[&quot;Location&quot;], &quot;/&quot;)
+        self.assertEqual(json.loads(data.read_text()), {&quot;Математика&quot;: [5, 4], &quot;Физика&quot;: [3]})
+        server.close()
+        restarted = self.server(&quot;grades-server&quot;, &quot;--data&quot;, data)
+        status, _, body = http_exchange(restarted, b&quot;GET / HTTP/1.1\r\n\r\n&quot;)
+        self.assertEqual(status, 200)
+        self.assertIn(&quot;5, 4&quot;, body.decode())
+        self.assertEqual(body.decode().count(&quot;&lt;td&gt;Математика&lt;/td&gt;&quot;), 1)
+
+    def test_grades_validation_and_html_escaping(self):
+        data = Path(self.temp.name) / &quot;grades.json&quot;
+        server = self.server(&quot;grades-server&quot;, &quot;--data&quot;, data)
+        for subject, grade in [(&quot;&quot;, 5), (&quot;Математика&quot;, 6), (&quot;Математика&quot;, &quot;abc&quot;), (&quot;x&quot; * 81, 5)]:
+            self.assertEqual(post_form(server, subject, grade)[0], 400)
+        self.assertFalse(data.exists())
+        self.assertEqual(post_form(server, &quot;&lt;script&gt;alert(1)&lt;/script&gt;&quot;, 5)[0], 303)
+        body = http_exchange(server, b&quot;GET / HTTP/1.1\r\n\r\n&quot;)[2].decode()
+        self.assertNotIn(&quot;&lt;script&gt;&quot;, body)
+        self.assertIn(&quot;&amp;lt;script&amp;gt;&quot;, body)
+
+    def test_grades_content_type_and_duplicate_fields(self):
+        server = self.server(&quot;grades-server&quot;, &quot;--data&quot;, Path(self.temp.name) / &quot;grades.json&quot;)
+        body = b&quot;subject=Math&amp;grade=5&amp;grade=4&quot;
+        head = b&quot;POST /grades HTTP/1.1\r\nContent-Type: application/x-www-form-urlencoded\r\nContent-Length: &quot;
+        self.assertEqual(
+            http_exchange(server, head + str(len(body)).encode() + b&quot;\r\n\r\n&quot; + body)[0], 400
+        )
+        self.assertEqual(
+            http_exchange(
+                server,
+                b&quot;POST /grades HTTP/1.1\r\nContent-Type: application/json\r\nContent-Length: 2\r\n\r\n{}&quot;,
+            )[0],
+            415,
+        )
+
+
+if __name__ == &quot;__main__&quot;:
+    unittest.main(verbosity=2)
+</code></pre>
+<h2 id="toolsverifypy">tools/verify.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Тесты + настоящая сетевая демонстрация. Записывает docs/evidence.md.&quot;&quot;&quot;
+
+from contextlib import ExitStack
+from datetime import datetime
+import json
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / &quot;tests&quot;))
+from test_lab import LiveServer, ChatPeer, http_exchange, post_form
+
+
+def main():
+    check = subprocess.run(
+        [sys.executable, &quot;-m&quot;, &quot;unittest&quot;, &quot;discover&quot;, &quot;-s&quot;, &quot;tests&quot;, &quot;-v&quot;],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+    )
+    print(check.stdout + check.stderr)
+    if check.returncode:
+        raise SystemExit(check.returncode)
+    samples = []
+    with tempfile.TemporaryDirectory(prefix=&quot;lr1-demo-&quot;) as temporary, ExitStack() as stack:
+
+        def server(command, *args):
+            instance = LiveServer(command, temporary, *args)
+            stack.callback(instance.close)
+            return instance
+
+        udp = server(&quot;udp-server&quot;)
+        result = subprocess.run(
+            [sys.executable, str(ROOT / &quot;run.py&quot;), &quot;udp-client&quot;, &quot;--port&quot;, str(udp.port)],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            check=True,
+            timeout=5,
+        )
+        samples.append(
+            &quot;## 1. UDP\n\nСервер:\n\n```text\n{}\n```\n\nКлиент:\n\n```text\n{}\n```&quot;.format(
+                udp.log.read_text().strip(), result.stdout.strip()
+            )
+        )
+        calc = server(&quot;calc-server&quot;)
+        result = subprocess.run(
+            [sys.executable, str(ROOT / &quot;run.py&quot;), &quot;calc-client&quot;, &quot;--port&quot;, str(calc.port)],
+            cwd=ROOT,
+            input=&quot;3\n4\n&quot;,
+            capture_output=True,
+            text=True,
+            check=True,
+            timeout=5,
+        )
+        samples.append(
+            &quot;## 2. Пифагор\n\nВвод: `3`, затем `4`.\n\n```text\n{}\n```&quot;.format(
+                result.stdout.strip()
+            )
+        )
+        html = server(&quot;html-server&quot;)
+        status, headers, body = http_exchange(html, b&quot;GET / HTTP/1.1\r\nHost: localhost\r\n\r\n&quot;)
+        assert status == 200 and &quot;Прель Александр&quot; in body.decode()
+        samples.append(
+            &quot;## 3. HTML\n\n```text\nHTTP status: {}\nContent-Type: {}\nContent-Length: {}\nПолучено байт: {}\nПрель Александр присутствует в HTML: True\n```&quot;.format(
+                status, headers[&quot;Content-Type&quot;], headers[&quot;Content-Length&quot;], len(body)
+            )
+        )
+        chat = server(&quot;chat-server&quot;)
+        peers = [ChatPeer(chat, name) for name in [&quot;Александр&quot;, &quot;Борис&quot;, &quot;Вера&quot;]]
+        for peer in peers:
+            stack.callback(peer.close)
+        peers[0].send({&quot;type&quot;: &quot;message&quot;, &quot;text&quot;: &quot;Привет, участники!&quot;})
+        events = [peers[1].until(&quot;message&quot;), peers[2].until(&quot;message&quot;)]
+        peers[2].send({&quot;type&quot;: &quot;quit&quot;})
+        bye = peers[2].until(&quot;bye&quot;)
+        leave = peers[1].until(&quot;leave&quot;)
+        samples.append(
+            &quot;## 4. Три клиента чата\n\n```text\nБорис получил: {}\nВера получила: {}\nВера вышла: {}\nБорис увидел выход: {}\n```&quot;.format(
+                *(json.dumps(event, ensure_ascii=False) for event in events + [bye, leave])
+            )
+        )
+        data = Path(temporary) / &quot;grades.json&quot;
+        grades = server(&quot;grades-server&quot;, &quot;--data&quot;, data)
+        statuses = [post_form(grades, &quot;Математика&quot;, grade)[0] for grade in (5, 4)]
+        grades.close()
+        restarted = server(&quot;grades-server&quot;, &quot;--data&quot;, data)
+        status, _, body = http_exchange(restarted, b&quot;GET / HTTP/1.1\r\n\r\n&quot;)
+        grouped = body.decode().count(&quot;&lt;td&gt;Математика&lt;/td&gt;&quot;) == 1 and &quot;5, 4&quot; in body.decode()
+        assert statuses == [303, 303] and grouped
+        samples.append(
+            &quot;## 5. Журнал оценок\n\n```text\nСтатусы двух POST: {}\nGET после перезапуска: {}\nОдна строка Математика с оценками 5, 4: {}\n```\n\nСохранённый файл:\n\n```json\n{}\n```&quot;.format(
+                statuses, status, grouped, data.read_text().strip()
+            )
+        )
+    report = (
+        &quot;# Протокол проверки\n\nПрель Александр · К3441.\n\n&quot;
+        &quot;Запуск: {} (Москва). Python {}.\n\n&quot;
+        &quot;Результаты ниже получены программой `python3 tools/verify.py` через реальные локальные соединения. &quot;
+        &quot;Тестовые серверы работают на свободных портах и завершаются после проверки. &quot;
+        &quot;Журнал демонстрации временный, пользовательские оценки не изменяются.\n\n&quot;
+        &quot;## Автоматические тесты\n\n```text\n{}\n```\n\n{}&quot;
+    ).format(
+        datetime.now(ZoneInfo(&quot;Europe/Moscow&quot;)).strftime(&quot;%Y-%m-%d %H:%M&quot;),
+        sys.version.split()[0],
+        (check.stdout + check.stderr).strip(),
+        &quot;\n\n&quot;.join(samples),
+    )
+    (ROOT / &quot;docs/evidence.md&quot;).write_text(report + &quot;\n&quot;, encoding=&quot;utf-8&quot;)
+    print(&quot;Протокол сохранён: docs/evidence.md&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre>
+<h2 id="udp_clientpy">udp_client.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Задание 1. Отправка Hello, server и ожидание ответа с тайм-аутом.&quot;&quot;&quot;
+
+import socket
+from net_utils import arguments
+
+
+def main(argv=None):
+    args = arguments(&quot;UDP-клиент приветствий&quot;, 9001).parse_args(argv)
+    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as client:
+        client.settimeout(3)
+        client.sendto(b&quot;Hello, server&quot;, (args.host, args.port))
+        data, _ = client.recvfrom(4096)
+        print(data.decode(&quot;utf-8&quot;))
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre>
+<h2 id="udp_serverpy">udp_server.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Задание 1. UDP: одна датаграмма запроса — одна датаграмма ответа.&quot;&quot;&quot;
+
+import socket
+from net_utils import arguments
+
+
+def main(argv=None):
+    args = arguments(&quot;UDP-сервер приветствий&quot;, 9001).parse_args(argv)
+    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as server:
+        server.bind((args.host, args.port))
+        print(&quot;UDP-сервер {}:{}&quot;.format(args.host, args.port), flush=True)
+        while True:
+            data, address = server.recvfrom(4096)
+            try:
+                message = data.decode(&quot;utf-8&quot;)
+            except UnicodeDecodeError:
+                server.sendto(b&quot;Invalid UTF-8&quot;, address)
+                continue
+            print(&quot;{}: {}&quot;.format(address, message), flush=True)
+            server.sendto(b&quot;Hello, client&quot;, address)
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

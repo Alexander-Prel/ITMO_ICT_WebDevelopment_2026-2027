@@ -1,0 +1,3102 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        <link rel="canonical" href="https://alexander-prel.github.io/ITMO_ICT_WebDevelopment_2026-2027/lr2/source.html">
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>Код - Веб-программирование · Прель Александр · К3441</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="../index.html">Веб-программирование · Прель Александр · К3441</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="../index.html" class="nav-link">Главная</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Лабораторная работа 1</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../lr1/index.html" class="dropdown-item">Обзор</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/report.html" class="dropdown-item">Отчёт</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/guide.html" class="dropdown-item">Запуск</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/evidence.html" class="dropdown-item">Проверка</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/source.html" class="dropdown-item">Код</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Лабораторная работа 2</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="index.html" class="dropdown-item">Обзор</a>
+</li>
+                                    
+<li>
+    <a href="report.html" class="dropdown-item">Отчёт</a>
+</li>
+                                    
+<li>
+    <a href="guide.html" class="dropdown-item">Запуск</a>
+</li>
+                                    
+<li>
+    <a href="practices.html" class="dropdown-item">Практики</a>
+</li>
+                                    
+<li>
+    <a href="evidence.html" class="dropdown-item">Проверка</a>
+</li>
+                                    
+<li>
+    <a href="source.html" class="dropdown-item active" aria-current="page">Код</a>
+</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="evidence.html" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" class="nav-link disabled">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#2" class="nav-link">Исходный код ЛР2</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#django_project_prelinitpy" class="nav-link">django_project_prel/init.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#django_project_preljinja2py" class="nav-link">django_project_prel/jinja2.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#django_project_prelsettingspy" class="nav-link">django_project_prel/settings.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#django_project_prelurlspy" class="nav-link">django_project_prel/urls.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#django_project_prelwsgipy" class="nav-link">django_project_prel/wsgi.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#hotelsinitpy" class="nav-link">hotels/init.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#hotelsadminpy" class="nav-link">hotels/admin.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#hotelsformspy" class="nav-link">hotels/forms.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#hotelsmanagementinitpy" class="nav-link">hotels/management/init.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#hotelsmanagementcommandsinitpy" class="nav-link">hotels/management/commands/init.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#hotelsmanagementcommandsseed_hotelspy" class="nav-link">hotels/management/commands/seed_hotels.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#hotelsmigrations0001_initialpy" class="nav-link">hotels/migrations/0001_initial.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#hotelsmigrationsinitpy" class="nav-link">hotels/migrations/init.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#hotelsmodelspy" class="nav-link">hotels/models.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#hotelstestspy" class="nav-link">hotels/tests.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#hotelsurlspy" class="nav-link">hotels/urls.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#hotelsviewspy" class="nav-link">hotels/views.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#managepy" class="nav-link">manage.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#project_first_appinitpy" class="nav-link">project_first_app/init.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#project_first_appadminpy" class="nav-link">project_first_app/admin.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#project_first_appformspy" class="nav-link">project_first_app/forms.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#project_first_appmanagementinitpy" class="nav-link">project_first_app/management/init.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#project_first_appmanagementcommandsinitpy" class="nav-link">project_first_app/management/commands/init.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#project_first_appmanagementcommandsseed_demopy" class="nav-link">project_first_app/management/commands/seed_demo.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#project_first_appmigrations0001_initialpy" class="nav-link">project_first_app/migrations/0001_initial.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#project_first_appmigrationsinitpy" class="nav-link">project_first_app/migrations/init.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#project_first_appmodelspy" class="nav-link">project_first_app/models.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#project_first_apppermissionspy" class="nav-link">project_first_app/permissions.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#project_first_appsearchpy" class="nav-link">project_first_app/search.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#project_first_apptestspy" class="nav-link">project_first_app/tests.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#project_first_appurlspy" class="nav-link">project_first_app/urls.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#project_first_appviewspy" class="nav-link">project_first_app/views.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#requirementstxt" class="nav-link">requirements.txt</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#staticappcss" class="nav-link">static/app.css</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#templatesbasejinja" class="nav-link">templates/base.jinja</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#templatesconfirm_deletejinja" class="nav-link">templates/confirm_delete.jinja</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#templatesformjinja" class="nav-link">templates/form.jinja</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#templateshotelsbooking_deletejinja" class="nav-link">templates/hotels/booking_delete.jinja</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#templateshotelsbooking_formjinja" class="nav-link">templates/hotels/booking_form.jinja</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#templateshotelsbookingsjinja" class="nav-link">templates/hotels/bookings.jinja</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#templateshotelscatalogjinja" class="nav-link">templates/hotels/catalog.jinja</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#templateshotelsguestsjinja" class="nav-link">templates/hotels/guests.jinja</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#templateshotelsroomjinja" class="nav-link">templates/hotels/room.jinja</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#templateshotelsstaff_bookingsjinja" class="nav-link">templates/hotels/staff_bookings.jinja</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#templateshotelsstaff_filtersjinja" class="nav-link">templates/hotels/staff_filters.jinja</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#templatesloginjinja" class="nav-link">templates/login.jinja</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#templatesownerhtml" class="nav-link">templates/owner.html</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#templatespaginationjinja" class="nav-link">templates/pagination.jinja</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#templatespracticecarjinja" class="nav-link">templates/practice/car.jinja</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#templatespracticecarsjinja" class="nav-link">templates/practice/cars.jinja</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#templatespracticeownerjinja" class="nav-link">templates/practice/owner.jinja</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#templatespracticeownersjinja" class="nav-link">templates/practice/owners.jinja</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#toolslocal_djangopy" class="nav-link">tools/local_django.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#toolslr2py" class="nav-link">tools/lr2.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#toolsverify_djangopy" class="nav-link">tools/verify_django.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#toolsverify_lr2py" class="nav-link">tools/verify_lr2.py</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="2">Исходный код ЛР2</h1>
+<p>Прель Александр · К3441</p>
+<h2 id="django_project_prelinitpy">django_project_prel/<strong>init</strong>.py</h2>
+<pre><code class="language-python">
+</code></pre>
+<h2 id="django_project_preljinja2py">django_project_prel/jinja2.py</h2>
+<pre><code class="language-python">from django.templatetags.static import static
+from django.urls import reverse
+from django.utils import timezone
+from datetime import datetime
+from jinja2 import Environment
+
+
+def environment(**options):
+    env = Environment(**options)
+
+    def page_link(request, page):
+        params = request.GET.copy()
+        params[&quot;page&quot;] = page
+        return &quot;?&quot; + params.urlencode()
+
+    env.globals.update(static=static, url=reverse, page_link=page_link)
+
+    def date_ru(value):
+        if not value:
+            return &quot;—&quot;
+        if isinstance(value, datetime):
+            return timezone.localtime(value).strftime(&quot;%d.%m.%Y %H:%M&quot;)
+        return value.strftime(&quot;%d.%m.%Y&quot;)
+
+    env.filters[&quot;date_ru&quot;] = date_ru
+    return env
+</code></pre>
+<h2 id="django_project_prelsettingspy">django_project_prel/settings.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Локальная ЛР2: PostgreSQL, Jinja2 для сайта, DTL для штатного Django Admin.&quot;&quot;&quot;
+
+import json
+import os
+from pathlib import Path
+from django.core.exceptions import ImproperlyConfigured
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+WORKSPACE = BASE_DIR
+CONFIG_FILE = WORKSPACE / &quot;.local/lr2/config.json&quot;
+local = json.loads(CONFIG_FILE.read_text()) if CONFIG_FILE.exists() else {}
+SECRET_KEY = os.environ.get(&quot;DJANGO_SECRET_KEY&quot;, local.get(&quot;secret_key&quot;, &quot;&quot;))
+if not SECRET_KEY:
+    raise ImproperlyConfigured(&quot;Выполните python3 tools/lr2.py setup из корня проекта&quot;)
+DEBUG = os.environ.get(&quot;DJANGO_DEBUG&quot;, &quot;1&quot;) == &quot;1&quot;
+ALLOWED_HOSTS = [&quot;127.0.0.1&quot;, &quot;localhost&quot;, &quot;testserver&quot;]
+INSTALLED_APPS = [
+    &quot;django.contrib.admin&quot;,
+    &quot;django.contrib.auth&quot;,
+    &quot;django.contrib.contenttypes&quot;,
+    &quot;django.contrib.sessions&quot;,
+    &quot;django.contrib.messages&quot;,
+    &quot;django.contrib.staticfiles&quot;,
+    &quot;project_first_app&quot;,
+    &quot;hotels&quot;,
+]
+MIDDLEWARE = [
+    &quot;django.middleware.security.SecurityMiddleware&quot;,
+    &quot;django.contrib.sessions.middleware.SessionMiddleware&quot;,
+    &quot;django.middleware.common.CommonMiddleware&quot;,
+    &quot;django.middleware.csrf.CsrfViewMiddleware&quot;,
+    &quot;django.contrib.auth.middleware.AuthenticationMiddleware&quot;,
+    &quot;django.contrib.messages.middleware.MessageMiddleware&quot;,
+    &quot;django.middleware.clickjacking.XFrameOptionsMiddleware&quot;,
+]
+ROOT_URLCONF = &quot;django_project_prel.urls&quot;
+TEMPLATES = [
+    {
+        &quot;BACKEND&quot;: &quot;django.template.backends.jinja2.Jinja2&quot;,
+        &quot;DIRS&quot;: [BASE_DIR / &quot;templates&quot;],
+        &quot;APP_DIRS&quot;: True,
+        &quot;OPTIONS&quot;: {
+            &quot;environment&quot;: &quot;django_project_prel.jinja2.environment&quot;,
+            &quot;context_processors&quot;: [
+                &quot;django.contrib.auth.context_processors.auth&quot;,
+                &quot;django.contrib.messages.context_processors.messages&quot;,
+            ],
+        },
+    },
+    {
+        &quot;BACKEND&quot;: &quot;django.template.backends.django.DjangoTemplates&quot;,
+        &quot;DIRS&quot;: [],
+        &quot;APP_DIRS&quot;: True,
+        &quot;OPTIONS&quot;: {
+            &quot;context_processors&quot;: [
+                &quot;django.template.context_processors.debug&quot;,
+                &quot;django.template.context_processors.request&quot;,
+                &quot;django.contrib.auth.context_processors.auth&quot;,
+                &quot;django.contrib.messages.context_processors.messages&quot;,
+            ]
+        },
+    },
+]
+WSGI_APPLICATION = &quot;django_project_prel.wsgi.application&quot;
+DATABASES = {
+    &quot;default&quot;: {
+        &quot;ENGINE&quot;: &quot;django.db.backends.postgresql&quot;,
+        &quot;NAME&quot;: os.environ.get(&quot;PGDATABASE&quot;, &quot;prel_lr2&quot;),
+        &quot;USER&quot;: os.environ.get(&quot;PGUSER&quot;, &quot;lr2_admin&quot;),
+        &quot;PASSWORD&quot;: os.environ.get(&quot;PGPASSWORD&quot;, local.get(&quot;db_password&quot;, &quot;&quot;)),
+        &quot;HOST&quot;: os.environ.get(&quot;PGHOST&quot;, &quot;127.0.0.1&quot;),
+        &quot;PORT&quot;: os.environ.get(&quot;PGPORT&quot;, &quot;55432&quot;),
+        &quot;TEST&quot;: {&quot;NAME&quot;: &quot;test_prel_lr2&quot;},
+    }
+}
+AUTH_USER_MODEL = &quot;project_first_app.User&quot;
+AUTH_PASSWORD_VALIDATORS = [
+    {&quot;NAME&quot;: &quot;django.contrib.auth.password_validation.UserAttributeSimilarityValidator&quot;},
+    {&quot;NAME&quot;: &quot;django.contrib.auth.password_validation.MinimumLengthValidator&quot;},
+    {&quot;NAME&quot;: &quot;django.contrib.auth.password_validation.CommonPasswordValidator&quot;},
+    {&quot;NAME&quot;: &quot;django.contrib.auth.password_validation.NumericPasswordValidator&quot;},
+]
+LANGUAGE_CODE = &quot;ru-ru&quot;
+TIME_ZONE = &quot;Europe/Moscow&quot;
+USE_I18N = True
+USE_L10N = True
+USE_TZ = True
+STATIC_URL = &quot;/static/&quot;
+STATICFILES_DIRS = [BASE_DIR / &quot;static&quot;]
+STATIC_ROOT = BASE_DIR / &quot;staticfiles&quot;
+DEFAULT_AUTO_FIELD = &quot;django.db.models.BigAutoField&quot;
+LOGIN_URL = &quot;/accounts/login/&quot;
+LOGIN_REDIRECT_URL = &quot;/&quot;
+LOGOUT_REDIRECT_URL = &quot;/&quot;
+SESSION_COOKIE_HTTPONLY = True
+CSRF_COOKIE_HTTPONLY = True
+X_FRAME_OPTIONS = &quot;DENY&quot;
+</code></pre>
+<h2 id="django_project_prelurlspy">django_project_prel/urls.py</h2>
+<pre><code class="language-python">from django.contrib import admin
+from django.contrib.auth.views import LoginView
+from django.urls import include, path
+from project_first_app import views
+from hotels import views as hotel_views
+
+urlpatterns = [
+    path(&quot;&quot;, hotel_views.room_list, name=&quot;home&quot;),
+    path(&quot;hotels/&quot;, include(&quot;hotels.urls&quot;)),
+    path(&quot;admin/&quot;, admin.site.urls),
+    path(&quot;accounts/login/&quot;, LoginView.as_view(template_name=&quot;login.jinja&quot;), name=&quot;login&quot;),
+    path(&quot;accounts/register/&quot;, views.register, name=&quot;register&quot;),
+    path(&quot;accounts/logout/&quot;, views.logout_user, name=&quot;logout&quot;),
+    path(&quot;practice/&quot;, include(&quot;project_first_app.urls&quot;)),
+    path(&quot;owner/&lt;int:owner_id&gt;/&quot;, views.owner_detail),
+]
+</code></pre>
+<h2 id="django_project_prelwsgipy">django_project_prel/wsgi.py</h2>
+<pre><code class="language-python">import os
+from django.core.wsgi import get_wsgi_application
+
+os.environ.setdefault(&quot;DJANGO_SETTINGS_MODULE&quot;, &quot;django_project_prel.settings&quot;)
+application = get_wsgi_application()
+</code></pre>
+<h2 id="hotelsinitpy">hotels/<strong>init</strong>.py</h2>
+<pre><code class="language-python">
+</code></pre>
+<h2 id="hotelsadminpy">hotels/admin.py</h2>
+<pre><code class="language-python">from django.contrib import admin
+from .models import Hotel, Room, Amenity, Booking, Review
+from project_first_app.search import UnicodeSearchAdminMixin
+
+
+@admin.register(Hotel)
+class HotelAdmin(UnicodeSearchAdminMixin, admin.ModelAdmin):
+    list_display = [&quot;name&quot;, &quot;city&quot;, &quot;owner_name&quot;, &quot;address&quot;]
+    search_fields = [&quot;name&quot;, &quot;city&quot;, &quot;owner_name&quot;]
+    list_filter = [&quot;city&quot;]
+
+
+@admin.register(Room)
+class RoomAdmin(UnicodeSearchAdminMixin, admin.ModelAdmin):
+    list_display = [&quot;number&quot;, &quot;hotel&quot;, &quot;room_type&quot;, &quot;price&quot;, &quot;capacity&quot;]
+    list_filter = [&quot;hotel&quot;, &quot;room_type&quot;, &quot;amenities&quot;]
+    search_fields = [&quot;number&quot;, &quot;hotel__name&quot;]
+    filter_horizontal = [&quot;amenities&quot;]
+    list_select_related = [&quot;hotel&quot;]
+
+
+@admin.register(Booking)
+class BookingAdmin(UnicodeSearchAdminMixin, admin.ModelAdmin):
+    list_display = [&quot;id&quot;, &quot;user&quot;, &quot;room&quot;, &quot;check_in&quot;, &quot;check_out&quot;, &quot;status&quot;]
+    list_filter = [&quot;status&quot;, &quot;room__hotel&quot;, &quot;check_in&quot;]
+    search_fields = [&quot;user__username&quot;, &quot;user__first_name&quot;, &quot;user__last_name&quot;, &quot;room__hotel__name&quot;]
+    readonly_fields = [&quot;price_per_night&quot;, &quot;checked_in_at&quot;, &quot;checked_out_at&quot;, &quot;created_at&quot;]
+    list_select_related = [&quot;user&quot;, &quot;room__hotel&quot;]
+
+    def has_delete_permission(self, request, obj=None):
+        # Историю фактического проживания сохраняем для отчёта.
+        return False
+
+
+@admin.register(Review)
+class ReviewAdmin(UnicodeSearchAdminMixin, admin.ModelAdmin):
+    list_display = [&quot;room&quot;, &quot;user&quot;, &quot;rating&quot;, &quot;stay_start&quot;, &quot;stay_end&quot;]
+    list_filter = [&quot;rating&quot;, &quot;room__hotel&quot;]
+    search_fields = [&quot;text&quot;, &quot;user__username&quot;]
+    list_select_related = [&quot;room__hotel&quot;, &quot;user&quot;]
+
+
+admin.site.register(Amenity)
+admin.site.site_header = &quot;ЛР2 · Управление отелями и практиками&quot;
+admin.site.site_title = &quot;Прель Александр · К3441&quot;
+admin.site.index_title = &quot;Управление учебными данными&quot;
+</code></pre>
+<h2 id="hotelsformspy">hotels/forms.py</h2>
+<pre><code class="language-python">from django import forms
+from django.utils import timezone
+from .models import Booking, Review, Hotel, Room, Amenity
+
+
+class RoomFilterForm(forms.Form):
+    q = forms.CharField(label=&quot;Поиск по отелю и городу&quot;, required=False)
+    hotel = forms.ModelChoiceField(
+        label=&quot;Отель&quot;, queryset=Hotel.objects.all(), required=False, empty_label=&quot;Все отели&quot;
+    )
+    room_type = forms.ChoiceField(
+        label=&quot;Тип номера&quot;, choices=[(&quot;&quot;, &quot;Любой тип&quot;)] + Room.TYPES, required=False
+    )
+    guests = forms.IntegerField(label=&quot;Гостей&quot;, min_value=1, max_value=20, required=False)
+    max_price = forms.DecimalField(
+        label=&quot;Цена до, ₽ / ночь&quot;, min_value=1, max_digits=10, decimal_places=2, required=False
+    )
+    amenity = forms.ModelChoiceField(
+        label=&quot;Удобство&quot;, queryset=Amenity.objects.all(), required=False, empty_label=&quot;Любое&quot;
+    )
+    check_in = forms.DateField(
+        label=&quot;Заезд&quot;, required=False, widget=forms.DateInput(attrs={&quot;type&quot;: &quot;date&quot;})
+    )
+    check_out = forms.DateField(
+        label=&quot;Выезд&quot;, required=False, widget=forms.DateInput(attrs={&quot;type&quot;: &quot;date&quot;})
+    )
+
+    def clean(self):
+        data = super().clean()
+        start, end = data.get(&quot;check_in&quot;), data.get(&quot;check_out&quot;)
+        if bool(start) != bool(end):
+            raise forms.ValidationError(&quot;Для поиска свободных номеров укажите обе даты.&quot;)
+        if start and end:
+            if start &lt; timezone.localdate():
+                self.add_error(&quot;check_in&quot;, &quot;Дата заезда не может быть в прошлом.&quot;)
+            if end &lt;= start:
+                self.add_error(&quot;check_out&quot;, &quot;Выезд должен быть позже заезда.&quot;)
+        return data
+
+
+class BookingForm(forms.ModelForm):
+    class Meta:
+        model = Booking
+        fields = [&quot;check_in&quot;, &quot;check_out&quot;, &quot;guests&quot;]
+        widgets = {
+            key: forms.DateInput(attrs={&quot;type&quot;: &quot;date&quot;}, format=&quot;%Y-%m-%d&quot;)
+            for key in [&quot;check_in&quot;, &quot;check_out&quot;]
+        }
+
+    def clean_check_in(self):
+        value = self.cleaned_data[&quot;check_in&quot;]
+        if value &lt; timezone.localdate():
+            raise forms.ValidationError(&quot;Дата заезда не может быть в прошлом.&quot;)
+        return value
+
+
+class ReviewForm(forms.ModelForm):
+    class Meta:
+        model = Review
+        fields = [&quot;stay_start&quot;, &quot;stay_end&quot;, &quot;rating&quot;, &quot;text&quot;]
+        widgets = {
+            &quot;stay_start&quot;: forms.DateInput(attrs={&quot;type&quot;: &quot;date&quot;}, format=&quot;%Y-%m-%d&quot;),
+            &quot;stay_end&quot;: forms.DateInput(attrs={&quot;type&quot;: &quot;date&quot;}, format=&quot;%Y-%m-%d&quot;),
+            &quot;text&quot;: forms.Textarea(attrs={&quot;rows&quot;: 5}),
+            &quot;rating&quot;: forms.NumberInput(attrs={&quot;min&quot;: 1, &quot;max&quot;: 10}),
+        }
+</code></pre>
+<h2 id="hotelsmanagementinitpy">hotels/management/<strong>init</strong>.py</h2>
+<pre><code class="language-python">
+</code></pre>
+<h2 id="hotelsmanagementcommandsinitpy">hotels/management/commands/<strong>init</strong>.py</h2>
+<pre><code class="language-python">
+</code></pre>
+<h2 id="hotelsmanagementcommandsseed_hotelspy">hotels/management/commands/seed_hotels.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Вымышленные отели и относительные даты для первого локального запуска.&quot;&quot;&quot;
+
+from datetime import timedelta
+from decimal import Decimal
+from django.core.management.base import BaseCommand
+from django.db import transaction
+from django.utils import timezone
+from project_first_app.models import User
+from hotels.models import Amenity, Hotel, Room, Booking, Review
+
+
+class Command(BaseCommand):
+    help = &quot;Добавить демонстрационные отели, не перезаписывая существующие записи&quot;
+
+    @transaction.atomic
+    def handle(self, *args, **options):
+        amenities = [
+            Amenity.objects.get_or_create(name=name)[0]
+            for name in [&quot;Wi-Fi&quot;, &quot;Завтрак&quot;, &quot;Рабочее место&quot;, &quot;Вид на воду&quot;, &quot;Кондиционер&quot;]
+        ]
+        rooms = []
+        data = [
+            (
+                &quot;Тихий берег&quot;,
+                &quot;Санкт-Петербург&quot;,
+                &quot;Набережная Учебная, 12&quot;,
+                &quot;ООО «Берег Демо»&quot;,
+                &quot;Небольшой городской отель у воды. Тихий двор, библиотека и неспешные завтраки.&quot;,
+                4200,
+            ),
+            (
+                &quot;Лесная линия&quot;,
+                &quot;Петрозаводск&quot;,
+                &quot;Лесной переулок, 7&quot;,
+                &quot;ООО «Линия Демо»&quot;,
+                &quot;Светлые комнаты рядом с парком. Удобная отправная точка для прогулок и поездок к озеру.&quot;,
+                3500,
+            ),
+            (
+                &quot;Дом на холме&quot;,
+                &quot;Казань&quot;,
+                &quot;Улица Примерная, 24&quot;,
+                &quot;ИП Учебный Д. Д.&quot;,
+                &quot;Камерный отель в старой части города. Современные номера и тёплый общий зал.&quot;,
+                3900,
+            ),
+        ]
+        for name, city, address, owner, description, base_price in data:
+            hotel, _ = Hotel.objects.get_or_create(
+                name=name,
+                city=city,
+                defaults={&quot;address&quot;: address, &quot;owner_name&quot;: owner, &quot;description&quot;: description},
+            )
+            for index, (kind, label) in enumerate(Room.TYPES):
+                room, created = Room.objects.get_or_create(
+                    hotel=hotel,
+                    number=str(101 + index),
+                    defaults={
+                        &quot;room_type&quot;: kind,
+                        &quot;price&quot;: Decimal(base_price + index * 1800),
+                        &quot;capacity&quot;: index + 2,
+                        &quot;description&quot;: {
+                            &quot;standard&quot;: &quot;Уютный номер с двуспальной кроватью, письменным столом и собственной ванной.&quot;,
+                            &quot;studio&quot;: &quot;Просторная студия с зоной отдыха, большим окном и дополнительным спальным местом.&quot;,
+                            &quot;suite&quot;: &quot;Две отдельные зоны для сна и отдыха. Большой стол, диван и спокойный вид из окна.&quot;,
+                        }[kind],
+                    },
+                )
+                if created:
+                    room.amenities.set(
+                        amenities[:3] + ([amenities[3]] if index == 2 else [amenities[4]])
+                    )
+                rooms.append(room)
+        student = User.objects.get(username=&quot;student&quot;)
+        today, now = timezone.localdate(), timezone.now()
+        guest, created = User.objects.get_or_create(
+            username=&quot;guest_demo&quot;, defaults={&quot;first_name&quot;: &quot;Вера&quot;, &quot;last_name&quot;: &quot;Примерова&quot;}
+        )
+        if created:
+            guest.set_unusable_password()
+            guest.save()
+        for room, user, start, end, status in [
+            (rooms[0], student, 3, 6, Booking.BOOKED),
+            (rooms[1], student, 0, 2, Booking.BOOKED),
+            (rooms[3], guest, -5, -2, Booking.CHECKED_OUT),
+            (rooms[4], guest, -1, 2, Booking.CHECKED_IN),
+            (rooms[6], guest, -45, -40, Booking.CHECKED_OUT),
+        ]:
+            if not Booking.objects.filter(room=room, user=user).exists():
+                booking = Booking.objects.create(
+                    room=room,
+                    user=user,
+                    check_in=today + timedelta(days=start),
+                    check_out=today + timedelta(days=end),
+                    guests=2,
+                )
+                if status != Booking.BOOKED:
+                    # Только фикстура: воспроизводим прошлое проживание, не меняя системные часы.
+                    Booking.objects.filter(pk=booking.pk).update(
+                        status=status,
+                        checked_in_at=now + timedelta(days=start),
+                        checked_out_at=now + timedelta(days=end)
+                        if status == Booking.CHECKED_OUT
+                        else None,
+                    )
+        reviews = [
+            &quot;Тихий номер и удобная кровать. Хорошо отдохнули после прогулок.&quot;,
+            &quot;Удобный рабочий стол и быстрый интернет. Завтраки понравились.&quot;,
+            &quot;Чисто, светло, приветливые сотрудники. Вернёмся ещё.&quot;,
+            &quot;Хорошее расположение. Вечером было спокойно.&quot;,
+            &quot;Удобно остановиться на выходные. Всё соответствовало описанию.&quot;,
+            &quot;Просторный номер, достаточно места для вещей.&quot;,
+        ]
+        if not rooms[0].reviews.exists():
+            for index, text in enumerate(reviews):
+                review = Review(
+                    room=rooms[0],
+                    user=guest,
+                    stay_start=today - timedelta(days=10 + index * 3),
+                    stay_end=today - timedelta(days=8 + index * 3),
+                    rating=8 + index % 3,
+                    text=text,
+                )
+                review.full_clean()
+                review.save()
+        self.stdout.write(
+            self.style.SUCCESS(
+                &quot;Созданы 3 демонстрационных отеля, 9 номеров, бронирования и отзывы. Все данные вымышлены.&quot;
+            )
+        )
+</code></pre>
+<h2 id="hotelsmigrations0001_initialpy">hotels/migrations/0001_initial.py</h2>
+<pre><code class="language-python"># Generated by Django 3.2.25 on 2026-11-21 22:11
+
+from django.conf import settings
+import django.core.validators
+from django.db import migrations, models
+import django.db.models.deletion
+import django.db.models.expressions
+
+
+class Migration(migrations.Migration):
+
+    initial = True
+
+    dependencies = [
+        migrations.swappable_dependency(settings.AUTH_USER_MODEL),
+    ]
+
+    operations = [
+        migrations.CreateModel(
+            name='Amenity',
+            fields=[
+                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
+                ('name', models.CharField(max_length=80, unique=True, verbose_name='Удобство')),
+            ],
+            options={
+                'verbose_name': 'удобство',
+                'verbose_name_plural': 'удобства',
+                'ordering': ['name'],
+            },
+        ),
+        migrations.CreateModel(
+            name='Hotel',
+            fields=[
+                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
+                ('name', models.CharField(max_length=120, verbose_name='Название')),
+                ('owner_name', models.CharField(max_length=150, verbose_name='Владелец отеля')),
+                ('city', models.CharField(max_length=100, verbose_name='Город')),
+                ('address', models.CharField(max_length=250, verbose_name='Адрес')),
+                ('description', models.TextField(verbose_name='Описание')),
+            ],
+            options={
+                'verbose_name': 'отель',
+                'verbose_name_plural': 'отели',
+                'ordering': ['city', 'name', 'pk'],
+            },
+        ),
+        migrations.CreateModel(
+            name='Room',
+            fields=[
+                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
+                ('number', models.CharField(max_length=20, verbose_name='Номер комнаты')),
+                ('room_type', models.CharField(choices=[('standard', 'Стандарт'), ('studio', 'Студия'), ('suite', 'Люкс')], max_length=20, verbose_name='Тип номера')),
+                ('price', models.DecimalField(decimal_places=2, max_digits=10, validators=[django.core.validators.MinValueValidator(1)], verbose_name='Цена за ночь, ₽')),
+                ('capacity', models.PositiveSmallIntegerField(validators=[django.core.validators.MinValueValidator(1), django.core.validators.MaxValueValidator(20)], verbose_name='Вместимость')),
+                ('description', models.TextField(verbose_name='Описание номера')),
+                ('amenities', models.ManyToManyField(blank=True, related_name='rooms', to='hotels.Amenity', verbose_name='Удобства')),
+                ('hotel', models.ForeignKey(on_delete=django.db.models.deletion.PROTECT, related_name='rooms', to='hotels.hotel', verbose_name='Отель')),
+            ],
+            options={
+                'verbose_name': 'номер',
+                'verbose_name_plural': 'номера',
+                'ordering': ['hotel__name', 'number', 'pk'],
+            },
+        ),
+        migrations.CreateModel(
+            name='Review',
+            fields=[
+                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
+                ('stay_start', models.DateField(verbose_name='Начало проживания')),
+                ('stay_end', models.DateField(verbose_name='Окончание проживания')),
+                ('text', models.TextField(max_length=3000, verbose_name='Отзыв')),
+                ('rating', models.PositiveSmallIntegerField(validators=[django.core.validators.MinValueValidator(1), django.core.validators.MaxValueValidator(10)], verbose_name='Оценка от 1 до 10')),
+                ('created_at', models.DateTimeField(auto_now_add=True, verbose_name='Опубликован')),
+                ('room', models.ForeignKey(on_delete=django.db.models.deletion.CASCADE, related_name='reviews', to='hotels.room', verbose_name='Номер')),
+                ('user', models.ForeignKey(on_delete=django.db.models.deletion.PROTECT, related_name='reviews', to=settings.AUTH_USER_MODEL, verbose_name='Автор')),
+            ],
+            options={
+                'verbose_name': 'отзыв',
+                'verbose_name_plural': 'отзывы',
+                'ordering': ['-created_at', '-pk'],
+            },
+        ),
+        migrations.CreateModel(
+            name='Booking',
+            fields=[
+                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
+                ('check_in', models.DateField(verbose_name='Дата заезда')),
+                ('check_out', models.DateField(verbose_name='Дата выезда')),
+                ('guests', models.PositiveSmallIntegerField(default=1, validators=[django.core.validators.MinValueValidator(1)], verbose_name='Количество гостей')),
+                ('status', models.CharField(choices=[('booked', 'Забронировано'), ('checked_in', 'Проживает'), ('checked_out', 'Выселен')], default='booked', max_length=20, verbose_name='Состояние')),
+                ('price_per_night', models.DecimalField(decimal_places=2, editable=False, max_digits=10, verbose_name='Цена за ночь при бронировании')),
+                ('checked_in_at', models.DateTimeField(blank=True, editable=False, null=True, verbose_name='Фактическое заселение')),
+                ('checked_out_at', models.DateTimeField(blank=True, editable=False, null=True, verbose_name='Фактическое выселение')),
+                ('created_at', models.DateTimeField(auto_now_add=True, verbose_name='Создано')),
+                ('room', models.ForeignKey(on_delete=django.db.models.deletion.PROTECT, related_name='bookings', to='hotels.room', verbose_name='Номер')),
+                ('user', models.ForeignKey(on_delete=django.db.models.deletion.PROTECT, related_name='bookings', to=settings.AUTH_USER_MODEL, verbose_name='Гость')),
+            ],
+            options={
+                'verbose_name': 'бронирование',
+                'verbose_name_plural': 'бронирования',
+                'ordering': ['-created_at', '-pk'],
+            },
+        ),
+        migrations.AddConstraint(
+            model_name='room',
+            constraint=models.UniqueConstraint(fields=('hotel', 'number'), name='room_number_per_hotel'),
+        ),
+        migrations.AddConstraint(
+            model_name='room',
+            constraint=models.CheckConstraint(check=models.Q(('price__gte', 1)), name='room_positive_price'),
+        ),
+        migrations.AddConstraint(
+            model_name='room',
+            constraint=models.CheckConstraint(check=models.Q(('capacity__gte', 1), ('capacity__lte', 20)), name='room_valid_capacity'),
+        ),
+        migrations.AddConstraint(
+            model_name='review',
+            constraint=models.CheckConstraint(check=models.Q(('rating__gte', 1), ('rating__lte', 10)), name='review_rating_range'),
+        ),
+        migrations.AddConstraint(
+            model_name='review',
+            constraint=models.CheckConstraint(check=models.Q(('stay_end__gt', django.db.models.expressions.F('stay_start'))), name='review_valid_dates'),
+        ),
+        migrations.AddConstraint(
+            model_name='booking',
+            constraint=models.CheckConstraint(check=models.Q(('check_out__gt', django.db.models.expressions.F('check_in'))), name='booking_valid_dates'),
+        ),
+        migrations.AddConstraint(
+            model_name='booking',
+            constraint=models.CheckConstraint(check=models.Q(('guests__gte', 1)), name='booking_positive_guests'),
+        ),
+    ]
+</code></pre>
+<h2 id="hotelsmigrationsinitpy">hotels/migrations/<strong>init</strong>.py</h2>
+<pre><code class="language-python">
+</code></pre>
+<h2 id="hotelsmodelspy">hotels/models.py</h2>
+<pre><code class="language-python">from django.conf import settings
+from django.core.exceptions import ValidationError
+from django.core.validators import MinValueValidator, MaxValueValidator
+from django.db import models, transaction
+from django.db.models import Q, F
+from django.utils import timezone
+
+
+class Hotel(models.Model):
+    name = models.CharField(&quot;Название&quot;, max_length=120)
+    owner_name = models.CharField(&quot;Владелец отеля&quot;, max_length=150)
+    city = models.CharField(&quot;Город&quot;, max_length=100)
+    address = models.CharField(&quot;Адрес&quot;, max_length=250)
+    description = models.TextField(&quot;Описание&quot;)
+
+    class Meta:
+        ordering = [&quot;city&quot;, &quot;name&quot;, &quot;pk&quot;]
+        verbose_name = &quot;отель&quot;
+        verbose_name_plural = &quot;отели&quot;
+
+    def __str__(self):
+        return self.name
+
+
+class Amenity(models.Model):
+    name = models.CharField(&quot;Удобство&quot;, max_length=80, unique=True)
+
+    class Meta:
+        ordering = [&quot;name&quot;]
+        verbose_name = &quot;удобство&quot;
+        verbose_name_plural = &quot;удобства&quot;
+
+    def __str__(self):
+        return self.name
+
+
+class Room(models.Model):
+    TYPES = [(&quot;standard&quot;, &quot;Стандарт&quot;), (&quot;studio&quot;, &quot;Студия&quot;), (&quot;suite&quot;, &quot;Люкс&quot;)]
+    hotel = models.ForeignKey(
+        Hotel, on_delete=models.PROTECT, related_name=&quot;rooms&quot;, verbose_name=&quot;Отель&quot;
+    )
+    number = models.CharField(&quot;Номер комнаты&quot;, max_length=20)
+    room_type = models.CharField(&quot;Тип номера&quot;, max_length=20, choices=TYPES)
+    price = models.DecimalField(
+        &quot;Цена за ночь, ₽&quot;, max_digits=10, decimal_places=2, validators=[MinValueValidator(1)]
+    )
+    capacity = models.PositiveSmallIntegerField(
+        &quot;Вместимость&quot;, validators=[MinValueValidator(1), MaxValueValidator(20)]
+    )
+    description = models.TextField(&quot;Описание номера&quot;)
+    amenities = models.ManyToManyField(
+        Amenity, verbose_name=&quot;Удобства&quot;, related_name=&quot;rooms&quot;, blank=True
+    )
+
+    class Meta:
+        ordering = [&quot;hotel__name&quot;, &quot;number&quot;, &quot;pk&quot;]
+        verbose_name = &quot;номер&quot;
+        verbose_name_plural = &quot;номера&quot;
+        constraints = [
+            models.UniqueConstraint(fields=[&quot;hotel&quot;, &quot;number&quot;], name=&quot;room_number_per_hotel&quot;),
+            models.CheckConstraint(check=Q(price__gte=1), name=&quot;room_positive_price&quot;),
+            models.CheckConstraint(
+                check=Q(capacity__gte=1) &amp; Q(capacity__lte=20), name=&quot;room_valid_capacity&quot;
+            ),
+        ]
+
+    def __str__(self):
+        return &quot;{} · №{}&quot;.format(self.hotel, self.number)
+
+
+class Booking(models.Model):
+    BOOKED, CHECKED_IN, CHECKED_OUT = &quot;booked&quot;, &quot;checked_in&quot;, &quot;checked_out&quot;
+    STATUSES = [(BOOKED, &quot;Забронировано&quot;), (CHECKED_IN, &quot;Проживает&quot;), (CHECKED_OUT, &quot;Выселен&quot;)]
+    user = models.ForeignKey(
+        settings.AUTH_USER_MODEL,
+        on_delete=models.PROTECT,
+        related_name=&quot;bookings&quot;,
+        verbose_name=&quot;Гость&quot;,
+    )
+    room = models.ForeignKey(
+        Room, on_delete=models.PROTECT, related_name=&quot;bookings&quot;, verbose_name=&quot;Номер&quot;
+    )
+    check_in = models.DateField(&quot;Дата заезда&quot;)
+    check_out = models.DateField(&quot;Дата выезда&quot;)
+    guests = models.PositiveSmallIntegerField(
+        &quot;Количество гостей&quot;, default=1, validators=[MinValueValidator(1)]
+    )
+    status = models.CharField(&quot;Состояние&quot;, max_length=20, choices=STATUSES, default=BOOKED)
+    price_per_night = models.DecimalField(
+        &quot;Цена за ночь при бронировании&quot;, max_digits=10, decimal_places=2, editable=False
+    )
+    checked_in_at = models.DateTimeField(
+        &quot;Фактическое заселение&quot;, null=True, blank=True, editable=False
+    )
+    checked_out_at = models.DateTimeField(
+        &quot;Фактическое выселение&quot;, null=True, blank=True, editable=False
+    )
+    created_at = models.DateTimeField(&quot;Создано&quot;, auto_now_add=True)
+
+    class Meta:
+        ordering = [&quot;-created_at&quot;, &quot;-pk&quot;]
+        verbose_name = &quot;бронирование&quot;
+        verbose_name_plural = &quot;бронирования&quot;
+        constraints = [
+            models.CheckConstraint(
+                check=Q(check_out__gt=F(&quot;check_in&quot;)), name=&quot;booking_valid_dates&quot;
+            ),
+            models.CheckConstraint(check=Q(guests__gte=1), name=&quot;booking_positive_guests&quot;),
+        ]
+
+    @property
+    def nights(self):
+        return (self.check_out - self.check_in).days
+
+    @property
+    def total_price(self):
+        return self.nights * self.price_per_night
+
+    def clean(self):
+        super().clean()
+        if self.check_in and self.check_out and self.check_out &lt;= self.check_in:
+            raise ValidationError({&quot;check_out&quot;: &quot;Выезд должен быть позже заезда.&quot;})
+        if self.room_id and self.guests and self.guests &gt; self.room.capacity:
+            raise ValidationError(
+                {&quot;guests&quot;: &quot;В номере доступно мест: {}.&quot;.format(self.room.capacity)}
+            )
+        if self.room_id and self.check_in and self.check_out:
+            # Полуоткрытый интервал [заезд, выезд): в день выезда можно заселиться снова.
+            overlaps = Booking.objects.filter(
+                room_id=self.room_id, check_in__lt=self.check_out, check_out__gt=self.check_in
+            ).exclude(pk=self.pk)
+            if overlaps.exists():
+                raise ValidationError(&quot;Этот номер уже занят на выбранные даты.&quot;)
+        previous = Booking.objects.filter(pk=self.pk).first() if self.pk else None
+        if previous:
+            allowed = {
+                self.BOOKED: [self.BOOKED, self.CHECKED_IN],
+                self.CHECKED_IN: [self.CHECKED_IN, self.CHECKED_OUT],
+                self.CHECKED_OUT: [self.CHECKED_OUT],
+            }
+            if self.status not in allowed[previous.status]:
+                raise ValidationError(
+                    {&quot;status&quot;: &quot;Допустимый порядок: бронирование → заселение → выселение.&quot;}
+                )
+            if previous.status != self.BOOKED:
+                immutable = [
+                    &quot;user_id&quot;,
+                    &quot;room_id&quot;,
+                    &quot;check_in&quot;,
+                    &quot;check_out&quot;,
+                    &quot;guests&quot;,
+                    &quot;price_per_night&quot;,
+                ]
+                if any(getattr(previous, field) != getattr(self, field) for field in immutable):
+                    raise ValidationError(&quot;После заселения нельзя менять условия бронирования.&quot;)
+            if previous.status == self.BOOKED and self.status == self.CHECKED_IN:
+                if not self.check_in &lt;= timezone.localdate() &lt; self.check_out:
+                    raise ValidationError(
+                        {&quot;status&quot;: &quot;Заселение доступно только в период бронирования.&quot;}
+                    )
+        elif self.status != self.BOOKED:
+            raise ValidationError(
+                {&quot;status&quot;: &quot;Сначала создайте бронирование, затем заселите гостя.&quot;}
+            )
+
+    def save(self, *args, **kwargs):
+        with transaction.atomic():
+            # Единая блокировка комнаты сериализует конкурирующие бронирования.
+            self.room = Room.objects.select_for_update().get(pk=self.room_id)
+            previous = Booking.objects.filter(pk=self.pk).first() if self.pk else None
+            if not previous:
+                self.price_per_night = self.room.price
+            elif previous.room_id != self.room_id:
+                self.price_per_night = self.room.price
+            if self.status == self.CHECKED_IN and previous and previous.status == self.BOOKED:
+                self.checked_in_at = timezone.now()
+            if self.status == self.CHECKED_OUT and previous and previous.status == self.CHECKED_IN:
+                self.checked_out_at = timezone.now()
+            self.full_clean()
+            super().save(*args, **kwargs)
+
+    def __str__(self):
+        return &quot;Бронь №{} · {} · {}&quot;.format(self.pk or &quot;новая&quot;, self.user, self.room)
+
+
+class Review(models.Model):
+    room = models.ForeignKey(
+        Room, on_delete=models.CASCADE, related_name=&quot;reviews&quot;, verbose_name=&quot;Номер&quot;
+    )
+    user = models.ForeignKey(
+        settings.AUTH_USER_MODEL,
+        on_delete=models.PROTECT,
+        related_name=&quot;reviews&quot;,
+        verbose_name=&quot;Автор&quot;,
+    )
+    stay_start = models.DateField(&quot;Начало проживания&quot;)
+    stay_end = models.DateField(&quot;Окончание проживания&quot;)
+    text = models.TextField(&quot;Отзыв&quot;, max_length=3000)
+    rating = models.PositiveSmallIntegerField(
+        &quot;Оценка от 1 до 10&quot;, validators=[MinValueValidator(1), MaxValueValidator(10)]
+    )
+    created_at = models.DateTimeField(&quot;Опубликован&quot;, auto_now_add=True)
+
+    class Meta:
+        ordering = [&quot;-created_at&quot;, &quot;-pk&quot;]
+        verbose_name = &quot;отзыв&quot;
+        verbose_name_plural = &quot;отзывы&quot;
+        constraints = [
+            models.CheckConstraint(
+                check=Q(rating__gte=1) &amp; Q(rating__lte=10), name=&quot;review_rating_range&quot;
+            ),
+            models.CheckConstraint(
+                check=Q(stay_end__gt=F(&quot;stay_start&quot;)), name=&quot;review_valid_dates&quot;
+            ),
+        ]
+
+    def clean(self):
+        super().clean()
+        if self.stay_start and self.stay_end and self.stay_end &lt;= self.stay_start:
+            raise ValidationError({&quot;stay_end&quot;: &quot;Окончание должно быть позже начала.&quot;})
+        if self.stay_end and self.stay_end &gt; timezone.localdate():
+            raise ValidationError({&quot;stay_end&quot;: &quot;Отзыв можно оставить о завершившемся проживании.&quot;})
+
+    def __str__(self):
+        return &quot;{} · {}/10&quot;.format(self.room, self.rating)
+</code></pre>
+<h2 id="hotelstestspy">hotels/tests.py</h2>
+<pre><code class="language-python">from concurrent.futures import ThreadPoolExecutor
+from datetime import timedelta
+from decimal import Decimal
+from threading import Barrier
+from django.core.exceptions import ValidationError
+from django.db import connection, close_old_connections
+from django.test import TestCase, TransactionTestCase, Client
+from django.urls import reverse
+from django.utils import timezone
+from project_first_app.models import User
+from .models import Hotel, Room, Amenity, Booking, Review
+
+
+class HotelTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        cls.user = User.objects.create_user(
+            &quot;guest&quot;, password=&quot;MapleGarden!2026&quot;, first_name=&quot;Первый&quot;, last_name=&quot;Гость&quot;
+        )
+        cls.other = User.objects.create_user(&quot;other&quot;, password=&quot;MapleGarden!2026&quot;)
+        cls.staff = User.objects.create_superuser(&quot;admin&quot;, &quot;demo@example.test&quot;, &quot;MapleGarden!2026&quot;)
+        cls.hotel = Hotel.objects.create(
+            name=&quot;Тихий берег&quot;,
+            city=&quot;Казань&quot;,
+            address=&quot;Демо&quot;,
+            owner_name=&quot;Демо&quot;,
+            description=&quot;Отель&quot;,
+        )
+        cls.room = Room.objects.create(
+            hotel=cls.hotel,
+            number=&quot;101&quot;,
+            room_type=&quot;standard&quot;,
+            price=Decimal(&quot;4200&quot;),
+            capacity=2,
+            description=&quot;Комната&quot;,
+        )
+        cls.today = timezone.localdate()
+
+    def booking(self, **kwargs):
+        data = {
+            &quot;user&quot;: self.user,
+            &quot;room&quot;: self.room,
+            &quot;check_in&quot;: self.today,
+            &quot;check_out&quot;: self.today + timedelta(days=2),
+            &quot;guests&quot;: 2,
+        }
+        data.update(kwargs)
+        return Booking.objects.create(**data)
+
+    def payload(self, **kwargs):
+        data = {
+            &quot;check_in&quot;: self.today.isoformat(),
+            &quot;check_out&quot;: (self.today + timedelta(days=2)).isoformat(),
+            &quot;guests&quot;: 2,
+        }
+        data.update(kwargs)
+        return data
+
+    def test_guest_can_browse_but_writes_require_login(self):
+        self.assertContains(self.client.get(reverse(&quot;home&quot;)), &quot;Тихий берег&quot;)
+        self.assertContains(
+            self.client.get(reverse(&quot;hotels:room_detail&quot;, args=[self.room.pk])), &quot;4200&quot;
+        )
+        for action in [&quot;booking_create&quot;, &quot;review_create&quot;]:
+            response = self.client.post(
+                reverse(&quot;hotels:&quot; + action, args=[self.room.pk]), self.payload()
+            )
+            self.assertEqual(response.status_code, 302)
+            self.assertIn(&quot;/accounts/login/?next=&quot;, response.url)
+        self.assertEqual(Booking.objects.count(), 0)
+
+    def test_booking_create_edit_delete_with_price_snapshot(self):
+        self.client.force_login(self.user)
+        response = self.client.post(
+            reverse(&quot;hotels:booking_create&quot;, args=[self.room.pk]),
+            self.payload(user=self.other.pk, status=&quot;checked_in&quot;),
+        )
+        self.assertEqual(response.status_code, 302)
+        booking = Booking.objects.get()
+        self.assertEqual(booking.user, self.user)
+        self.assertEqual(booking.status, Booking.BOOKED)
+        self.assertEqual(booking.total_price, Decimal(&quot;8400&quot;))
+        self.room.price = Decimal(&quot;9999&quot;)
+        self.room.save()
+        response = self.client.post(
+            reverse(&quot;hotels:booking_edit&quot;, args=[booking.pk]),
+            self.payload(check_out=(self.today + timedelta(days=3)).isoformat()),
+        )
+        self.assertEqual(response.status_code, 302)
+        booking.refresh_from_db()
+        self.assertEqual(booking.total_price, Decimal(&quot;12600&quot;))
+        self.assertContains(self.client.get(reverse(&quot;hotels:my_bookings&quot;)), &quot;12600&quot;)
+        delete = reverse(&quot;hotels:booking_delete&quot;, args=[booking.pk])
+        self.assertEqual(self.client.get(delete).status_code, 200)
+        self.assertTrue(Booking.objects.filter(pk=booking.pk).exists())
+        self.assertEqual(self.client.post(delete).status_code, 302)
+        self.assertFalse(Booking.objects.exists())
+
+    def test_other_user_cannot_view_modify_or_delete_reservation(self):
+        booking = self.booking()
+        self.client.force_login(self.other)
+        self.assertNotContains(
+            self.client.get(reverse(&quot;hotels:my_bookings&quot;)), &quot;Бронь №{}&quot;.format(booking.pk)
+        )
+        for action in [&quot;booking_edit&quot;, &quot;booking_delete&quot;]:
+            url = reverse(&quot;hotels:&quot; + action, args=[booking.pk])
+            self.assertEqual(self.client.get(url).status_code, 404)
+            self.assertEqual(self.client.post(url, self.payload()).status_code, 404)
+        self.assertTrue(Booking.objects.filter(pk=booking.pk).exists())
+
+    def test_invalid_booking_dates_capacity_and_overlap(self):
+        self.client.force_login(self.user)
+        url = reverse(&quot;hotels:booking_create&quot;, args=[self.room.pk])
+        for data in [
+            self.payload(guests=3),
+            self.payload(guests=0),
+            self.payload(check_out=self.today.isoformat()),
+            self.payload(check_in=(self.today - timedelta(days=1)).isoformat()),
+            self.payload(check_in=&quot;invalid&quot;),
+        ]:
+            self.assertEqual(self.client.post(url, data).status_code, 200)
+            self.assertEqual(Booking.objects.count(), 0)
+        self.booking()
+        self.assertContains(self.client.post(url, self.payload()), &quot;уже занят&quot;)
+        self.assertEqual(Booking.objects.count(), 1)
+        self.assertEqual(
+            self.client.post(
+                url,
+                self.payload(
+                    check_in=(self.today + timedelta(days=2)).isoformat(),
+                    check_out=(self.today + timedelta(days=3)).isoformat(),
+                ),
+            ).status_code,
+            302,
+        )
+
+    def test_catalog_filters_availability_and_malformed_values(self):
+        wifi = Amenity.objects.create(name=&quot;Wi-Fi&quot;)
+        self.room.amenities.add(wifi)
+        url = reverse(&quot;home&quot;)
+        self.assertContains(
+            self.client.get(
+                url, {&quot;q&quot;: &quot;берег&quot;, &quot;guests&quot;: 2, &quot;max_price&quot;: 5000, &quot;amenity&quot;: wifi.pk}
+            ),
+            &quot;Тихий берег&quot;,
+        )
+        self.assertNotContains(self.client.get(url, {&quot;guests&quot;: 3}), &quot;Посмотреть номер&quot;)
+        self.assertNotContains(self.client.get(url, {&quot;max_price&quot;: 4000}), &quot;Посмотреть номер&quot;)
+        self.booking()
+        self.assertNotContains(self.client.get(url, self.payload()), &quot;Посмотреть номер&quot;)
+        for query in [
+            {&quot;guests&quot;: &quot;abc&quot;},
+            {&quot;hotel&quot;: &quot;wrong&quot;},
+            {&quot;check_in&quot;: &quot;2027-01-01&quot;},
+            {&quot;check_in&quot;: &quot;x&quot;, &quot;check_out&quot;: &quot;x&quot;},
+        ]:
+            self.assertEqual(self.client.get(url, query).status_code, 200)
+
+    def test_cyrillic_search_is_case_insensitive(self):
+        self.assertContains(self.client.get(reverse(&quot;home&quot;), {&quot;q&quot;: &quot;тиХИЙ&quot;}), &quot;Посмотреть номер&quot;)
+
+    def test_catalog_pagination_keeps_filters(self):
+        for i in range(8):
+            Room.objects.create(
+                hotel=self.hotel,
+                number=str(200 + i),
+                room_type=&quot;standard&quot;,
+                price=1000,
+                capacity=2,
+                description=&quot;Комната&quot;,
+            )
+        response = self.client.get(reverse(&quot;home&quot;), {&quot;room_type&quot;: &quot;standard&quot;, &quot;page&quot;: 2})
+        self.assertContains(response, &quot;room_type=standard&quot;)
+        self.assertEqual(response.content.decode().count(&quot;Посмотреть номер&quot;), 3)
+        self.assertEqual(self.client.get(reverse(&quot;home&quot;), {&quot;page&quot;: &quot;invalid&quot;}).status_code, 200)
+
+    def test_review_rating_dates_author_and_html_escaping(self):
+        self.client.force_login(self.user)
+        url = reverse(&quot;hotels:review_create&quot;, args=[self.room.pk])
+        data = {
+            &quot;stay_start&quot;: (self.today - timedelta(days=4)).isoformat(),
+            &quot;stay_end&quot;: self.today.isoformat(),
+            &quot;rating&quot;: 10,
+            &quot;text&quot;: &quot;&lt;script&gt;alert(1)&lt;/script&gt;&quot;,
+            &quot;user&quot;: self.other.pk,
+        }
+        for invalid in [
+            {&quot;rating&quot;: 0},
+            {&quot;rating&quot;: 11},
+            {&quot;stay_end&quot;: (self.today + timedelta(days=1)).isoformat()},
+            {&quot;stay_start&quot;: self.today.isoformat()},
+        ]:
+            self.assertEqual(self.client.post(url, dict(data, **invalid)).status_code, 200)
+            self.assertEqual(Review.objects.count(), 0)
+        self.assertEqual(self.client.post(url, data).status_code, 302)
+        self.assertEqual(Review.objects.get().user, self.user)
+        response = self.client.get(reverse(&quot;hotels:room_detail&quot;, args=[self.room.pk]))
+        self.assertNotContains(response, data[&quot;text&quot;])
+        self.assertContains(response, &quot;&amp;lt;script&amp;gt;&quot;)
+        self.assertContains(response, &quot;10 / 10&quot;)
+
+    def test_staff_routes_reject_regular_users(self):
+        booking = self.booking()
+        self.client.force_login(self.user)
+        for name in [&quot;staff_bookings&quot;, &quot;guests_report&quot;]:
+            self.assertEqual(self.client.get(reverse(&quot;hotels:&quot; + name)).status_code, 403)
+        self.assertEqual(
+            self.client.post(
+                reverse(&quot;hotels:change_status&quot;, args=[booking.pk]), {&quot;action&quot;: &quot;checked_in&quot;}
+            ).status_code,
+            403,
+        )
+        self.assertNotContains(self.client.get(reverse(&quot;home&quot;)), &quot;Постояльцы&quot;)
+
+    def test_client_staff_check_in_out_and_state_transitions(self):
+        booking = self.booking()
+        self.client.force_login(self.staff)
+        url = reverse(&quot;hotels:change_status&quot;, args=[booking.pk])
+        self.assertEqual(self.client.get(url).status_code, 405)
+        self.client.post(url, {&quot;action&quot;: Booking.CHECKED_OUT})
+        booking.refresh_from_db()
+        self.assertEqual(booking.status, Booking.BOOKED)
+        self.client.post(url, {&quot;action&quot;: Booking.CHECKED_IN})
+        booking.refresh_from_db()
+        self.assertEqual(booking.status, Booking.CHECKED_IN)
+        self.assertIsNotNone(booking.checked_in_at)
+        self.client.force_login(self.user)
+        self.assertEqual(
+            self.client.post(reverse(&quot;hotels:booking_delete&quot;, args=[booking.pk])).status_code, 404
+        )
+        self.assertEqual(
+            self.client.post(
+                reverse(&quot;hotels:booking_edit&quot;, args=[booking.pk]), self.payload()
+            ).status_code,
+            404,
+        )
+        self.client.force_login(self.staff)
+        self.client.post(url, {&quot;action&quot;: Booking.CHECKED_OUT})
+        booking.refresh_from_db()
+        self.assertEqual(booking.status, Booking.CHECKED_OUT)
+        self.assertIsNotNone(booking.checked_out_at)
+        self.client.post(url, {&quot;action&quot;: Booking.CHECKED_IN})
+        booking.refresh_from_db()
+        self.assertEqual(booking.status, Booking.CHECKED_OUT)
+
+    def test_future_booking_cannot_be_checked_in(self):
+        booking = self.booking(
+            check_in=self.today + timedelta(days=4), check_out=self.today + timedelta(days=6)
+        )
+        booking.status = Booking.CHECKED_IN
+        with self.assertRaises(ValidationError):
+            booking.save()
+
+    def test_django_admin_can_check_in_and_check_out(self):
+        booking = self.booking()
+        self.client.force_login(self.staff)
+        url = reverse(&quot;admin:hotels_booking_change&quot;, args=[booking.pk])
+        data = dict(
+            self.payload(),
+            user=self.user.pk,
+            room=self.room.pk,
+            status=Booking.CHECKED_IN,
+            _save=&quot;Сохранить&quot;,
+        )
+        self.assertEqual(self.client.post(url, data).status_code, 302)
+        booking.refresh_from_db()
+        self.assertEqual(booking.status, Booking.CHECKED_IN)
+        data[&quot;status&quot;] = Booking.CHECKED_OUT
+        self.assertEqual(self.client.post(url, data).status_code, 302)
+        booking.refresh_from_db()
+        self.assertEqual(booking.status, Booking.CHECKED_OUT)
+
+    def test_month_report_uses_actual_stay_overlap_and_hotel_filter(self):
+        now = timezone.now()
+        recent = self.booking(
+            check_in=self.today - timedelta(days=10), check_out=self.today - timedelta(days=8)
+        )
+        Booking.objects.filter(pk=recent.pk).update(
+            status=Booking.CHECKED_OUT,
+            checked_in_at=now - timedelta(days=10),
+            checked_out_at=now - timedelta(days=8),
+        )
+        old = self.booking(
+            check_in=self.today - timedelta(days=50), check_out=self.today - timedelta(days=40)
+        )
+        Booking.objects.filter(pk=old.pk).update(
+            status=Booking.CHECKED_OUT,
+            checked_in_at=now - timedelta(days=50),
+            checked_out_at=now - timedelta(days=40),
+        )
+        long = self.booking(
+            check_in=self.today - timedelta(days=39), check_out=self.today - timedelta(days=12)
+        )
+        Booking.objects.filter(pk=long.pk).update(
+            status=Booking.CHECKED_OUT,
+            checked_in_at=now - timedelta(days=39),
+            checked_out_at=now - timedelta(days=12),
+        )
+        future = self.booking(
+            check_in=self.today + timedelta(days=4), check_out=self.today + timedelta(days=5)
+        )
+        self.client.force_login(self.staff)
+        url = reverse(&quot;hotels:guests_report&quot;)
+        response = self.client.get(url)
+        for included in [recent, long]:
+            self.assertContains(response, &quot;Бронь №{}&quot;.format(included.pk))
+        for excluded in [old, future]:
+            self.assertNotContains(response, &quot;Бронь №{}&quot;.format(excluded.pk))
+        self.assertNotContains(self.client.get(url, {&quot;hotel&quot;: &quot;999999&quot;}), &quot;Первый Гость&quot;)
+        self.assertEqual(self.client.get(url, {&quot;hotel&quot;: &quot;invalid&quot;}).status_code, 200)
+
+    def test_post_forms_enforce_csrf(self):
+        client = Client(enforce_csrf_checks=True)
+        client.force_login(self.user)
+        self.assertEqual(
+            client.post(
+                reverse(&quot;hotels:booking_create&quot;, args=[self.room.pk]), self.payload()
+            ).status_code,
+            403,
+        )
+
+
+class BookingConcurrencyTests(TransactionTestCase):
+    def test_simultaneous_bookings_only_one_wins(self):
+        self.assertEqual(connection.vendor, &quot;postgresql&quot;)
+        user = User.objects.create_user(&quot;parallel&quot;)
+        hotel = Hotel.objects.create(
+            name=&quot;Тест&quot;, city=&quot;Демо&quot;, owner_name=&quot;Демо&quot;, address=&quot;Демо&quot;, description=&quot;Тест&quot;
+        )
+        room = Room.objects.create(
+            hotel=hotel,
+            number=&quot;1&quot;,
+            room_type=&quot;standard&quot;,
+            price=1000,
+            capacity=2,
+            description=&quot;Тест&quot;,
+        )
+        barrier = Barrier(2)
+
+        def reserve():
+            close_old_connections()
+            try:
+                barrier.wait(timeout=10)
+                Booking.objects.create(
+                    user_id=user.pk,
+                    room_id=room.pk,
+                    check_in=timezone.localdate(),
+                    check_out=timezone.localdate() + timedelta(days=2),
+                    guests=1,
+                )
+                return &quot;created&quot;
+            except ValidationError:
+                return &quot;rejected&quot;
+            finally:
+                close_old_connections()
+
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            results = list(pool.map(lambda _: reserve(), range(2)))
+        self.assertCountEqual(results, [&quot;created&quot;, &quot;rejected&quot;])
+        self.assertEqual(Booking.objects.count(), 1)
+</code></pre>
+<h2 id="hotelsurlspy">hotels/urls.py</h2>
+<pre><code class="language-python">from django.urls import path
+from . import views
+
+app_name = &quot;hotels&quot;
+urlpatterns = [
+    path(&quot;rooms/&lt;int:pk&gt;/&quot;, views.room_detail, name=&quot;room_detail&quot;),
+    path(&quot;rooms/&lt;int:room_id&gt;/book/&quot;, views.booking_create, name=&quot;booking_create&quot;),
+    path(&quot;rooms/&lt;int:room_id&gt;/review/&quot;, views.review_create, name=&quot;review_create&quot;),
+    path(&quot;my-bookings/&quot;, views.my_bookings, name=&quot;my_bookings&quot;),
+    path(&quot;bookings/&lt;int:pk&gt;/edit/&quot;, views.booking_edit, name=&quot;booking_edit&quot;),
+    path(&quot;bookings/&lt;int:pk&gt;/delete/&quot;, views.booking_delete, name=&quot;booking_delete&quot;),
+    path(&quot;staff/bookings/&quot;, views.staff_bookings, name=&quot;staff_bookings&quot;),
+    path(&quot;staff/bookings/&lt;int:pk&gt;/status/&quot;, views.change_status, name=&quot;change_status&quot;),
+    path(&quot;staff/guests/&quot;, views.guests_report, name=&quot;guests_report&quot;),
+]
+</code></pre>
+<h2 id="hotelsviewspy">hotels/views.py</h2>
+<pre><code class="language-python">from datetime import timedelta
+from django.contrib import messages
+from django.contrib.auth.decorators import login_required
+from django.core.exceptions import ValidationError
+from django.core.paginator import Paginator
+from django.db import transaction
+from django.db.models import Q, Avg
+from django.shortcuts import get_object_or_404, redirect, render
+from django.utils import timezone
+from django.views.decorators.http import require_POST
+from project_first_app.permissions import staff_required
+from project_first_app.search import text_search
+from .models import Hotel, Room, Booking, Review
+from .forms import RoomFilterForm, BookingForm, ReviewForm
+
+
+def room_list(request):
+    form = RoomFilterForm(request.GET)
+    rooms = (
+        Room.objects.select_related(&quot;hotel&quot;)
+        .prefetch_related(&quot;amenities&quot;)
+        .annotate(average_rating=Avg(&quot;reviews__rating&quot;))
+    )
+    if form.is_valid():
+        data = form.cleaned_data
+        if data[&quot;q&quot;]:
+            rooms = text_search(rooms, data[&quot;q&quot;], &quot;hotel__name&quot;, &quot;hotel__city&quot;, &quot;description&quot;)
+        for field in [&quot;hotel&quot;, &quot;room_type&quot;]:
+            if data[field]:
+                rooms = rooms.filter(**{field: data[field]})
+        if data[&quot;guests&quot;]:
+            rooms = rooms.filter(capacity__gte=data[&quot;guests&quot;])
+        if data[&quot;max_price&quot;]:
+            rooms = rooms.filter(price__lte=data[&quot;max_price&quot;])
+        if data[&quot;amenity&quot;]:
+            rooms = rooms.filter(amenities=data[&quot;amenity&quot;])
+        if data[&quot;check_in&quot;] and data[&quot;check_out&quot;]:
+            occupied = Booking.objects.filter(
+                check_in__lt=data[&quot;check_out&quot;], check_out__gt=data[&quot;check_in&quot;]
+            ).values(&quot;room_id&quot;)
+            rooms = rooms.exclude(pk__in=occupied)
+    else:
+        rooms = rooms.none()
+    rooms = rooms.order_by(&quot;hotel__name&quot;, &quot;number&quot;, &quot;pk&quot;)
+    return render(
+        request,
+        &quot;hotels/catalog.jinja&quot;,
+        {&quot;form&quot;: form, &quot;page_obj&quot;: Paginator(rooms, 6).get_page(request.GET.get(&quot;page&quot;))},
+    )
+
+
+def room_detail(request, pk):
+    room = get_object_or_404(
+        Room.objects.select_related(&quot;hotel&quot;).prefetch_related(&quot;amenities&quot;), pk=pk
+    )
+    reviews = room.reviews.select_related(&quot;user&quot;)
+    return render(
+        request,
+        &quot;hotels/room.jinja&quot;,
+        {
+            &quot;room&quot;: room,
+            &quot;page_obj&quot;: Paginator(reviews, 5).get_page(request.GET.get(&quot;page&quot;)),
+            &quot;average_rating&quot;: reviews.aggregate(value=Avg(&quot;rating&quot;))[&quot;value&quot;],
+        },
+    )
+
+
+@login_required
+def booking_create(request, room_id):
+    room = get_object_or_404(Room.objects.select_related(&quot;hotel&quot;), pk=room_id)
+    booking = Booking(room=room, user=request.user, price_per_night=room.price)
+    form = BookingForm(
+        request.POST or None,
+        instance=booking,
+        initial={
+            &quot;check_in&quot;: timezone.localdate(),
+            &quot;check_out&quot;: timezone.localdate() + timedelta(days=1),
+        },
+    )
+    return booking_response(
+        request, form, &quot;Бронирование номера&quot;, &quot;Номер забронирован. Цена за ночь зафиксирована.&quot;
+    )
+
+
+def booking_response(request, form, title, success_message):
+    if request.method == &quot;POST&quot; and form.is_valid():
+        try:
+            form.save()
+        except ValidationError as error:
+            form.add_error(None, &quot; &quot;.join(error.messages))
+        else:
+            messages.success(request, success_message)
+            return redirect(&quot;hotels:my_bookings&quot;)
+    return render(
+        request,
+        &quot;hotels/booking_form.jinja&quot;,
+        {
+            &quot;form&quot;: form,
+            &quot;room&quot;: form.instance.room,
+            &quot;title&quot;: title,
+            &quot;booking&quot;: form.instance,
+        },
+    )
+
+
+@login_required
+def my_bookings(request):
+    bookings = Booking.objects.filter(user=request.user).select_related(&quot;room__hotel&quot;)
+    query = request.GET.get(&quot;q&quot;, &quot;&quot;).strip()
+    if query:
+        bookings = text_search(bookings, query, &quot;room__hotel__name&quot;, &quot;room__hotel__city&quot;)
+    status = request.GET.get(&quot;status&quot;, &quot;&quot;)
+    if status in dict(Booking.STATUSES):
+        bookings = bookings.filter(status=status)
+    return render(
+        request,
+        &quot;hotels/bookings.jinja&quot;,
+        {
+            &quot;page_obj&quot;: Paginator(bookings, 6).get_page(request.GET.get(&quot;page&quot;)),
+            &quot;statuses&quot;: Booking.STATUSES,
+            &quot;q&quot;: query,
+            &quot;status&quot;: status,
+        },
+    )
+
+
+@login_required
+def booking_edit(request, pk):
+    booking = get_object_or_404(
+        Booking.objects.select_related(&quot;room__hotel&quot;),
+        pk=pk,
+        user=request.user,
+        status=Booking.BOOKED,
+    )
+    form = BookingForm(request.POST or None, instance=booking)
+    return booking_response(request, form, &quot;Изменение бронирования&quot;, &quot;Бронирование обновлено.&quot;)
+
+
+@login_required
+def booking_delete(request, pk):
+    with transaction.atomic():
+        booking = get_object_or_404(
+            Booking.objects.select_for_update().select_related(&quot;room__hotel&quot;),
+            pk=pk,
+            user=request.user,
+            status=Booking.BOOKED,
+        )
+        if request.method == &quot;POST&quot;:
+            booking.delete()
+            messages.success(request, &quot;Бронирование удалено. Номер снова доступен на эти даты.&quot;)
+            return redirect(&quot;hotels:my_bookings&quot;)
+    return render(request, &quot;hotels/booking_delete.jinja&quot;, {&quot;booking&quot;: booking})
+
+
+@login_required
+def review_create(request, room_id):
+    room = get_object_or_404(Room, pk=room_id)
+    form = ReviewForm(request.POST or None, instance=Review(room=room, user=request.user))
+    if request.method == &quot;POST&quot; and form.is_valid():
+        form.save()
+        messages.success(request, &quot;Отзыв опубликован.&quot;)
+        return redirect(&quot;hotels:room_detail&quot;, pk=room.pk)
+    return render(
+        request,
+        &quot;form.jinja&quot;,
+        {&quot;form&quot;: form, &quot;title&quot;: &quot;Отзыв: {}&quot;.format(room), &quot;button&quot;: &quot;Опубликовать отзыв&quot;},
+    )
+
+
+def filtered_staff_bookings(request, queryset):
+    query = request.GET.get(&quot;q&quot;, &quot;&quot;).strip()
+    if query:
+        queryset = text_search(
+            queryset, query, &quot;user__first_name&quot;, &quot;user__last_name&quot;, &quot;user__username&quot;
+        )
+    hotel_id = request.GET.get(&quot;hotel&quot;, &quot;&quot;)
+    # Невалидное значение не приводит к ошибке преобразования в integer.
+    if hotel_id:
+        queryset = (
+            queryset.filter(room__hotel_id=hotel_id)
+            if hotel_id.isascii() and hotel_id.isdigit() and len(hotel_id) &lt; 19
+            else queryset.none()
+        )
+    return queryset
+
+
+@staff_required
+def staff_bookings(request):
+    bookings = filtered_staff_bookings(
+        request, Booking.objects.select_related(&quot;user&quot;, &quot;room__hotel&quot;)
+    )
+    status = request.GET.get(&quot;status&quot;, &quot;&quot;)
+    if status in dict(Booking.STATUSES):
+        bookings = bookings.filter(status=status)
+    return render(
+        request,
+        &quot;hotels/staff_bookings.jinja&quot;,
+        {
+            &quot;page_obj&quot;: Paginator(bookings, 10).get_page(request.GET.get(&quot;page&quot;)),
+            &quot;hotels&quot;: Hotel.objects.all(),
+            &quot;statuses&quot;: Booking.STATUSES,
+            &quot;today&quot;: timezone.localdate(),
+        },
+    )
+
+
+@staff_required
+@require_POST
+def change_status(request, pk):
+    booking = get_object_or_404(Booking, pk=pk)
+    action = request.POST.get(&quot;action&quot;)
+    if action not in [Booking.CHECKED_IN, Booking.CHECKED_OUT]:
+        messages.error(request, &quot;Неизвестное действие.&quot;)
+    else:
+        booking.status = action
+        try:
+            booking.save()
+        except ValidationError as error:
+            messages.error(request, &quot; &quot;.join(error.messages))
+        else:
+            messages.success(
+                request, &quot;Состояние обновлено: {}.&quot;.format(booking.get_status_display())
+            )
+    return redirect(&quot;hotels:staff_bookings&quot;)
+
+
+@staff_required
+def guests_report(request):
+    end = timezone.now()
+    start = end - timedelta(days=30)
+    guests = Booking.objects.filter(checked_in_at__lte=end).filter(
+        Q(checked_out_at__isnull=True) | Q(checked_out_at__gte=start)
+    )
+    guests = filtered_staff_bookings(
+        request, guests.select_related(&quot;user&quot;, &quot;room__hotel&quot;)
+    ).order_by(&quot;-checked_in_at&quot;, &quot;-pk&quot;)
+    return render(
+        request,
+        &quot;hotels/guests.jinja&quot;,
+        {
+            &quot;page_obj&quot;: Paginator(guests, 10).get_page(request.GET.get(&quot;page&quot;)),
+            &quot;hotels&quot;: Hotel.objects.all(),
+            &quot;start&quot;: timezone.localtime(start),
+            &quot;end&quot;: timezone.localtime(end),
+        },
+    )
+</code></pre>
+<h2 id="managepy">manage.py</h2>
+<pre><code class="language-python">#!/usr/bin/env python3
+import os
+import sys
+
+if __name__ == &quot;__main__&quot;:
+    os.environ.setdefault(&quot;DJANGO_SETTINGS_MODULE&quot;, &quot;django_project_prel.settings&quot;)
+    from django.core.management import execute_from_command_line
+
+    execute_from_command_line(sys.argv)
+</code></pre>
+<h2 id="project_first_appinitpy">project_first_app/<strong>init</strong>.py</h2>
+<pre><code class="language-python">
+</code></pre>
+<h2 id="project_first_appadminpy">project_first_app/admin.py</h2>
+<pre><code class="language-python">from django.contrib import admin
+from django.contrib.auth.admin import UserAdmin
+from .models import User, Car, Ownership, DriverLicense
+from .search import UnicodeSearchAdminMixin
+
+
+@admin.register(User)
+class CustomUserAdmin(UnicodeSearchAdminMixin, UserAdmin):
+    fieldsets = UserAdmin.fieldsets + (
+        (
+            &quot;Данные автовладельца&quot;,
+            {
+                &quot;fields&quot;: (
+                    &quot;birth_date&quot;,
+                    &quot;passport_number&quot;,
+                    &quot;home_address&quot;,
+                    &quot;nationality&quot;,
+                    &quot;is_car_owner&quot;,
+                )
+            },
+        ),
+    )
+    add_fieldsets = UserAdmin.add_fieldsets + (
+        (
+            &quot;Данные автовладельца&quot;,
+            {
+                &quot;fields&quot;: (
+                    &quot;first_name&quot;,
+                    &quot;last_name&quot;,
+                    &quot;birth_date&quot;,
+                    &quot;passport_number&quot;,
+                    &quot;home_address&quot;,
+                    &quot;nationality&quot;,
+                    &quot;is_car_owner&quot;,
+                )
+            },
+        ),
+    )
+    list_display = (&quot;username&quot;, &quot;first_name&quot;, &quot;last_name&quot;, &quot;is_staff&quot;, &quot;is_car_owner&quot;)
+    list_filter = UserAdmin.list_filter + (&quot;is_car_owner&quot;,)
+
+
+@admin.register(Car)
+class CarAdmin(UnicodeSearchAdminMixin, admin.ModelAdmin):
+    list_display = (&quot;license_plate&quot;, &quot;brand&quot;, &quot;model_name&quot;, &quot;color&quot;)
+    search_fields = (&quot;license_plate&quot;, &quot;brand&quot;, &quot;model_name&quot;)
+    list_filter = (&quot;brand&quot;, &quot;color&quot;)
+
+
+@admin.register(Ownership)
+class OwnershipAdmin(admin.ModelAdmin):
+    list_display = (&quot;owner&quot;, &quot;car&quot;, &quot;start_date&quot;, &quot;end_date&quot;)
+    list_select_related = (&quot;owner&quot;, &quot;car&quot;)
+
+
+@admin.register(DriverLicense)
+class DriverLicenseAdmin(UnicodeSearchAdminMixin, admin.ModelAdmin):
+    list_display = (&quot;number&quot;, &quot;owner&quot;, &quot;category&quot;, &quot;issued_at&quot;)
+    list_select_related = (&quot;owner&quot;,)
+    search_fields = (&quot;number&quot;, &quot;owner__last_name&quot;)
+</code></pre>
+<h2 id="project_first_appformspy">project_first_app/forms.py</h2>
+<pre><code class="language-python">from django import forms
+from django.contrib.auth.forms import UserCreationForm
+from .models import User, Car
+
+
+class RegistrationForm(UserCreationForm):
+    class Meta(UserCreationForm.Meta):
+        model = User
+        fields = (&quot;username&quot;, &quot;first_name&quot;, &quot;last_name&quot;, &quot;email&quot;)
+
+
+class OwnerCreationForm(UserCreationForm):
+    &quot;&quot;&quot;Практика 2.3: новые атрибуты вводятся в интерфейсе создания пользователя.&quot;&quot;&quot;
+
+    class Meta(UserCreationForm.Meta):
+        model = User
+        fields = (
+            &quot;username&quot;,
+            &quot;first_name&quot;,
+            &quot;last_name&quot;,
+            &quot;birth_date&quot;,
+            &quot;passport_number&quot;,
+            &quot;home_address&quot;,
+            &quot;nationality&quot;,
+        )
+        widgets = {&quot;birth_date&quot;: forms.DateInput(attrs={&quot;type&quot;: &quot;date&quot;}, format=&quot;%Y-%m-%d&quot;)}
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        for name in (&quot;first_name&quot;, &quot;last_name&quot;, &quot;passport_number&quot;, &quot;home_address&quot;, &quot;nationality&quot;):
+            self.fields[name].required = True
+
+    def save(self, commit=True):
+        owner = super().save(commit=False)
+        owner.is_car_owner = True
+        if commit:
+            owner.save()
+        return owner
+
+
+class CarForm(forms.ModelForm):
+    class Meta:
+        model = Car
+        fields = [&quot;license_plate&quot;, &quot;brand&quot;, &quot;model_name&quot;, &quot;color&quot;]
+
+    def clean_license_plate(self):
+        return self.cleaned_data[&quot;license_plate&quot;].strip().upper()
+</code></pre>
+<h2 id="project_first_appmanagementinitpy">project_first_app/management/<strong>init</strong>.py</h2>
+<pre><code class="language-python">
+</code></pre>
+<h2 id="project_first_appmanagementcommandsinitpy">project_first_app/management/commands/<strong>init</strong>.py</h2>
+<pre><code class="language-python">
+</code></pre>
+<h2 id="project_first_appmanagementcommandsseed_demopy">project_first_app/management/commands/seed_demo.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Повторяемая локальная демонстрация: начальные записи проходят формы admin/сайта.&quot;&quot;&quot;
+
+from datetime import datetime
+from django.core.management.base import BaseCommand, CommandError
+from django.db import transaction
+from django.test import Client
+from django.utils import timezone
+from project_first_app.models import User, Car, Ownership, DriverLicense
+
+
+class Command(BaseCommand):
+    help = &quot;Создать вымышленные данные через формы практик; существующие записи не менять&quot;
+
+    @transaction.atomic
+    def handle(self, *args, **options):
+        admin, created = User.objects.get_or_create(
+            username=&quot;admin&quot;,
+            defaults={
+                &quot;first_name&quot;: &quot;Администратор&quot;,
+                &quot;last_name&quot;: &quot;Демо&quot;,
+                &quot;is_staff&quot;: True,
+                &quot;is_superuser&quot;: True,
+            },
+        )
+        if created:
+            admin.set_password(&quot;DemoAdmin!2026&quot;)
+            admin.save()
+        if not admin.is_superuser:
+            raise CommandError(&quot;Имя admin уже занято обычным пользователем; данные не изменены.&quot;)
+        student, created = User.objects.get_or_create(
+            username=&quot;student&quot;, defaults={&quot;first_name&quot;: &quot;Студент&quot;, &quot;last_name&quot;: &quot;Демо&quot;}
+        )
+        if created:
+            student.set_password(&quot;DemoStudent!2026&quot;)
+            student.save()
+        client = Client()
+        client.force_login(admin)
+
+        def submit(path, data):
+            response = client.post(path, data)
+            if response.status_code != 302:
+                context = getattr(response, &quot;context_data&quot;, {}) or {}
+                form = context.get(&quot;form&quot;) or getattr(context.get(&quot;adminform&quot;), &quot;form&quot;, None)
+                raise CommandError(
+                    &quot;Форма {} не принята ({}): {}&quot;.format(
+                        path, response.status_code, form.errors if form else &quot;&quot;
+                    )
+                )
+
+        owners = []
+        names = [
+            (&quot;Иван&quot;, &quot;Примеров&quot;),
+            (&quot;Мария&quot;, &quot;Учебная&quot;),
+            (&quot;Павел&quot;, &quot;Макетов&quot;),
+            (&quot;Анна&quot;, &quot;Тестовая&quot;),
+            (&quot;Олег&quot;, &quot;Условный&quot;),
+            (&quot;Вера&quot;, &quot;Демонстрационная&quot;),
+        ]
+        # Номера стабильны для уже созданных записей. Три исходных владельца, затем три через FBV.
+        for number in (1, 2, 6, 3, 4, 5):
+            first, last = names[number - 1]
+            username = &quot;owner_demo_{}&quot;.format(number)
+            if not User.objects.filter(username=username).exists():
+                data = {
+                    &quot;username&quot;: username,
+                    &quot;password1&quot;: &quot;MapleGarden!2026&quot;,
+                    &quot;password2&quot;: &quot;MapleGarden!2026&quot;,
+                    &quot;first_name&quot;: first,
+                    &quot;last_name&quot;: last,
+                    &quot;birth_date&quot;: &quot;1995-05-15&quot;,
+                    &quot;passport_number&quot;: &quot;DEMO-{:04}&quot;.format(number),
+                    &quot;home_address&quot;: &quot;Учебный город, дом {}&quot;.format(number),
+                    &quot;nationality&quot;: &quot;Учебные данные&quot;,
+                    &quot;is_car_owner&quot;: &quot;on&quot;,
+                    &quot;_save&quot;: &quot;Сохранить&quot;,
+                }
+                path = (
+                    &quot;/admin/project_first_app/user/add/&quot;
+                    if number in (1, 2, 6)
+                    else &quot;/practice/owners/create/&quot;
+                )
+                submit(path, data)
+            owners.append(User.objects.get(username=username))
+        cars = []
+        for number, (brand, model, color) in enumerate(
+            [
+                (&quot;Lada&quot;, &quot;Vesta&quot;, &quot;Белый&quot;),
+                (&quot;Toyota&quot;, &quot;Corolla&quot;, &quot;Синий&quot;),
+                (&quot;Kia&quot;, &quot;Rio&quot;, &quot;Серый&quot;),
+                (&quot;Skoda&quot;, &quot;Octavia&quot;, &quot;Белый&quot;),
+                (&quot;Renault&quot;, &quot;Logan&quot;, &quot;Красный&quot;),
+                (&quot;Hyundai&quot;, &quot;Solaris&quot;, &quot;Серый&quot;),
+                (&quot;Volkswagen&quot;, &quot;Polo&quot;, &quot;Синий&quot;),
+            ],
+            1,
+        ):
+            plate = &quot;ДЕМО{:03}&quot;.format(number)
+            if not Car.objects.filter(license_plate=plate).exists():
+                path = (
+                    &quot;/admin/project_first_app/car/add/&quot; if number &lt;= 4 else &quot;/practice/cars/create/&quot;
+                )
+                submit(
+                    path,
+                    {
+                        &quot;license_plate&quot;: plate,
+                        &quot;brand&quot;: brand,
+                        &quot;model_name&quot;: model,
+                        &quot;color&quot;: color,
+                        &quot;_save&quot;: &quot;Сохранить&quot;,
+                    },
+                )
+            cars.append(Car.objects.get(license_plate=plate))
+        # Два владельца имеют по три автомобиля. Общие машины переданы последовательно.
+        for owner, indexes, start, end in [
+            (owners[0], [0, 1, 2], &quot;2020-01-01&quot;, &quot;2022-01-01&quot;),
+            (owners[1], [1, 2, 3], &quot;2022-01-01&quot;, &quot;2024-01-01&quot;),
+        ]:
+            for index in indexes:
+                if not Ownership.objects.filter(owner=owner, car=cars[index]).exists():
+                    submit(
+                        &quot;/admin/project_first_app/ownership/add/&quot;,
+                        {
+                            &quot;owner&quot;: owner.pk,
+                            &quot;car&quot;: cars[index].pk,
+                            &quot;start_date_0&quot;: start,
+                            &quot;start_date_1&quot;: &quot;12:00:00&quot;,
+                            &quot;end_date_0&quot;: end,
+                            &quot;end_date_1&quot;: &quot;12:00:00&quot;,
+                            &quot;_save&quot;: &quot;Сохранить&quot;,
+                        },
+                    )
+        for owner in owners:
+            number = int(owner.username.rsplit(&quot;_&quot;, 1)[1])
+            DriverLicense.objects.get_or_create(
+                number=&quot;DEMO{:06}&quot;.format(number),
+                defaults={
+                    &quot;owner&quot;: owner,
+                    &quot;category&quot;: &quot;B&quot;,
+                    &quot;issued_at&quot;: timezone.make_aware(datetime(2015, 6, 1, 12)),
+                },
+            )
+        self.stdout.write(
+            self.style.SUCCESS(
+                &quot;Практики: 3 владельца + 4 машины через Django Admin; ещё 3 + 3 через формы сайта.&quot;
+            )
+        )
+        self.stdout.write(
+            &quot;Локальные демо-аккаунты: admin / DemoAdmin!2026; student / DemoStudent!2026&quot;
+        )
+</code></pre>
+<h2 id="project_first_appmigrations0001_initialpy">project_first_app/migrations/0001_initial.py</h2>
+<pre><code class="language-python"># Generated by Django 3.2.25 on 2026-11-21 22:02
+
+from django.conf import settings
+import django.contrib.auth.models
+import django.contrib.auth.validators
+from django.db import migrations, models
+import django.db.models.deletion
+import django.db.models.expressions
+import django.utils.timezone
+
+
+class Migration(migrations.Migration):
+
+    initial = True
+
+    dependencies = [
+        ('auth', '0012_alter_user_first_name_max_length'),
+    ]
+
+    operations = [
+        migrations.CreateModel(
+            name='User',
+            fields=[
+                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
+                ('password', models.CharField(max_length=128, verbose_name='password')),
+                ('last_login', models.DateTimeField(blank=True, null=True, verbose_name='last login')),
+                ('is_superuser', models.BooleanField(default=False, help_text='Designates that this user has all permissions without explicitly assigning them.', verbose_name='superuser status')),
+                ('username', models.CharField(error_messages={'unique': 'A user with that username already exists.'}, help_text='Required. 150 characters or fewer. Letters, digits and @/./+/-/_ only.', max_length=150, unique=True, validators=[django.contrib.auth.validators.UnicodeUsernameValidator()], verbose_name='username')),
+                ('first_name', models.CharField(blank=True, max_length=150, verbose_name='first name')),
+                ('last_name', models.CharField(blank=True, max_length=150, verbose_name='last name')),
+                ('email', models.EmailField(blank=True, max_length=254, verbose_name='email address')),
+                ('is_staff', models.BooleanField(default=False, help_text='Designates whether the user can log into this admin site.', verbose_name='staff status')),
+                ('is_active', models.BooleanField(default=True, help_text='Designates whether this user should be treated as active. Unselect this instead of deleting accounts.', verbose_name='active')),
+                ('date_joined', models.DateTimeField(default=django.utils.timezone.now, verbose_name='date joined')),
+                ('birth_date', models.DateField(blank=True, null=True, verbose_name='Дата рождения')),
+                ('passport_number', models.CharField(blank=True, max_length=20, verbose_name='Номер паспорта')),
+                ('home_address', models.CharField(blank=True, max_length=250, verbose_name='Домашний адрес')),
+                ('nationality', models.CharField(blank=True, max_length=80, verbose_name='Национальность')),
+                ('is_car_owner', models.BooleanField(default=False, verbose_name='Автовладелец')),
+                ('groups', models.ManyToManyField(blank=True, help_text='The groups this user belongs to. A user will get all permissions granted to each of their groups.', related_name='user_set', related_query_name='user', to='auth.Group', verbose_name='groups')),
+                ('user_permissions', models.ManyToManyField(blank=True, help_text='Specific permissions for this user.', related_name='user_set', related_query_name='user', to='auth.Permission', verbose_name='user permissions')),
+            ],
+            options={
+                'verbose_name': 'пользователь / автовладелец',
+                'verbose_name_plural': 'пользователи / автовладельцы',
+                'ordering': ['last_name', 'first_name', 'pk'],
+            },
+            managers=[
+                ('objects', django.contrib.auth.models.UserManager()),
+            ],
+        ),
+        migrations.CreateModel(
+            name='Car',
+            fields=[
+                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
+                ('license_plate', models.CharField(max_length=15, unique=True, verbose_name='Госномер')),
+                ('brand', models.CharField(max_length=20, verbose_name='Марка')),
+                ('model_name', models.CharField(max_length=20, verbose_name='Модель')),
+                ('color', models.CharField(blank=True, max_length=30, verbose_name='Цвет')),
+            ],
+            options={
+                'verbose_name': 'автомобиль',
+                'verbose_name_plural': 'автомобили',
+                'ordering': ['brand', 'model_name', 'pk'],
+            },
+        ),
+        migrations.CreateModel(
+            name='Ownership',
+            fields=[
+                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
+                ('start_date', models.DateTimeField(verbose_name='Начало владения')),
+                ('end_date', models.DateTimeField(blank=True, null=True, verbose_name='Окончание владения')),
+                ('car', models.ForeignKey(on_delete=django.db.models.deletion.CASCADE, related_name='ownerships', to='project_first_app.car', verbose_name='Автомобиль')),
+                ('owner', models.ForeignKey(limit_choices_to={'is_car_owner': True}, on_delete=django.db.models.deletion.CASCADE, related_name='ownerships', to=settings.AUTH_USER_MODEL, verbose_name='Владелец')),
+            ],
+            options={
+                'verbose_name': 'владение',
+                'verbose_name_plural': 'владения',
+                'ordering': ['car', 'start_date'],
+            },
+        ),
+        migrations.CreateModel(
+            name='DriverLicense',
+            fields=[
+                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
+                ('number', models.CharField(max_length=10, unique=True, verbose_name='Номер удостоверения')),
+                ('category', models.CharField(choices=[('A', 'A'), ('B', 'B'), ('C', 'C'), ('D', 'D'), ('BE', 'BE'), ('CE', 'CE'), ('DE', 'DE'), ('M', 'M')], max_length=10, verbose_name='Категория')),
+                ('issued_at', models.DateTimeField(verbose_name='Дата выдачи')),
+                ('owner', models.ForeignKey(limit_choices_to={'is_car_owner': True}, on_delete=django.db.models.deletion.CASCADE, related_name='driver_licenses', to=settings.AUTH_USER_MODEL, verbose_name='Владелец')),
+            ],
+            options={
+                'verbose_name': 'водительское удостоверение',
+                'verbose_name_plural': 'водительские удостоверения',
+            },
+        ),
+        migrations.AddField(
+            model_name='car',
+            name='owners',
+            field=models.ManyToManyField(related_name='cars', through='project_first_app.Ownership', to=settings.AUTH_USER_MODEL),
+        ),
+        migrations.AddConstraint(
+            model_name='ownership',
+            constraint=models.CheckConstraint(check=models.Q(('end_date__isnull', True), ('end_date__gt', django.db.models.expressions.F('start_date')), _connector='OR'), name='ownership_valid_dates'),
+        ),
+    ]
+</code></pre>
+<h2 id="project_first_appmigrationsinitpy">project_first_app/migrations/<strong>init</strong>.py</h2>
+<pre><code class="language-python">
+</code></pre>
+<h2 id="project_first_appmodelspy">project_first_app/models.py</h2>
+<pre><code class="language-python">from django.conf import settings
+from django.contrib.auth.models import AbstractUser
+from django.core.exceptions import ValidationError
+from django.db import models, transaction
+from django.db.models import Q, F
+from django.utils import timezone
+
+
+class User(AbstractUser):
+    &quot;&quot;&quot;В практике 2.3 автовладелец становится пользователем системы.&quot;&quot;&quot;
+
+    birth_date = models.DateField(&quot;Дата рождения&quot;, null=True, blank=True)
+    passport_number = models.CharField(&quot;Номер паспорта&quot;, max_length=20, blank=True)
+    home_address = models.CharField(&quot;Домашний адрес&quot;, max_length=250, blank=True)
+    nationality = models.CharField(&quot;Национальность&quot;, max_length=80, blank=True)
+    is_car_owner = models.BooleanField(&quot;Автовладелец&quot;, default=False)
+
+    class Meta:
+        ordering = [&quot;last_name&quot;, &quot;first_name&quot;, &quot;pk&quot;]
+        verbose_name = &quot;пользователь / автовладелец&quot;
+        verbose_name_plural = &quot;пользователи / автовладельцы&quot;
+
+    def __str__(self):
+        return self.get_full_name() or self.username
+
+    def clean(self):
+        super().clean()
+        if self.birth_date and self.birth_date &gt; timezone.localdate():
+            raise ValidationError({&quot;birth_date&quot;: &quot;Дата рождения не может быть в будущем.&quot;})
+
+
+class Car(models.Model):
+    license_plate = models.CharField(&quot;Госномер&quot;, max_length=15, unique=True)
+    brand = models.CharField(&quot;Марка&quot;, max_length=20)
+    model_name = models.CharField(&quot;Модель&quot;, max_length=20)
+    color = models.CharField(&quot;Цвет&quot;, max_length=30, blank=True)
+    owners = models.ManyToManyField(
+        settings.AUTH_USER_MODEL, through=&quot;Ownership&quot;, related_name=&quot;cars&quot;
+    )
+
+    class Meta:
+        ordering = [&quot;brand&quot;, &quot;model_name&quot;, &quot;pk&quot;]
+        verbose_name = &quot;автомобиль&quot;
+        verbose_name_plural = &quot;автомобили&quot;
+
+    def __str__(self):
+        return &quot;{} {} · {}&quot;.format(self.brand, self.model_name, self.license_plate)
+
+
+class Ownership(models.Model):
+    owner = models.ForeignKey(
+        settings.AUTH_USER_MODEL,
+        on_delete=models.CASCADE,
+        verbose_name=&quot;Владелец&quot;,
+        limit_choices_to={&quot;is_car_owner&quot;: True},
+        related_name=&quot;ownerships&quot;,
+    )
+    car = models.ForeignKey(
+        Car, on_delete=models.CASCADE, verbose_name=&quot;Автомобиль&quot;, related_name=&quot;ownerships&quot;
+    )
+    start_date = models.DateTimeField(&quot;Начало владения&quot;)
+    end_date = models.DateTimeField(&quot;Окончание владения&quot;, null=True, blank=True)
+
+    class Meta:
+        ordering = [&quot;car&quot;, &quot;start_date&quot;]
+        verbose_name = &quot;владение&quot;
+        verbose_name_plural = &quot;владения&quot;
+        constraints = [
+            models.CheckConstraint(
+                check=Q(end_date__isnull=True) | Q(end_date__gt=F(&quot;start_date&quot;)),
+                name=&quot;ownership_valid_dates&quot;,
+            )
+        ]
+
+    def clean(self):
+        super().clean()
+        if self.start_date and self.end_date and self.end_date &lt;= self.start_date:
+            raise ValidationError({&quot;end_date&quot;: &quot;Окончание должно быть позже начала.&quot;})
+        if self.car_id and self.start_date:
+            others = Ownership.objects.filter(car_id=self.car_id).exclude(pk=self.pk)
+            if self.end_date:
+                others = others.filter(start_date__lt=self.end_date)
+            if others.filter(Q(end_date__isnull=True) | Q(end_date__gt=self.start_date)).exists():
+                raise ValidationError(&quot;Период пересекается с другим владением этим автомобилем.&quot;)
+
+    def save(self, *args, **kwargs):
+        # Блокируем автомобиль, чтобы две параллельные записи не пересекли периоды.
+        with transaction.atomic():
+            Car.objects.select_for_update().get(pk=self.car_id)
+            self.full_clean()
+            super().save(*args, **kwargs)
+
+    def __str__(self):
+        return &quot;{} → {}&quot;.format(self.owner, self.car)
+
+
+class DriverLicense(models.Model):
+    CATEGORIES = [(value, value) for value in (&quot;A&quot;, &quot;B&quot;, &quot;C&quot;, &quot;D&quot;, &quot;BE&quot;, &quot;CE&quot;, &quot;DE&quot;, &quot;M&quot;)]
+    owner = models.ForeignKey(
+        settings.AUTH_USER_MODEL,
+        on_delete=models.CASCADE,
+        related_name=&quot;driver_licenses&quot;,
+        verbose_name=&quot;Владелец&quot;,
+        limit_choices_to={&quot;is_car_owner&quot;: True},
+    )
+    number = models.CharField(&quot;Номер удостоверения&quot;, max_length=10, unique=True)
+    category = models.CharField(&quot;Категория&quot;, max_length=10, choices=CATEGORIES)
+    issued_at = models.DateTimeField(&quot;Дата выдачи&quot;)
+
+    class Meta:
+        verbose_name = &quot;водительское удостоверение&quot;
+        verbose_name_plural = &quot;водительские удостоверения&quot;
+
+    def __str__(self):
+        return &quot;{} · {}&quot;.format(self.number, self.category)
+</code></pre>
+<h2 id="project_first_apppermissionspy">project_first_app/permissions.py</h2>
+<pre><code class="language-python">from functools import wraps
+from django.contrib.auth.decorators import login_required
+from django.contrib.auth.mixins import LoginRequiredMixin, UserPassesTestMixin
+from django.core.exceptions import PermissionDenied
+
+
+def staff_required(view):
+    @wraps(view)
+    @login_required
+    def wrapped(request, *args, **kwargs):
+        if not (request.user.is_staff or request.user.is_superuser):
+            raise PermissionDenied
+        return view(request, *args, **kwargs)
+
+    return wrapped
+
+
+class StaffRequiredMixin(LoginRequiredMixin, UserPassesTestMixin):
+    def test_func(self):
+        return self.request.user.is_staff or self.request.user.is_superuser
+</code></pre>
+<h2 id="project_first_appsearchpy">project_first_app/search.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Поиск кириллицы независимо от системной локали PostgreSQL (требуется ICU).&quot;&quot;&quot;
+
+from django.db.models import Q
+from django.db.models.functions import Collate, Lower
+
+
+def text_search(queryset, text, *fields, exact=False):
+    if not text:
+        return queryset
+    aliases = {
+        &quot;search_{}&quot;.format(i): Lower(Collate(field, &quot;und-x-icu&quot;)) for i, field in enumerate(fields)
+    }
+    condition = Q()
+    for alias in aliases:
+        condition |= Q(**{alias + (&quot;__exact&quot; if exact else &quot;__contains&quot;): text.lower()})
+    return queryset.alias(**aliases).filter(condition)
+
+
+class UnicodeSearchAdminMixin:
+    def get_search_results(self, request, queryset, search_term):
+        return text_search(queryset, search_term.strip(), *self.search_fields), False
+</code></pre>
+<h2 id="project_first_apptestspy">project_first_app/tests.py</h2>
+<pre><code class="language-python">from datetime import timedelta
+from django.core.exceptions import ValidationError
+from django.test import TestCase, Client
+from django.urls import reverse
+from django.utils import timezone
+from .models import User, Car, Ownership
+
+
+class PracticeTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        cls.staff = User.objects.create_user(&quot;staff&quot;, password=&quot;StrongTest!2026&quot;, is_staff=True)
+        cls.user = User.objects.create_user(&quot;user&quot;, password=&quot;StrongTest!2026&quot;)
+        cls.owner = User.objects.create_user(
+            &quot;owner&quot;, first_name=&quot;Анна&quot;, last_name=&quot;Примерова&quot;, is_car_owner=True
+        )
+        cls.car = Car.objects.create(
+            license_plate=&quot;А001&quot;, brand=&quot;Lada&quot;, model_name=&quot;Vesta&quot;, color=&quot;Белый&quot;
+        )
+
+    def test_registration_cannot_elevate_privileges(self):
+        response = self.client.post(
+            reverse(&quot;register&quot;),
+            {
+                &quot;username&quot;: &quot;newuser&quot;,
+                &quot;password1&quot;: &quot;MapleGarden!2026&quot;,
+                &quot;password2&quot;: &quot;MapleGarden!2026&quot;,
+                &quot;is_staff&quot;: &quot;on&quot;,
+                &quot;is_superuser&quot;: &quot;on&quot;,
+            },
+        )
+        self.assertEqual(response.status_code, 302)
+        user = User.objects.get(username=&quot;newuser&quot;)
+        self.assertFalse(user.is_staff or user.is_superuser or user.is_car_owner)
+        self.assertTrue(user.check_password(&quot;MapleGarden!2026&quot;))
+
+    def test_practice_is_staff_only_including_write_endpoints(self):
+        paths = [
+            reverse(&quot;practice:owner_list&quot;),
+            reverse(&quot;practice:owner_detail&quot;, args=[self.owner.pk]),
+            reverse(&quot;practice:owner_create&quot;),
+            reverse(&quot;practice:car_list&quot;),
+            reverse(&quot;practice:car_create&quot;),
+            reverse(&quot;practice:car_detail&quot;, args=[self.car.pk]),
+            reverse(&quot;practice:car_update&quot;, args=[self.car.pk]),
+            reverse(&quot;practice:car_delete&quot;, args=[self.car.pk]),
+        ]
+        for path in paths:
+            self.assertEqual(self.client.get(path).status_code, 302)
+        self.client.force_login(self.user)
+        for path in paths:
+            self.assertEqual(self.client.get(path).status_code, 403)
+            self.assertEqual(self.client.post(path, {}).status_code, 403)
+        self.assertTrue(Car.objects.filter(pk=self.car.pk).exists())
+
+    def test_owner_form_saves_custom_user_fields_and_hashed_password(self):
+        self.client.force_login(self.staff)
+        data = {
+            &quot;username&quot;: &quot;newowner&quot;,
+            &quot;first_name&quot;: &quot;Иван&quot;,
+            &quot;last_name&quot;: &quot;Учебный&quot;,
+            &quot;birth_date&quot;: &quot;2000-03-10&quot;,
+            &quot;passport_number&quot;: &quot;DEMO-1111&quot;,
+            &quot;home_address&quot;: &quot;Учебный дом&quot;,
+            &quot;nationality&quot;: &quot;Демо&quot;,
+            &quot;password1&quot;: &quot;AnotherOwner!2026&quot;,
+            &quot;password2&quot;: &quot;AnotherOwner!2026&quot;,
+        }
+        response = self.client.post(reverse(&quot;practice:owner_create&quot;), data)
+        self.assertEqual(response.status_code, 302)
+        owner = User.objects.get(username=&quot;newowner&quot;)
+        self.assertTrue(owner.is_car_owner)
+        self.assertEqual(owner.passport_number, &quot;DEMO-1111&quot;)
+        self.assertTrue(owner.check_password(data[&quot;password1&quot;]))
+        self.assertContains(self.client.get(response.url), &quot;Учебный дом&quot;)
+
+    def test_owner_form_rejects_future_birth_date(self):
+        self.client.force_login(self.staff)
+        data = {
+            &quot;username&quot;: &quot;future&quot;,
+            &quot;first_name&quot;: &quot;Иван&quot;,
+            &quot;last_name&quot;: &quot;Учебный&quot;,
+            &quot;birth_date&quot;: &quot;2999-03-10&quot;,
+            &quot;passport_number&quot;: &quot;DEMO&quot;,
+            &quot;home_address&quot;: &quot;Дом&quot;,
+            &quot;nationality&quot;: &quot;Демо&quot;,
+            &quot;password1&quot;: &quot;FutureOwner!2026&quot;,
+            &quot;password2&quot;: &quot;FutureOwner!2026&quot;,
+        }
+        self.assertContains(
+            self.client.post(reverse(&quot;practice:owner_create&quot;), data), &quot;не может быть в будущем&quot;
+        )
+        self.assertFalse(User.objects.filter(username=&quot;future&quot;).exists())
+
+    def test_car_cbv_create_update_delete(self):
+        self.client.force_login(self.staff)
+        data = {
+            &quot;license_plate&quot;: &quot;test01&quot;,
+            &quot;brand&quot;: &quot;Toyota&quot;,
+            &quot;model_name&quot;: &quot;Corolla&quot;,
+            &quot;color&quot;: &quot;Синий&quot;,
+        }
+        self.assertEqual(self.client.post(reverse(&quot;practice:car_create&quot;), data).status_code, 302)
+        car = Car.objects.get(license_plate=&quot;TEST01&quot;)
+        data[&quot;color&quot;] = &quot;Красный&quot;
+        self.assertEqual(
+            self.client.post(reverse(&quot;practice:car_update&quot;, args=[car.pk]), data).status_code, 302
+        )
+        self.assertContains(
+            self.client.get(reverse(&quot;practice:car_detail&quot;, args=[car.pk])), &quot;Красный&quot;
+        )
+        delete_url = reverse(&quot;practice:car_delete&quot;, args=[car.pk])
+        self.assertEqual(self.client.get(delete_url).status_code, 200)
+        self.assertTrue(Car.objects.filter(pk=car.pk).exists())
+        self.assertEqual(self.client.post(delete_url).status_code, 302)
+        self.assertFalse(Car.objects.filter(pk=car.pk).exists())
+
+    def test_search_filter_and_pagination(self):
+        self.client.force_login(self.staff)
+        for i in range(8):
+            Car.objects.create(
+                license_plate=&quot;ТЕСТ{}&quot;.format(i), brand=&quot;Toyota&quot;, model_name=&quot;Demo&quot;, color=&quot;Синий&quot;
+            )
+        response = self.client.get(
+            reverse(&quot;practice:car_list&quot;), {&quot;q&quot;: &quot;Toyota&quot;, &quot;color&quot;: &quot;Синий&quot;, &quot;page&quot;: 2}
+        )
+        self.assertContains(response, &quot;Toyota&quot;)
+        self.assertNotContains(response, &quot;Vesta&quot;)
+        self.assertEqual(len(response.context_data[&quot;object_list&quot;]), 2)
+        self.assertContains(response, &quot;q=Toyota&quot;)
+        self.assertContains(
+            self.client.get(reverse(&quot;practice:owner_list&quot;), {&quot;q&quot;: &quot;Анна&quot;}), &quot;Примерова&quot;
+        )
+
+    def test_ownership_intersection_rejected_and_adjacent_allowed(self):
+        start = timezone.now()
+        end = start + timedelta(days=10)
+        Ownership.objects.create(owner=self.owner, car=self.car, start_date=start, end_date=end)
+        with self.assertRaises(ValidationError):
+            Ownership.objects.create(
+                owner=self.owner, car=self.car, start_date=start + timedelta(days=1)
+            )
+        Ownership.objects.create(owner=self.owner, car=self.car, start_date=end)
+        self.assertEqual(self.car.ownerships.count(), 2)
+
+    def test_ownership_invalid_dates(self):
+        now = timezone.now()
+        with self.assertRaises(ValidationError):
+            Ownership.objects.create(owner=self.owner, car=self.car, start_date=now, end_date=now)
+
+    def test_csrf_and_post_only_logout(self):
+        client = Client(enforce_csrf_checks=True)
+        self.assertEqual(client.post(reverse(&quot;register&quot;), {}).status_code, 403)
+        self.client.force_login(self.user)
+        self.assertEqual(self.client.get(reverse(&quot;logout&quot;)).status_code, 405)
+        self.assertEqual(self.client.post(reverse(&quot;logout&quot;)).status_code, 302)
+
+    def test_admin_custom_user_fields_and_all_models(self):
+        admin = User.objects.create_superuser(&quot;admin&quot;, &quot;demo@example.test&quot;, &quot;AdminTest!2026&quot;)
+        self.client.force_login(admin)
+        self.assertContains(
+            self.client.get(&quot;/admin/project_first_app/user/{}/change/&quot;.format(self.owner.pk)),
+            &quot;passport_number&quot;,
+        )
+        for model in [&quot;user&quot;, &quot;car&quot;, &quot;ownership&quot;, &quot;driverlicense&quot;]:
+            self.assertEqual(
+                self.client.get(&quot;/admin/project_first_app/{}/&quot;.format(model)).status_code, 200
+            )
+</code></pre>
+<h2 id="project_first_appurlspy">project_first_app/urls.py</h2>
+<pre><code class="language-python">from django.urls import path
+from . import views
+
+app_name = &quot;practice&quot;
+urlpatterns = [
+    path(&quot;owners/&quot;, views.owner_list, name=&quot;owner_list&quot;),
+    path(&quot;owners/create/&quot;, views.owner_create, name=&quot;owner_create&quot;),
+    path(&quot;owner/&lt;int:owner_id&gt;/&quot;, views.owner_detail, name=&quot;owner_detail&quot;),
+    path(&quot;cars/&quot;, views.CarListView.as_view(), name=&quot;car_list&quot;),
+    path(&quot;cars/create/&quot;, views.CarCreateView.as_view(), name=&quot;car_create&quot;),
+    path(&quot;cars/&lt;int:pk&gt;/&quot;, views.CarDetailView.as_view(), name=&quot;car_detail&quot;),
+    path(&quot;cars/&lt;int:pk&gt;/edit/&quot;, views.CarUpdateView.as_view(), name=&quot;car_update&quot;),
+    path(&quot;cars/&lt;int:pk&gt;/delete/&quot;, views.CarDeleteView.as_view(), name=&quot;car_delete&quot;),
+]
+</code></pre>
+<h2 id="project_first_appviewspy">project_first_app/views.py</h2>
+<pre><code class="language-python">from django.contrib import messages
+from django.contrib.auth import login, logout
+from django.core.paginator import Paginator
+from django.shortcuts import get_object_or_404, redirect, render
+from django.urls import reverse_lazy
+from django.views.decorators.http import require_POST
+from django.views.generic import ListView, DetailView, CreateView, UpdateView, DeleteView
+from .forms import RegistrationForm, OwnerCreationForm, CarForm
+from .models import User, Car
+from .permissions import staff_required, StaffRequiredMixin
+from .search import text_search
+
+
+def register(request):
+    if request.user.is_authenticated:
+        return redirect(&quot;home&quot;)
+    form = RegistrationForm(request.POST or None)
+    if request.method == &quot;POST&quot; and form.is_valid():
+        user = form.save()
+        login(request, user)
+        messages.success(request, &quot;Регистрация завершена.&quot;)
+        return redirect(&quot;home&quot;)
+    return render(
+        request, &quot;form.jinja&quot;, {&quot;form&quot;: form, &quot;title&quot;: &quot;Регистрация&quot;, &quot;button&quot;: &quot;Создать аккаунт&quot;}
+    )
+
+
+@require_POST
+def logout_user(request):
+    logout(request)
+    return redirect(&quot;home&quot;)
+
+
+@staff_required
+def owner_list(request):
+    owners = User.objects.filter(is_car_owner=True)
+    query = request.GET.get(&quot;q&quot;, &quot;&quot;).strip()
+    if query:
+        owners = text_search(owners, query, &quot;first_name&quot;, &quot;last_name&quot;, &quot;username&quot;)
+    return render(
+        request,
+        &quot;practice/owners.jinja&quot;,
+        {&quot;page_obj&quot;: Paginator(owners, 6).get_page(request.GET.get(&quot;page&quot;)), &quot;q&quot;: query},
+    )
+
+
+@staff_required
+def owner_detail(request, owner_id):
+    owner = get_object_or_404(
+        User.objects.filter(is_car_owner=True).prefetch_related(
+            &quot;driver_licenses&quot;, &quot;ownerships__car&quot;
+        ),
+        pk=owner_id,
+    )
+    return render(request, &quot;owner.html&quot;, {&quot;owner&quot;: owner})
+
+
+@staff_required
+def owner_create(request):
+    form = OwnerCreationForm(request.POST or None)
+    if request.method == &quot;POST&quot; and form.is_valid():
+        owner = form.save()
+        messages.success(request, &quot;Автовладелец создан через функциональное представление.&quot;)
+        return redirect(&quot;practice:owner_detail&quot;, owner_id=owner.pk)
+    return render(
+        request,
+        &quot;form.jinja&quot;,
+        {&quot;form&quot;: form, &quot;title&quot;: &quot;Новый автовладелец&quot;, &quot;button&quot;: &quot;Создать пользователя&quot;},
+    )
+
+
+class CarListView(StaffRequiredMixin, ListView):
+    model = Car
+    template_name = &quot;practice/cars.jinja&quot;
+    paginate_by = 6
+
+    def get_queryset(self):
+        query = self.request.GET.get(&quot;q&quot;, &quot;&quot;).strip()
+        cars = super().get_queryset()
+        if query:
+            cars = text_search(cars, query, &quot;brand&quot;, &quot;model_name&quot;, &quot;license_plate&quot;)
+        color = self.request.GET.get(&quot;color&quot;, &quot;&quot;).strip()
+        return text_search(cars, color, &quot;color&quot;, exact=True) if color else cars
+
+
+class CarDetailView(StaffRequiredMixin, DetailView):
+    model = Car
+    template_name = &quot;practice/car.jinja&quot;
+
+    def get_queryset(self):
+        return super().get_queryset().prefetch_related(&quot;ownerships__owner&quot;)
+
+
+class CarCreateView(StaffRequiredMixin, CreateView):
+    model = Car
+    form_class = CarForm
+    template_name = &quot;form.jinja&quot;
+    success_url = reverse_lazy(&quot;practice:car_list&quot;)
+    extra_context = {&quot;title&quot;: &quot;Новый автомобиль&quot;, &quot;button&quot;: &quot;Добавить&quot;}
+
+
+class CarUpdateView(StaffRequiredMixin, UpdateView):
+    model = Car
+    form_class = CarForm
+    template_name = &quot;form.jinja&quot;
+    success_url = reverse_lazy(&quot;practice:car_list&quot;)
+    extra_context = {&quot;title&quot;: &quot;Редактирование автомобиля&quot;, &quot;button&quot;: &quot;Сохранить&quot;}
+
+
+class CarDeleteView(StaffRequiredMixin, DeleteView):
+    model = Car
+    template_name = &quot;confirm_delete.jinja&quot;
+    success_url = reverse_lazy(&quot;practice:car_list&quot;)
+    extra_context = {
+        &quot;title&quot;: &quot;Удаление автомобиля&quot;,
+        &quot;cancel_url&quot;: reverse_lazy(&quot;practice:car_list&quot;),
+    }
+</code></pre>
+<h2 id="requirementstxt">requirements.txt</h2>
+<pre><code class="language-text"># Версия Django соответствует требованию «Django 3». Только локальная учебная работа.
+Django==3.2.25
+Jinja2==3.1.6
+psycopg2-binary==2.9.11
+</code></pre>
+<h2 id="staticappcss">static/app.css</h2>
+<pre><code class="language-css">:root{--ink:#203a35;--muted:#64736c;--paper:#f4f5ef;--line:#dce2d9;--accent:#28634c;--white:#fff;--danger:#9c3535}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,sans-serif}a{color:var(--accent);text-underline-offset:4px}h1,h2,h3{line-height:1.15;letter-spacing:-.025em}h1{font-size:clamp(30px,4vw,48px);margin:12px 0 28px}h2{font-size:25px}button,input,select,textarea{font:inherit}button,.button{display:inline-block;border:0;border-radius:8px;background:var(--accent);color:#fff;padding:11px 22px;cursor:pointer;font-weight:600;text-decoration:none}button:hover,.button:hover{background:#1c503c}.small{padding:7px 14px}.danger{background:var(--danger)}.topbar{border-bottom:1px solid var(--line);background:#fff;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px max(24px,calc((100% - 1200px)/2))}.brand{font-weight:800;font-size:24px;text-decoration:none;white-space:nowrap}.brand span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted)}nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}nav a{text-decoration:none}nav .user{color:var(--muted);font-size:14px}.inline{display:inline}.text-button{padding:0;background:none;color:var(--accent)}.text-button:hover{background:none;text-decoration:underline}.container{max-width:1200px;margin:auto;padding:32px 24px}.hero{padding:30px 0 36px;max-width:800px}.hero h1{font-size:clamp(36px,5vw,60px)}.hero p{color:var(--muted);max-width:660px}.eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--accent)}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}.card,.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px}.card{text-decoration:none;color:var(--ink)}.card h2 a{text-decoration:none}.card p{color:var(--muted)}.heading-row{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:20px}.heading-row h1{margin-bottom:0}.filters{display:flex;gap:16px;align-items:flex-end;flex-wrap:wrap;margin:20px 0 28px}.filters label{flex:1;min-width:170px}.filters&gt;a{padding:11px 0}label{display:block;font-weight:600;font-size:14px;margin-bottom:5px}input:not([type=checkbox]),select,textarea{display:block;width:100%;border:1px solid #a7b5ac;border-radius:7px;padding:10px 12px;background:#fff;color:var(--ink)}input:focus,select:focus,textarea:focus{outline:3px solid #bed6c5;outline-offset:1px}.field{margin-bottom:20px}.help{font-size:13px;color:var(--muted);margin-top:5px}.help ul{padding-left:20px}.errorlist{color:var(--danger);padding-left:20px;font-size:14px}.narrow{max-width:620px;margin:20px auto}.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:10px}table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:16px 20px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:13px;color:var(--muted);font-weight:600;background:#f9faf6}tbody tr:last-child td{border-bottom:0}.actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.notice{padding:15px 20px;background:#deeddf;border-radius:8px;margin-bottom:20px}.pagination{justify-content:center;padding:28px 0}.facts{display:grid;grid-template-columns:180px 1fr;gap:12px;margin:0}.facts dt{color:var(--muted)}.facts dd{margin:0;overflow-wrap:anywhere}.footer{font-size:13px;color:var(--muted);margin-top:30px;border-top:1px solid var(--line)}
+@media(max-width:850px){.topbar{align-items:flex-start;flex-direction:column}nav{gap:12px}.heading-row{align-items:flex-start;flex-direction:column}.facts{grid-template-columns:1fr;gap:4px}.facts dd{margin-bottom:12px}.container{padding:24px 18px}.cards{grid-template-columns:1fr}}
+.catalog-hero{display:grid;grid-template-columns:1.6fr 1fr;gap:60px;padding:38px 0 48px;align-items:center}.catalog-hero h1{font-size:clamp(38px,4.6vw,62px);max-width:700px;line-height:1.08;font-weight:650}.catalog-hero p{color:var(--muted);max-width:520px}.hero-note{background:#e5eacb;padding:32px;border-radius:120px 120px 12px 12px;display:flex;flex-direction:column;text-align:center;align-items:center;gap:15px;max-width:320px;justify-self:end}.hero-note strong{font:28px/1.25 Georgia,serif}.hero-note&gt;span:last-child{font-size:12px;max-width:180px}.sun{font-size:40px;color:#a88c32;line-height:1}.search-panel{margin-bottom:45px;padding:28px}.filter-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:22px}.muted{color:var(--muted);font-size:14px}.count,.badge,.rating{display:inline-block;border-radius:6px;background:#e8eede;padding:5px 12px;color:var(--accent);font-size:13px;font-weight:600}.room-cards{grid-template-columns:repeat(3,1fr)}.room-card{padding:0;overflow:hidden}.room-art{height:165px;background:#e6d9c3;position:relative;overflow:hidden;display:grid;place-items:center}.art-studio{background:#d7dfd4}.art-suite{background:#d8e2e5}.arch{border:2px solid #fff9;width:130px;height:170px;margin-top:32px;border-radius:80px 80px 0 0;background:linear-gradient(0deg,#a5b3a1 45%,#fff4 45%);display:flex;align-items:center;justify-content:center}.arch:before{content:'';position:absolute;top:48px;width:30px;height:30px;border-radius:50%;background:#fff9}.arch span{position:relative;top:25px;font:italic 17px Georgia,serif;color:#294537}.art-label{position:absolute;left:18px;top:16px;padding:3px 10px;border-radius:20px;background:#fff9;font-size:12px}.room-body{padding:24px}.room-body h2{margin:12px 0 8px;font-size:25px}.room-body p{margin:0 0 14px;font-size:14px}.chips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}.chips span{background:#f1f4ed;border-radius:5px;padding:3px 8px;font-size:11px;color:#506356}.room-bottom{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:24px 0 18px}.room-bottom strong{font-size:22px}.room-bottom small{color:var(--muted)}.room-bottom&gt;span:last-child{font-size:12px;color:var(--muted)}.wide{width:100%;text-align:center}.empty{grid-column:1/-1;padding:42px;text-align:center}.detail-grid{display:grid;grid-template-columns:1.7fr 1fr;gap:24px;margin:30px 0}.booking-card{align-self:start}.booking-card small{font-size:14px;font-weight:400}.reviews-heading{margin-top:48px}.review,.booking-row{margin-bottom:16px}.review-text{white-space:pre-wrap;overflow-wrap:anywhere}.booking-row{display:flex;justify-content:space-between;gap:24px;align-items:center}.booking-row h2{font-size:23px}.booking-row h2 a{text-decoration:none}.booking-row p{margin:6px 0;font-size:14px}.footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.topbar{max-width:none}.topbar nav{font-size:14px;gap:16px}.errorlist+input{border-color:var(--danger)}
+@media(max-width:1050px){.room-cards{grid-template-columns:repeat(2,1fr)}.filter-grid{grid-template-columns:repeat(2,1fr)}.catalog-hero{gap:24px}.topbar{align-items:flex-start;flex-direction:column}}
+@media(max-width:650px){.catalog-hero,.detail-grid,.filter-grid,.room-cards{grid-template-columns:1fr}.hero-note{display:none}.catalog-hero{padding-top:18px}.catalog-hero h1{font-size:40px}.booking-row{display:block}.booking-row .actions{margin-top:20px}.room-art{height:150px}.search-panel{padding:20px}.room-bottom strong{font-size:20px}.topbar nav .user{width:100%}}
+</code></pre>
+<h2 id="templatesbasejinja">templates/base.jinja</h2>
+<pre><code class="language-html">&lt;!doctype html&gt;
+&lt;html lang=&quot;ru&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+&lt;title&gt;{% block title %}ЛР2 · Django{% endblock %} — Прель Александр&lt;/title&gt;
+&lt;link rel=&quot;icon&quot; href=&quot;{{ static('favicon.svg') }}&quot; type=&quot;image/svg+xml&quot;&gt;
+&lt;link rel=&quot;stylesheet&quot; href=&quot;{{ static('app.css') }}&quot;&gt;&lt;/head&gt;&lt;body&gt;
+&lt;header class=&quot;topbar&quot;&gt;&lt;a class=&quot;brand&quot; href=&quot;{{ url('home') }}&quot;&gt;берег&lt;span&gt;Отели и бронирование&lt;/span&gt;&lt;/a&gt;
+&lt;nav aria-label=&quot;Основная навигация&quot;&gt;&lt;a href=&quot;{{ url('home') }}&quot;&gt;Найти номер&lt;/a&gt;
+{% if request.user.is_authenticated %}&lt;a href=&quot;{{ url('hotels:my_bookings') }}&quot;&gt;Мои бронирования&lt;/a&gt;{% endif %}
+{% if request.user.is_staff or request.user.is_superuser %}
+&lt;a href=&quot;{{ url('hotels:staff_bookings') }}&quot;&gt;Управление&lt;/a&gt;&lt;a href=&quot;{{ url('hotels:guests_report') }}&quot;&gt;Постояльцы&lt;/a&gt;&lt;a href=&quot;{{ url('admin:index') }}&quot;&gt;Admin&lt;/a&gt;
+{% endif %}
+{% if request.user.is_authenticated %}&lt;span class=&quot;user&quot;&gt;{{ request.user.get_full_name() or request.user.username }}&lt;/span&gt;
+&lt;form method=&quot;post&quot; action=&quot;{{ url('logout') }}&quot; class=&quot;inline&quot;&gt;{{ csrf_input }}&lt;button class=&quot;text-button&quot;&gt;Выйти&lt;/button&gt;&lt;/form&gt;
+{% else %}&lt;a href=&quot;{{ url('login') }}&quot;&gt;Войти&lt;/a&gt;&lt;a class=&quot;button small&quot; href=&quot;{{ url('register') }}&quot;&gt;Регистрация&lt;/a&gt;{% endif %}&lt;/nav&gt;&lt;/header&gt;
+&lt;main class=&quot;container&quot;&gt;{% for message in messages %}&lt;div class=&quot;notice&quot; role=&quot;status&quot;&gt;{{ message }}&lt;/div&gt;{% endfor %}
+{% block content %}{% endblock %}&lt;/main&gt;
+&lt;footer class=&quot;container footer&quot;&gt;&lt;span&gt;Прель Александр · К3441 · ЛР2, вариант 1 · Учебный проект&lt;/span&gt;
+{% if request.user.is_staff or request.user.is_superuser %}&lt;span&gt;&lt;a href=&quot;{{ url('practice:owner_list') }}&quot;&gt;Практики: автовладельцы&lt;/a&gt; · &lt;a href=&quot;{{ url('practice:car_list') }}&quot;&gt;Автомобили&lt;/a&gt;&lt;/span&gt;{% endif %}&lt;/footer&gt;
+&lt;/body&gt;&lt;/html&gt;
+</code></pre>
+<h2 id="templatesconfirm_deletejinja">templates/confirm_delete.jinja</h2>
+<pre><code class="language-html">{% extends 'base.jinja' %}{% block title %}{{ title }}{% endblock %}
+{% block content %}&lt;div class=&quot;narrow&quot;&gt;&lt;h1&gt;{{ title }}&lt;/h1&gt;&lt;div class=&quot;panel&quot;&gt;&lt;p&gt;Удалить «{{ object }}»?&lt;/p&gt;
+&lt;p class=&quot;help&quot;&gt;Также удалится история владения этим автомобилем.&lt;/p&gt;
+&lt;form method=&quot;post&quot;&gt;{{ csrf_input }}&lt;button class=&quot;danger&quot;&gt;Подтвердить удаление&lt;/button&gt; &lt;a href=&quot;{{ cancel_url }}&quot;&gt;Отмена&lt;/a&gt;&lt;/form&gt;&lt;/div&gt;&lt;/div&gt;{% endblock %}
+</code></pre>
+<h2 id="templatesformjinja">templates/form.jinja</h2>
+<pre><code class="language-html">{% extends 'base.jinja' %}
+{% block title %}{{ title }}{% endblock %}
+{% block content %}&lt;div class=&quot;narrow&quot;&gt;&lt;p class=&quot;eyebrow&quot;&gt;ЛР2 / ФОРМА&lt;/p&gt;&lt;h1&gt;{{ title }}&lt;/h1&gt;
+&lt;form method=&quot;post&quot; class=&quot;panel&quot;&gt;{{ csrf_input }}{{ form.non_field_errors() }}
+{% for field in form %}&lt;div class=&quot;field&quot;&gt;{{ field.label_tag() }}{{ field }}{% if field.help_text %}&lt;div class=&quot;help&quot;&gt;{{ field.help_text|safe }}&lt;/div&gt;{% endif %}{{ field.errors }}&lt;/div&gt;{% endfor %}
+&lt;button type=&quot;submit&quot;&gt;{{ button|default('Сохранить') }}&lt;/button&gt;&lt;/form&gt;&lt;/div&gt;{% endblock %}
+</code></pre>
+<h2 id="templateshotelsbooking_deletejinja">templates/hotels/booking_delete.jinja</h2>
+<pre><code class="language-html">{% extends 'base.jinja' %}{% block title %}Удаление бронирования{% endblock %}
+{% block content %}&lt;div class=&quot;panel narrow&quot;&gt;&lt;h1&gt;Удалить бронирование?&lt;/h1&gt;&lt;p&gt;{{ booking.room }} · {{ booking.check_in.strftime('%d.%m.%Y') }} — {{ booking.check_out.strftime('%d.%m.%Y') }}&lt;/p&gt;
+&lt;p&gt;Номер станет доступен другим гостям на эти даты.&lt;/p&gt;&lt;form method=&quot;post&quot;&gt;{{ csrf_input }}&lt;div class=&quot;actions&quot;&gt;&lt;button class=&quot;danger&quot;&gt;Удалить бронирование&lt;/button&gt;&lt;a href=&quot;{{ url('hotels:my_bookings') }}&quot;&gt;Сохранить бронь&lt;/a&gt;&lt;/div&gt;&lt;/form&gt;&lt;/div&gt;{% endblock %}
+</code></pre>
+<h2 id="templateshotelsbooking_formjinja">templates/hotels/booking_form.jinja</h2>
+<pre><code class="language-html">{% extends 'base.jinja' %}{% block title %}{{ title }}{% endblock %}
+{% block content %}&lt;div class=&quot;narrow&quot;&gt;&lt;a href=&quot;{{ url('hotels:room_detail', args=[room.pk]) }}&quot;&gt;← Вернуться к номеру&lt;/a&gt;&lt;h1&gt;{{ title }}&lt;/h1&gt;
+&lt;div class=&quot;panel&quot;&gt;&lt;h2&gt;{{ room.hotel.name }} · №{{ room.number }}&lt;/h2&gt;&lt;p&gt;{{ room.get_room_type_display() }} · до {{ room.capacity }} гостей&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;{{ '%.2f'|format(booking.price_per_night) }} ₽ за ночь&lt;/strong&gt;&lt;/p&gt;
+&lt;form method=&quot;post&quot;&gt;{{ csrf_input }}{{ form.non_field_errors() }}{% for field in form %}&lt;div class=&quot;field&quot;&gt;{{ field.label_tag() }}{{ field }}{{ field.errors }}&lt;/div&gt;{% endfor %}
+&lt;button class=&quot;wide&quot;&gt;{% if booking.pk %}Сохранить изменения{% else %}Забронировать{% endif %}&lt;/button&gt;&lt;/form&gt;
+&lt;p class=&quot;help&quot;&gt;Итоговая стоимость — цена за ночь × количество ночей. Бронь можно изменить или удалить до заселения.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;{% endblock %}
+</code></pre>
+<h2 id="templateshotelsbookingsjinja">templates/hotels/bookings.jinja</h2>
+<pre><code class="language-html">{% extends 'base.jinja' %}{% block title %}Мои бронирования{% endblock %}
+{% block content %}&lt;p class=&quot;eyebrow&quot;&gt;ЛИЧНЫЙ КАБИНЕТ&lt;/p&gt;&lt;h1&gt;Мои бронирования&lt;/h1&gt;
+&lt;form class=&quot;filters&quot; method=&quot;get&quot;&gt;&lt;label&gt;Отель или город&lt;input name=&quot;q&quot; value=&quot;{{ q }}&quot;&gt;&lt;/label&gt;&lt;label&gt;Состояние&lt;select name=&quot;status&quot;&gt;&lt;option value=&quot;&quot;&gt;Все состояния&lt;/option&gt;{% for value,label in statuses %}&lt;option value=&quot;{{ value }}&quot; {% if status == value %}selected{% endif %}&gt;{{ label }}&lt;/option&gt;{% endfor %}&lt;/select&gt;&lt;/label&gt;&lt;button&gt;Найти&lt;/button&gt;&lt;a href=&quot;{{ url('hotels:my_bookings') }}&quot;&gt;Сбросить&lt;/a&gt;&lt;/form&gt;
+{% for booking in page_obj %}&lt;article class=&quot;panel booking-row&quot;&gt;&lt;div&gt;&lt;span class=&quot;badge&quot;&gt;{{ booking.get_status_display() }}&lt;/span&gt;&lt;h2&gt;&lt;a href=&quot;{{ url('hotels:room_detail', args=[booking.room_id]) }}&quot;&gt;{{ booking.room.hotel.name }} · №{{ booking.room.number }}&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;{{ booking.check_in.strftime('%d.%m.%Y') }} → {{ booking.check_out.strftime('%d.%m.%Y') }} · гостей: {{ booking.guests }} · ночей: {{ booking.nights }}&lt;/p&gt;&lt;p&gt;Бронь №{{ booking.pk }} · {{ '%.2f'|format(booking.price_per_night) }} ₽ / ночь · &lt;strong&gt;Итого {{ '%.2f'|format(booking.total_price) }} ₽&lt;/strong&gt;&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;actions&quot;&gt;{% if booking.status == 'booked' %}&lt;a href=&quot;{{ url('hotels:booking_edit', args=[booking.pk]) }}&quot;&gt;Изменить&lt;/a&gt;&lt;a href=&quot;{{ url('hotels:booking_delete', args=[booking.pk]) }}&quot;&gt;Удалить&lt;/a&gt;{% else %}&lt;span class=&quot;muted&quot;&gt;Проживание сохранено в истории&lt;/span&gt;{% endif %}&lt;/div&gt;&lt;/article&gt;
+{% else %}&lt;div class=&quot;panel empty&quot;&gt;&lt;h2&gt;Бронирований пока нет&lt;/h2&gt;&lt;p&gt;Подберите номер и выберите даты поездки.&lt;/p&gt;&lt;a class=&quot;button&quot; href=&quot;{{ url('home') }}&quot;&gt;Найти номер&lt;/a&gt;&lt;/div&gt;{% endfor %}{% include 'pagination.jinja' %}{% endblock %}
+</code></pre>
+<h2 id="templateshotelscatalogjinja">templates/hotels/catalog.jinja</h2>
+<pre><code class="language-html">{% extends 'base.jinja' %}
+{% block title %}Найти номер{% endblock %}
+{% block content %}
+&lt;section class=&quot;catalog-hero&quot;&gt;&lt;div&gt;&lt;span class=&quot;eyebrow&quot;&gt;БЛИЖЕ К НОВЫМ ВПЕЧАТЛЕНИЯМ&lt;/span&gt;
+&lt;h1&gt;Ваше место&lt;br&gt;для хорошего отдыха.&lt;/h1&gt;&lt;p&gt;Выберите город, найдите удобный номер и спланируйте поездку.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;hero-note&quot;&gt;&lt;span class=&quot;sun&quot; aria-hidden=&quot;true&quot;&gt;☀&lt;/span&gt;&lt;strong&gt;Остановитесь.&lt;br&gt;Выдохните.&lt;br&gt;Вы уже на месте.&lt;/strong&gt;&lt;span&gt;Маленькие путешествия — большие воспоминания.&lt;/span&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;section class=&quot;panel search-panel&quot; aria-label=&quot;Поиск номеров&quot;&gt;&lt;form method=&quot;get&quot;&gt;
+{{ form.non_field_errors() }}&lt;div class=&quot;filter-grid&quot;&gt;{% for field in form %}&lt;div&gt;{{ field.label_tag() }}{{ field }}{{ field.errors }}&lt;/div&gt;{% endfor %}&lt;/div&gt;
+&lt;div class=&quot;actions&quot;&gt;&lt;button&gt;Подобрать номер&lt;/button&gt;&lt;a href=&quot;{{ url('home') }}&quot;&gt;Сбросить фильтры&lt;/a&gt;&lt;span class=&quot;muted&quot;&gt;Даты учитывают уже занятые номера&lt;/span&gt;&lt;/div&gt;
+&lt;/form&gt;&lt;/section&gt;
+&lt;div class=&quot;heading-row&quot;&gt;&lt;div&gt;&lt;span class=&quot;eyebrow&quot;&gt;КОЛЛЕКЦИЯ МЕСТ&lt;/span&gt;&lt;h2&gt;Номера для вашей поездки&lt;/h2&gt;&lt;/div&gt;&lt;span class=&quot;count&quot;&gt;Найдено: {{ page_obj.paginator.count }}&lt;/span&gt;&lt;/div&gt;
+&lt;div class=&quot;cards room-cards&quot;&gt;{% for room in page_obj %}&lt;article class=&quot;card room-card&quot;&gt;
+&lt;div class=&quot;room-art art-{{ room.room_type }}&quot; aria-hidden=&quot;true&quot;&gt;&lt;div class=&quot;arch&quot;&gt;&lt;span&gt;{{ room.hotel.city }}&lt;/span&gt;&lt;/div&gt;&lt;span class=&quot;art-label&quot;&gt;{{ room.get_room_type_display() }}&lt;/span&gt;&lt;/div&gt;
+&lt;div class=&quot;room-body&quot;&gt;&lt;span class=&quot;eyebrow&quot;&gt;{{ room.hotel.city }} · ДО {{ room.capacity }} ГОСТЕЙ&lt;/span&gt;
+&lt;h2&gt;&lt;a href=&quot;{{ url('hotels:room_detail', args=[room.pk]) }}&quot;&gt;{{ room.hotel.name }}&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;{{ room.get_room_type_display() }} · номер {{ room.number }}&lt;/p&gt;&lt;div class=&quot;chips&quot;&gt;{% for item in room.amenities.all() %}&lt;span&gt;{{ item.name }}&lt;/span&gt;{% endfor %}&lt;/div&gt;
+&lt;div class=&quot;room-bottom&quot;&gt;&lt;span&gt;&lt;strong&gt;{{ '%.0f'|format(room.price) }} ₽&lt;/strong&gt;&lt;small&gt; / ночь&lt;/small&gt;&lt;/span&gt;
+&lt;span&gt;{% if room.average_rating %}★ {{ '%.1f'|format(room.average_rating) }} / 10{% else %}Новый номер{% endif %}&lt;/span&gt;&lt;/div&gt;
+&lt;a class=&quot;button wide&quot; href=&quot;{{ url('hotels:room_detail', args=[room.pk]) }}&quot;&gt;Посмотреть номер →&lt;/a&gt;&lt;/div&gt;&lt;/article&gt;
+{% else %}&lt;div class=&quot;panel empty&quot;&gt;&lt;h2&gt;Номеров не найдено&lt;/h2&gt;&lt;p&gt;Измените даты или смягчите условия поиска.&lt;/p&gt;&lt;/div&gt;{% endfor %}&lt;/div&gt;
+{% include 'pagination.jinja' %}
+{% endblock %}
+</code></pre>
+<h2 id="templateshotelsguestsjinja">templates/hotels/guests.jinja</h2>
+<pre><code class="language-html">{% extends 'base.jinja' %}{% block title %}Постояльцы за месяц{% endblock %}
+{% block content %}&lt;p class=&quot;eyebrow&quot;&gt;ОТЧЁТ ДЛЯ АДМИНИСТРАТОРА&lt;/p&gt;&lt;h1&gt;Постояльцы за месяц&lt;/h1&gt;&lt;p class=&quot;muted&quot;&gt;Последние 30 суток: {{ start.strftime('%d.%m.%Y %H:%M') }} — {{ end.strftime('%d.%m.%Y %H:%M') }}. Включены гости, фактически проживавшие хотя бы часть этого периода.&lt;/p&gt;
+{% include 'hotels/staff_filters.jinja' %}&lt;div class=&quot;table-wrap&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Гость&lt;/th&gt;&lt;th&gt;Отель / номер&lt;/th&gt;&lt;th&gt;Заселение&lt;/th&gt;&lt;th&gt;Выселение&lt;/th&gt;&lt;th&gt;Гостей&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+{% for booking in page_obj %}&lt;tr&gt;&lt;td&gt;{{ booking.user }}&lt;br&gt;&lt;small&gt;Бронь №{{ booking.pk }}&lt;/small&gt;&lt;/td&gt;&lt;td&gt;{{ booking.room.hotel.name }}&lt;br&gt;№{{ booking.room.number }}&lt;/td&gt;
+&lt;td&gt;{{ booking.checked_in_at.astimezone(start.tzinfo).strftime('%d.%m.%Y %H:%M') }}&lt;/td&gt;&lt;td&gt;{% if booking.checked_out_at %}{{ booking.checked_out_at.astimezone(start.tzinfo).strftime('%d.%m.%Y %H:%M') }}{% else %}Проживает{% endif %}&lt;/td&gt;&lt;td&gt;{{ booking.guests }}&lt;/td&gt;&lt;/tr&gt;
+{% else %}&lt;tr&gt;&lt;td colspan=&quot;5&quot;&gt;Постояльцев за период не найдено.&lt;/td&gt;&lt;/tr&gt;{% endfor %}&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;{% include 'pagination.jinja' %}{% endblock %}
+</code></pre>
+<h2 id="templateshotelsroomjinja">templates/hotels/room.jinja</h2>
+<pre><code class="language-html">{% extends 'base.jinja' %}{% block title %}{{ room.hotel.name }} · {{ room.number }}{% endblock %}
+{% block content %}&lt;a href=&quot;{{ url('home') }}&quot;&gt;← Все номера&lt;/a&gt;
+&lt;div class=&quot;heading-row&quot;&gt;&lt;div&gt;&lt;p class=&quot;eyebrow&quot;&gt;{{ room.hotel.city }} · {{ room.get_room_type_display() }}&lt;/p&gt;&lt;h1&gt;{{ room.hotel.name }} · №{{ room.number }}&lt;/h1&gt;&lt;/div&gt;
+{% if average_rating %}&lt;span class=&quot;rating&quot;&gt;★ {{ '%.1f'|format(average_rating) }} / 10&lt;/span&gt;{% endif %}&lt;/div&gt;
+&lt;div class=&quot;detail-grid&quot;&gt;&lt;section class=&quot;panel&quot;&gt;&lt;h2&gt;О номере&lt;/h2&gt;&lt;p&gt;{{ room.description }}&lt;/p&gt;
+&lt;div class=&quot;chips&quot;&gt;{% for item in room.amenities.all() %}&lt;span&gt;{{ item.name }}&lt;/span&gt;{% endfor %}&lt;/div&gt;
+&lt;h2&gt;Об отеле&lt;/h2&gt;&lt;p&gt;{{ room.hotel.description }}&lt;/p&gt;&lt;dl class=&quot;facts&quot;&gt;&lt;dt&gt;Адрес&lt;/dt&gt;&lt;dd&gt;{{ room.hotel.address }}&lt;/dd&gt;&lt;dt&gt;Владелец&lt;/dt&gt;&lt;dd&gt;{{ room.hotel.owner_name }}&lt;/dd&gt;&lt;/dl&gt;&lt;/section&gt;
+&lt;aside class=&quot;panel booking-card&quot;&gt;&lt;span class=&quot;eyebrow&quot;&gt;ВАШЕ ПРОЖИВАНИЕ&lt;/span&gt;&lt;h2&gt;{{ '%.0f'|format(room.price) }} ₽ &lt;small&gt;/ ночь&lt;/small&gt;&lt;/h2&gt;&lt;p&gt;До {{ room.capacity }} гостей · {{ room.get_room_type_display() }}&lt;/p&gt;
+&lt;a class=&quot;button wide&quot; href=&quot;{{ url('hotels:booking_create', args=[room.pk]) }}&quot;&gt;Выбрать даты и забронировать&lt;/a&gt;&lt;p class=&quot;help&quot;&gt;Заезд и выезд в разные дни. Стоимость рассчитывается за количество ночей. Онлайн-оплата не требуется.&lt;/p&gt;&lt;/aside&gt;&lt;/div&gt;
+&lt;div class=&quot;heading-row reviews-heading&quot;&gt;&lt;div&gt;&lt;span class=&quot;eyebrow&quot;&gt;ВПЕЧАТЛЕНИЯ ГОСТЕЙ&lt;/span&gt;&lt;h2&gt;Отзывы о номере ({{ page_obj.paginator.count }})&lt;/h2&gt;&lt;/div&gt;
+&lt;a class=&quot;button&quot; href=&quot;{{ url('hotels:review_create', args=[room.pk]) }}&quot;&gt;Оставить отзыв&lt;/a&gt;&lt;/div&gt;
+{% for review in page_obj %}&lt;article class=&quot;panel review&quot;&gt;&lt;div class=&quot;heading-row&quot;&gt;&lt;strong&gt;{{ review.user.get_full_name() or review.user.username }}&lt;/strong&gt;&lt;span class=&quot;rating&quot;&gt;{{ review.rating }} / 10&lt;/span&gt;&lt;/div&gt;
+&lt;p class=&quot;muted&quot;&gt;Проживание: {{ review.stay_start.strftime('%d.%m.%Y') }} — {{ review.stay_end.strftime('%d.%m.%Y') }}&lt;/p&gt;&lt;p class=&quot;review-text&quot;&gt;{{ review.text }}&lt;/p&gt;&lt;/article&gt;
+{% else %}&lt;div class=&quot;panel&quot;&gt;&lt;p&gt;Здесь пока нет отзывов. Поделитесь впечатлениями после поездки.&lt;/p&gt;&lt;/div&gt;{% endfor %}
+{% include 'pagination.jinja' %}{% endblock %}
+</code></pre>
+<h2 id="templateshotelsstaff_bookingsjinja">templates/hotels/staff_bookings.jinja</h2>
+<pre><code class="language-html">{% extends 'base.jinja' %}{% block title %}Управление бронированиями{% endblock %}
+{% block content %}&lt;p class=&quot;eyebrow&quot;&gt;ДЛЯ АДМИНИСТРАТОРА&lt;/p&gt;&lt;h1&gt;Управление бронированиями&lt;/h1&gt;&lt;p class=&quot;muted&quot;&gt;Заселяйте гостя в период бронирования. Для выселения он должен быть заселён.&lt;/p&gt;
+{% include 'hotels/staff_filters.jinja' %}&lt;div class=&quot;table-wrap&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Гость&lt;/th&gt;&lt;th&gt;Отель / номер&lt;/th&gt;&lt;th&gt;Даты&lt;/th&gt;&lt;th&gt;Состояние&lt;/th&gt;&lt;th&gt;Действия&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+{% for booking in page_obj %}&lt;tr&gt;&lt;td&gt;{{ booking.user }}&lt;br&gt;&lt;small&gt;Бронь №{{ booking.pk }} · гостей {{ booking.guests }}&lt;/small&gt;&lt;/td&gt;&lt;td&gt;{{ booking.room.hotel.name }}&lt;br&gt;№{{ booking.room.number }}&lt;/td&gt;&lt;td&gt;{{ booking.check_in.strftime('%d.%m.%Y') }}&lt;br&gt;{{ booking.check_out.strftime('%d.%m.%Y') }}&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;badge&quot;&gt;{{ booking.get_status_display() }}&lt;/span&gt;&lt;/td&gt;
+&lt;td&gt;{% if booking.status == 'checked_in' or (booking.status == 'booked' and booking.check_in &lt;= today and booking.check_out &gt; today) %}&lt;form method=&quot;post&quot; action=&quot;{{ url('hotels:change_status', args=[booking.pk]) }}&quot;&gt;{{ csrf_input }}
+{% if booking.status == 'booked' %}&lt;button class=&quot;small&quot; name=&quot;action&quot; value=&quot;checked_in&quot;&gt;Заселить&lt;/button&gt;{% else %}&lt;button class=&quot;small&quot; name=&quot;action&quot; value=&quot;checked_out&quot;&gt;Выселить&lt;/button&gt;{% endif %}&lt;/form&gt;{% endif %}
+{% if request.user.is_superuser or perms.hotels.change_booking %}&lt;a href=&quot;{{ url('admin:hotels_booking_change', args=[booking.pk]) }}&quot;&gt;Открыть в Admin&lt;/a&gt;{% endif %}&lt;/td&gt;&lt;/tr&gt;
+{% else %}&lt;tr&gt;&lt;td colspan=&quot;5&quot;&gt;Бронирований по этим условиям нет.&lt;/td&gt;&lt;/tr&gt;{% endfor %}&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;{% include 'pagination.jinja' %}{% endblock %}
+</code></pre>
+<h2 id="templateshotelsstaff_filtersjinja">templates/hotels/staff_filters.jinja</h2>
+<pre><code class="language-html">&lt;form class=&quot;filters&quot; method=&quot;get&quot;&gt;&lt;label&gt;Гость&lt;input name=&quot;q&quot; value=&quot;{{ request.GET.get('q','') }}&quot; placeholder=&quot;Имя, фамилия или логин&quot;&gt;&lt;/label&gt;
+&lt;label&gt;Отель&lt;select name=&quot;hotel&quot;&gt;&lt;option value=&quot;&quot;&gt;Все отели&lt;/option&gt;{% for hotel in hotels %}&lt;option value=&quot;{{ hotel.pk }}&quot; {% if request.GET.get('hotel') == hotel.pk|string %}selected{% endif %}&gt;{{ hotel.name }}&lt;/option&gt;{% endfor %}&lt;/select&gt;&lt;/label&gt;
+{% if statuses is defined %}&lt;label&gt;Состояние&lt;select name=&quot;status&quot;&gt;&lt;option value=&quot;&quot;&gt;Все состояния&lt;/option&gt;{% for value,label in statuses %}&lt;option value=&quot;{{ value }}&quot; {% if request.GET.get('status') == value %}selected{% endif %}&gt;{{ label }}&lt;/option&gt;{% endfor %}&lt;/select&gt;&lt;/label&gt;{% endif %}
+&lt;button&gt;Показать&lt;/button&gt;&lt;a href=&quot;{{ request.path }}&quot;&gt;Сбросить&lt;/a&gt;&lt;/form&gt;
+</code></pre>
+<h2 id="templatesloginjinja">templates/login.jinja</h2>
+<pre><code class="language-html">{% extends 'base.jinja' %}{% block title %}Вход{% endblock %}
+{% block content %}&lt;div class=&quot;narrow&quot;&gt;&lt;p class=&quot;eyebrow&quot;&gt;ЛИЧНЫЙ КАБИНЕТ&lt;/p&gt;&lt;h1&gt;Вход в систему&lt;/h1&gt;
+&lt;form method=&quot;post&quot; class=&quot;panel&quot;&gt;{{ csrf_input }}{{ form.non_field_errors() }}
+{% for field in form %}&lt;div class=&quot;field&quot;&gt;{{ field.label_tag() }}{{ field }}{{ field.errors }}&lt;/div&gt;{% endfor %}
+&lt;input type=&quot;hidden&quot; name=&quot;next&quot; value=&quot;{{ next|default('') }}&quot;&gt;&lt;button&gt;Войти&lt;/button&gt;&lt;/form&gt;
+&lt;p&gt;Нет аккаунта? &lt;a href=&quot;{{ url('register') }}&quot;&gt;Зарегистрироваться&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;{% endblock %}
+</code></pre>
+<h2 id="templatesownerhtml">templates/owner.html</h2>
+<pre><code class="language-html">{% extends 'practice/owner.jinja' %}
+</code></pre>
+<h2 id="templatespaginationjinja">templates/pagination.jinja</h2>
+<pre><code class="language-html">{% if page_obj.paginator.num_pages &gt; 1 %}&lt;nav class=&quot;pagination&quot; aria-label=&quot;Пагинация&quot;&gt;
+{% if page_obj.has_previous() %}&lt;a href=&quot;{{ page_link(request, page_obj.previous_page_number()) }}&quot;&gt;← Назад&lt;/a&gt;{% endif %}
+&lt;span&gt;Страница {{ page_obj.number }} из {{ page_obj.paginator.num_pages }}&lt;/span&gt;
+{% if page_obj.has_next() %}&lt;a href=&quot;{{ page_link(request, page_obj.next_page_number()) }}&quot;&gt;Далее →&lt;/a&gt;{% endif %}
+&lt;/nav&gt;{% endif %}
+</code></pre>
+<h2 id="templatespracticecarjinja">templates/practice/car.jinja</h2>
+<pre><code class="language-html">{% extends 'base.jinja' %}{% block title %}{{ object }}{% endblock %}
+{% block content %}&lt;p class=&quot;eyebrow&quot;&gt;АВТОМОБИЛЬ · DETAILVIEW&lt;/p&gt;&lt;h1&gt;{{ object.brand }} {{ object.model_name }}&lt;/h1&gt;&lt;p&gt;{{ object.license_plate }} · {{ object.color }}&lt;/p&gt;
+&lt;div class=&quot;actions&quot;&gt;&lt;a class=&quot;button&quot; href=&quot;{{ url('practice:car_update', args=[object.pk]) }}&quot;&gt;Редактировать&lt;/a&gt;&lt;a href=&quot;{{ url('practice:car_delete', args=[object.pk]) }}&quot;&gt;Удалить&lt;/a&gt;&lt;/div&gt;
+&lt;h2&gt;Владельцы&lt;/h2&gt;&lt;div class=&quot;table-wrap&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Владелец&lt;/th&gt;&lt;th&gt;С&lt;/th&gt;&lt;th&gt;По&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;{% for record in object.ownerships.all() %}&lt;tr&gt;&lt;td&gt;{{ record.owner }}&lt;/td&gt;&lt;td&gt;{{ record.start_date|date_ru }}&lt;/td&gt;&lt;td&gt;{{ record.end_date|date_ru if record.end_date else 'По настоящее время' }}&lt;/td&gt;&lt;/tr&gt;{% else %}&lt;tr&gt;&lt;td colspan=&quot;3&quot;&gt;История пуста.&lt;/td&gt;&lt;/tr&gt;{% endfor %}&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;{% endblock %}
+</code></pre>
+<h2 id="templatespracticecarsjinja">templates/practice/cars.jinja</h2>
+<pre><code class="language-html">{% extends 'base.jinja' %}{% block title %}Автомобили{% endblock %}
+{% block content %}&lt;p class=&quot;eyebrow&quot;&gt;ПРАКТИКА 2.2 · CBV&lt;/p&gt;&lt;div class=&quot;heading-row&quot;&gt;&lt;h1&gt;Автомобили&lt;/h1&gt;&lt;a class=&quot;button&quot; href=&quot;{{ url('practice:car_create') }}&quot;&gt;Добавить автомобиль&lt;/a&gt;&lt;/div&gt;
+&lt;form class=&quot;filters&quot;&gt;&lt;label&gt;Поиск&lt;input name=&quot;q&quot; value=&quot;{{ request.GET.get('q', '') }}&quot; placeholder=&quot;Марка, модель, госномер&quot;&gt;&lt;/label&gt;&lt;label&gt;Цвет&lt;input name=&quot;color&quot; value=&quot;{{ request.GET.get('color', '') }}&quot; placeholder=&quot;Например, белый&quot;&gt;&lt;/label&gt;&lt;button&gt;Найти&lt;/button&gt;&lt;a href=&quot;{{ url('practice:car_list') }}&quot;&gt;Сбросить&lt;/a&gt;&lt;/form&gt;
+&lt;div class=&quot;cards&quot;&gt;{% for car in object_list %}&lt;article class=&quot;card&quot;&gt;&lt;span class=&quot;eyebrow&quot;&gt;{{ car.license_plate }}&lt;/span&gt;&lt;h2&gt;&lt;a href=&quot;{{ url('practice:car_detail', args=[car.pk]) }}&quot;&gt;{{ car.brand }} {{ car.model_name }}&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;{{ car.color or 'Цвет не указан' }}&lt;/p&gt;&lt;div class=&quot;actions&quot;&gt;&lt;a href=&quot;{{ url('practice:car_update', args=[car.pk]) }}&quot;&gt;Редактировать&lt;/a&gt;&lt;a href=&quot;{{ url('practice:car_delete', args=[car.pk]) }}&quot;&gt;Удалить&lt;/a&gt;&lt;/div&gt;&lt;/article&gt;{% else %}&lt;p&gt;Автомобили не найдены.&lt;/p&gt;{% endfor %}&lt;/div&gt;
+{% include 'pagination.jinja' %}{% endblock %}
+</code></pre>
+<h2 id="templatespracticeownerjinja">templates/practice/owner.jinja</h2>
+<pre><code class="language-html">{% extends 'base.jinja' %}{% block title %}{{ owner }}{% endblock %}
+{% block content %}&lt;p class=&quot;eyebrow&quot;&gt;КАРТОЧКА АВТОВЛАДЕЛЬЦА · FBV&lt;/p&gt;&lt;h1&gt;{{ owner }}&lt;/h1&gt;
+&lt;div class=&quot;panel&quot;&gt;&lt;dl class=&quot;facts&quot;&gt;&lt;dt&gt;Дата рождения&lt;/dt&gt;&lt;dd&gt;{{ owner.birth_date|date_ru }}&lt;/dd&gt;&lt;dt&gt;Паспорт&lt;/dt&gt;&lt;dd&gt;{{ owner.passport_number or '—' }}&lt;/dd&gt;&lt;dt&gt;Адрес&lt;/dt&gt;&lt;dd&gt;{{ owner.home_address or '—' }}&lt;/dd&gt;&lt;dt&gt;Национальность&lt;/dt&gt;&lt;dd&gt;{{ owner.nationality or '—' }}&lt;/dd&gt;&lt;/dl&gt;&lt;/div&gt;
+&lt;h2&gt;История владения&lt;/h2&gt;&lt;div class=&quot;table-wrap&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Автомобиль&lt;/th&gt;&lt;th&gt;Начало&lt;/th&gt;&lt;th&gt;Окончание&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+{% for record in owner.ownerships.all() %}&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;{{ url('practice:car_detail', args=[record.car_id]) }}&quot;&gt;{{ record.car }}&lt;/a&gt;&lt;/td&gt;&lt;td&gt;{{ record.start_date|date_ru }}&lt;/td&gt;&lt;td&gt;{{ record.end_date|date_ru if record.end_date else 'По настоящее время' }}&lt;/td&gt;&lt;/tr&gt;{% else %}&lt;tr&gt;&lt;td colspan=&quot;3&quot;&gt;Нет записей.&lt;/td&gt;&lt;/tr&gt;{% endfor %}&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;h2&gt;Водительские удостоверения&lt;/h2&gt;&lt;ul&gt;{% for license in owner.driver_licenses.all() %}&lt;li&gt;{{ license.number }} · {{ license.category }} · {{ license.issued_at|date_ru }}&lt;/li&gt;{% else %}&lt;li&gt;Нет удостоверений.&lt;/li&gt;{% endfor %}&lt;/ul&gt;
+&lt;a href=&quot;{{ url('practice:owner_list') }}&quot;&gt;← Все владельцы&lt;/a&gt;{% endblock %}
+</code></pre>
+<h2 id="templatespracticeownersjinja">templates/practice/owners.jinja</h2>
+<pre><code class="language-html">{% extends 'base.jinja' %}{% block title %}Автовладельцы{% endblock %}
+{% block content %}&lt;p class=&quot;eyebrow&quot;&gt;ПРАКТИКИ 2.1–2.3 · FBV&lt;/p&gt;&lt;div class=&quot;heading-row&quot;&gt;&lt;h1&gt;Автовладельцы&lt;/h1&gt;&lt;a class=&quot;button&quot; href=&quot;{{ url('practice:owner_create') }}&quot;&gt;Добавить владельца&lt;/a&gt;&lt;/div&gt;
+&lt;form class=&quot;filters&quot; method=&quot;get&quot;&gt;&lt;label&gt;Поиск по имени&lt;input name=&quot;q&quot; value=&quot;{{ q }}&quot; placeholder=&quot;Фамилия или имя&quot;&gt;&lt;/label&gt;&lt;button&gt;Найти&lt;/button&gt;&lt;a href=&quot;{{ url('practice:owner_list') }}&quot;&gt;Сбросить&lt;/a&gt;&lt;/form&gt;
+&lt;div class=&quot;table-wrap&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Владелец&lt;/th&gt;&lt;th&gt;Логин&lt;/th&gt;&lt;th&gt;Дата рождения&lt;/th&gt;&lt;th&gt;Карточка&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+{% for owner in page_obj %}&lt;tr&gt;&lt;td&gt;{{ owner }}&lt;/td&gt;&lt;td&gt;{{ owner.username }}&lt;/td&gt;&lt;td&gt;{{ owner.birth_date|date_ru }}&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;{{ url('practice:owner_detail', args=[owner.pk]) }}&quot;&gt;Открыть&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;
+{% else %}&lt;tr&gt;&lt;td colspan=&quot;4&quot;&gt;Владельцы не найдены.&lt;/td&gt;&lt;/tr&gt;{% endfor %}&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+{% include 'pagination.jinja' %}{% endblock %}
+</code></pre>
+<h2 id="toolslocal_djangopy">tools/local_django.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Запуск учебного Django с отдельным локальным кластером для каждой лабораторной.&quot;&quot;&quot;
+
+import argparse
+import json
+import os
+from pathlib import Path
+import secrets
+import shlex
+import shutil
+import subprocess
+import tempfile
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def pg_binary(name):
+    path = Path(&quot;/opt/homebrew/opt/postgresql@16/bin&quot;) / name
+    if path.is_file():
+        return str(path)
+    executable = shutil.which(name)
+    if executable:
+        return executable
+    raise SystemExit(f&quot;Добавьте PostgreSQL 16 в PATH: не найден {name}&quot;)
+
+
+class LocalLab:
+    def __init__(self, number):
+        self.number = number
+        self.local = ROOT / f&quot;.local/lr{number}&quot;
+        self.data = self.local / &quot;postgres&quot;
+        self.db_name = f&quot;prel_lr{number}&quot;
+        self.db_user = f&quot;lr{number}_admin&quot;
+        self.db_port = os.environ.get(&quot;PGPORT&quot;, str(55430 + number))
+        self.lab = ROOT
+        self.python = ROOT / f&quot;.venv-lr{number}/bin/python&quot;
+
+    def running(self):
+        return (
+            self.data.is_dir()
+            and subprocess.run(
+                [pg_binary(&quot;pg_ctl&quot;), &quot;-D&quot;, self.data, &quot;status&quot;], capture_output=True
+            ).returncode
+            == 0
+        )
+
+    def start_db(self):
+        self.local.mkdir(mode=0o700, parents=True, exist_ok=True)
+        config_file = self.local / &quot;config.json&quot;
+        if not config_file.exists():
+            if (self.data / &quot;PG_VERSION&quot;).exists():
+                raise SystemExit(f&quot;Восстановите {config_file} для существующего кластера.&quot;)
+            config = {
+                &quot;secret_key&quot;: secrets.token_urlsafe(50),
+                &quot;db_password&quot;: secrets.token_urlsafe(24),
+            }
+            with os.fdopen(
+                os.open(config_file, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600), &quot;w&quot;
+            ) as target:
+                json.dump(config, target)
+        config = json.loads(config_file.read_text())
+        if not (self.data / &quot;PG_VERSION&quot;).exists():
+            with tempfile.NamedTemporaryFile(mode=&quot;w&quot;, dir=self.local) as password:
+                password.write(config[&quot;db_password&quot;] + &quot;\n&quot;)
+                password.flush()
+                subprocess.run(
+                    [
+                        pg_binary(&quot;initdb&quot;),
+                        &quot;-D&quot;,
+                        self.data,
+                        &quot;-U&quot;,
+                        self.db_user,
+                        &quot;--encoding=UTF8&quot;,
+                        &quot;--locale=C&quot;,
+                        &quot;--auth-host=scram-sha-256&quot;,
+                        &quot;--auth-local=scram-sha-256&quot;,
+                        &quot;--pwfile=&quot; + password.name,
+                    ],
+                    check=True,
+                )
+        if not self.running():
+            options = shlex.join([&quot;-h&quot;, &quot;127.0.0.1&quot;, &quot;-p&quot;, self.db_port, &quot;-c&quot;, &quot;unix_socket_directories=&quot;])
+            subprocess.run(
+                [
+                    pg_binary(&quot;pg_ctl&quot;),
+                    &quot;-D&quot;,
+                    self.data,
+                    &quot;-l&quot;,
+                    self.local / &quot;postgres.log&quot;,
+                    &quot;-o&quot;,
+                    options,
+                    &quot;-w&quot;,
+                    &quot;start&quot;,
+                ],
+                check=True,
+            )
+        env = dict(os.environ, PGPASSWORD=config[&quot;db_password&quot;])
+        args = [&quot;-h&quot;, &quot;127.0.0.1&quot;, &quot;-p&quot;, self.db_port, &quot;-U&quot;, self.db_user]
+        query = f&quot;SELECT 1 FROM pg_database WHERE datname='{self.db_name}'&quot;
+        result = subprocess.run(
+            [pg_binary(&quot;psql&quot;), *args, &quot;-d&quot;, &quot;postgres&quot;, &quot;-tAc&quot;, query],
+            capture_output=True,
+            text=True,
+            env=env,
+            check=True,
+        )
+        if result.stdout.strip() != &quot;1&quot;:
+            subprocess.run([pg_binary(&quot;createdb&quot;), *args, self.db_name], env=env, check=True)
+
+    def manage(self, *args):
+        subprocess.run([self.python, self.lab / &quot;manage.py&quot;, *args], cwd=self.lab, check=True)
+
+
+def run_lab(number, *, seeds, test_apps=(), practice=None):
+    lab = LocalLab(number)
+    parser = argparse.ArgumentParser(description=f&quot;ЛР{number} · локальный Django + PostgreSQL&quot;)
+    commands = [&quot;setup&quot;, &quot;start&quot;, &quot;test&quot;, &quot;manage&quot;, &quot;stop-db&quot;]
+    if practice:
+        commands.append(&quot;practice&quot;)
+    parser.add_argument(&quot;command&quot;, choices=commands)
+    parser.add_argument(&quot;args&quot;, nargs=argparse.REMAINDER)
+    args = parser.parse_args()
+    if args.command == &quot;stop-db&quot;:
+        if lab.running():
+            subprocess.run(
+                [pg_binary(&quot;pg_ctl&quot;), &quot;-D&quot;, lab.data, &quot;-m&quot;, &quot;fast&quot;, &quot;-w&quot;, &quot;stop&quot;], check=True
+            )
+        return
+    if not lab.python.exists():
+        raise SystemExit(f&quot;Создайте .venv-lr{number} и установите зависимости ЛР{number}.&quot;)
+    lab.start_db()
+    if args.command == &quot;setup&quot;:
+        lab.manage(&quot;migrate&quot;, &quot;--noinput&quot;)
+        for seed in seeds:
+            lab.manage(seed)
+        lab.manage(&quot;check&quot;)
+    elif args.command == &quot;start&quot;:
+        lab.manage(&quot;runserver&quot;, f&quot;127.0.0.1:{9000 + 10 * number}&quot;, &quot;--noreload&quot;)
+    elif args.command == &quot;test&quot;:
+        lab.manage(&quot;test&quot;, *test_apps, &quot;--noinput&quot;, &quot;--verbosity=2&quot;, *args.args)
+    elif args.command == &quot;practice&quot;:
+        lab.manage(practice, *args.args)
+    else:
+        lab.manage(*args.args)
+</code></pre>
+<h2 id="toolslr2py">tools/lr2.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Команды ЛР2; справка: python3 tools/lr2.py --help.&quot;&quot;&quot;
+
+from local_django import run_lab
+
+
+if __name__ == &quot;__main__&quot;:
+    try:
+        run_lab(2, seeds=[&quot;seed_demo&quot;, &quot;seed_hotels&quot;])
+    except KeyboardInterrupt:
+        print(&quot;\nСайт остановлен. Для остановки базы: python3 tools/lr2.py stop-db&quot;)
+</code></pre>
+<h2 id="toolsverify_djangopy">tools/verify_django.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Записать результат проверки Django и PostgreSQL в отчёт лабораторной.&quot;&quot;&quot;
+
+from datetime import datetime
+from pathlib import Path
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def verify(number, description, more):
+    commands = [
+        (&quot;manage&quot;, &quot;check&quot;),
+        (&quot;manage&quot;, &quot;makemigrations&quot;, &quot;--check&quot;, &quot;--dry-run&quot;),
+        (&quot;test&quot;,),
+    ]
+    timestamp = datetime.now().astimezone().isoformat(timespec=&quot;seconds&quot;)
+    pieces = [
+        f&quot;# Протокол проверки ЛР{number}\n\nПрель Александр · К3441\n\n&quot;,
+        f&quot;Выполнено {timestamp}.\n\n&quot;,
+        f&quot;Тесты используют отдельную базу `test_prel_lr{number}`. {description}\n\n&quot;,
+    ]
+    failed = False
+    for args in commands:
+        command = [sys.executable, f&quot;tools/lr{number}.py&quot;, *args]
+        result = subprocess.run(
+            command, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True
+        )
+        print(result.stdout)
+        pieces.append(
+            &quot;## `{}`\n\nКод завершения: **{}**\n\n```text\n{}\n```\n\n&quot;.format(
+                &quot; &quot;.join(command[1:]), result.returncode, result.stdout.rstrip()
+            )
+        )
+        failed |= result.returncode != 0
+    pieces.append(more + &quot;\n&quot;)
+    (ROOT / &quot;docs/evidence.md&quot;).write_text(&quot;&quot;.join(pieces), encoding=&quot;utf-8&quot;)
+    return int(failed)
+</code></pre>
+<h2 id="toolsverify_lr2py">tools/verify_lr2.py</h2>
+<pre><code class="language-python">&quot;&quot;&quot;Проверить ЛР2 на PostgreSQL и записать протокол.&quot;&quot;&quot;
+
+from verify_django import verify
+
+
+if __name__ == &quot;__main__&quot;:
+    raise SystemExit(
+        verify(
+            2,
+            &quot;Проверяются практики, бронирования, роли и страницы гостиниц.&quot;,
+            &quot;Сценарий и снимки из браузера приведены в [отчёте](report.md#browser).&quot;,
+        )
+    )
+</code></pre></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>
