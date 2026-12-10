@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        <link rel="canonical" href="https://alexander-prel.github.io/ITMO_ICT_WebDevelopment_2026-2027/lr3/api.html">
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>API - Веб-программирование · Прель Александр · К3441</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="../index.html">Веб-программирование · Прель Александр · К3441</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="../index.html" class="nav-link">Главная</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Лабораторная работа 1</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../lr1/index.html" class="dropdown-item">Обзор</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/report.html" class="dropdown-item">Отчёт</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/guide.html" class="dropdown-item">Запуск</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/evidence.html" class="dropdown-item">Проверка</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/source.html" class="dropdown-item">Код</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Лабораторная работа 2</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../lr2/index.html" class="dropdown-item">Обзор</a>
+</li>
+                                    
+<li>
+    <a href="../lr2/report.html" class="dropdown-item">Отчёт</a>
+</li>
+                                    
+<li>
+    <a href="../lr2/guide.html" class="dropdown-item">Запуск</a>
+</li>
+                                    
+<li>
+    <a href="../lr2/practices.html" class="dropdown-item">Практики</a>
+</li>
+                                    
+<li>
+    <a href="../lr2/evidence.html" class="dropdown-item">Проверка</a>
+</li>
+                                    
+<li>
+    <a href="../lr2/source.html" class="dropdown-item">Код</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Лабораторная работа 3</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="report.html" class="dropdown-item">Отчёт</a>
+</li>
+                                    
+<li>
+    <a href="schema.html" class="dropdown-item">Модель БД</a>
+</li>
+                                    
+<li>
+    <a href="api.html" class="dropdown-item active" aria-current="page">API</a>
+</li>
+                                    
+<li>
+    <a href="api_examples.html" class="dropdown-item">Примеры запросов</a>
+</li>
+                                    
+<li>
+    <a href="practices.html" class="dropdown-item">Практики</a>
+</li>
+                                    
+<li>
+    <a href="practice_queries.html" class="dropdown-item">Результаты ORM</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Лабораторная работа 4</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../lr4/index.html" class="dropdown-item">Отчёт и интерфейсы</a>
+</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="schema.html" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="api_examples.html" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#api-3" class="nav-link">Справочник API ЛР3</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#djoser" class="nav-link">Авторизация Djoser</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#crud" class="nav-link">Общие правила CRUD</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_1" class="nav-link">Гостиница: только администратор</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_3" class="nav-link">Аналитика</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#32" class="nav-link">Практика 3.2</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_4" class="nav-link">Ошибки</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="api-3">Справочник API ЛР3</h1>
+<p>Базовый адрес: <code>http://127.0.0.1:9030</code>. JSON UTF-8. Даты: <code>YYYY-MM-DD</code>; время: ISO 8601 с часовым поясом, например <code>2026-11-22T14:00:00+03:00</code>. Во всех URL сохраняйте завершающий <code>/</code> перед <code>?</code>.</p>
+<h2 id="djoser">Авторизация Djoser</h2>
+<table>
+<thead>
+<tr>
+<th>Метод и путь</th>
+<th>Тело / результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>POST /api/auth/users/</code></td>
+<td><code>username</code>, <code>password</code>, <code>re_password</code>; опционально <code>email</code>, <code>first_name</code>, <code>last_name</code>. 201 и данные пользователя</td>
+</tr>
+<tr>
+<td><code>POST /api/auth/token/login/</code></td>
+<td><code>username</code>, <code>password</code>; 200 и <code>auth_token</code></td>
+</tr>
+<tr>
+<td><code>GET /api/auth/users/me/</code></td>
+<td>Текущий пользователь, 200</td>
+</tr>
+<tr>
+<td><code>PATCH /api/auth/users/me/</code></td>
+<td>Собственные имя, фамилия, email; роль изменить нельзя</td>
+</tr>
+<tr>
+<td><code>POST /api/auth/users/set_password/</code></td>
+<td><code>current_password</code>, <code>new_password</code>. После 204 клиент предлагает снова войти</td>
+</tr>
+<tr>
+<td><code>POST /api/auth/token/logout/</code></td>
+<td>Пустое тело; удаляет токен, 204</td>
+</tr>
+</tbody>
+</table>
+<p>К каждому защищённому запросу передаётся заголовок <code>Authorization: Token ПОЛУЧЕННЫЙ_ТОКЕН</code>. Регистрация всегда создаёт обычного пользователя. Паспорт клиента гостиницы не связан с регистрацией.</p>
+<p>Для демонстрации в браузере есть сессионный вход <code>/api-auth/login/?next=/api/</code>. Формы DRF отправляют CSRF-токен автоматически. Это дополнительный интерфейс; обязательная токенная авторизация также работает и проверена тестами.</p>
+<p>Подключены стандартные маршруты Djoser, включая изменение/удаление своей учётной записи и пароля. Основной сценарий лабораторной использует шесть маршрутов выше. Восстановление по почте не настраивалось и в демонстрацию не входит.</p>
+<h2 id="crud">Общие правила CRUD</h2>
+<p>Для каждого ресурса из таблиц ниже:</p>
+<table>
+<thead>
+<tr>
+<th>Путь</th>
+<th>Метод</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/resource/</code></td>
+<td>GET</td>
+<td>Список: <code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>; по 10 записей</td>
+</tr>
+<tr>
+<td><code>/resource/</code></td>
+<td>POST</td>
+<td>Создание; 201 и новый объект</td>
+</tr>
+<tr>
+<td><code>/resource/{id}/</code></td>
+<td>GET</td>
+<td>Один объект; 200</td>
+</tr>
+<tr>
+<td><code>/resource/{id}/</code></td>
+<td>PUT</td>
+<td>Замена полей объекта; 200</td>
+</tr>
+<tr>
+<td><code>/resource/{id}/</code></td>
+<td>PATCH</td>
+<td>Изменение переданных полей; 200</td>
+</tr>
+<tr>
+<td><code>/resource/{id}/</code></td>
+<td>DELETE</td>
+<td>Удаление; 204, если разрешено связями и историей</td>
+</tr>
+</tbody>
+</table>
+<p><code>?page=2</code> — следующая страница; <code>?ordering=-id</code> — по убыванию id. Поиск <code>?search=текст</code> доступен для воинов, профессий, комнат, клиентов, сотрудников; ищет без учёта регистра, включая кириллицу.</p>
+<h2 id="_1">Гостиница: только администратор</h2>
+<p>Все <code>/api/hotel/</code> ресурсы доступны пользователю с <code>is_staff=True</code> или <code>is_superuser=True</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Ресурс после <code>/api/hotel/</code></th>
+<th>Поля записи</th>
+<th>Дополнительные поля ответа</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>floors/</code></td>
+<td><code>number</code>, <code>description</code> (необязательно)</td>
+<td><code>rooms</code> — вложенный список комнат 1:N</td>
+</tr>
+<tr>
+<td><code>room-types/</code></td>
+<td><code>title</code>, <code>capacity</code> (1–3, уникально), <code>daily_rate</code> (положительное decimal)</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>rooms/</code></td>
+<td><code>number</code>, <code>phone</code>, <code>floor</code> (id), <code>room_type_id</code></td>
+<td><code>floor_number</code>, вложенный <code>room_type</code></td>
+</tr>
+<tr>
+<td><code>clients/</code></td>
+<td><code>passport_number</code>, <code>last_name</code>, <code>first_name</code>, <code>patronymic</code> (необязательно), <code>city</code>, <code>home_address</code></td>
+<td><code>stays</code>, уникальные <code>rooms</code> — M:N через проживания</td>
+</tr>
+<tr>
+<td><code>stays/</code></td>
+<td><code>client</code> (id), <code>room</code> (id), <code>check_in</code> (по умолчанию сейчас), <code>check_out</code> (по умолчанию null)</td>
+<td><code>daily_rate</code> только чтение; <code>client_name</code>, <code>room_number</code></td>
+</tr>
+<tr>
+<td><code>employees/</code></td>
+<td><code>last_name</code>, <code>first_name</code>, <code>patronymic</code> (необязательно), <code>hired_on</code> (по умолчанию сегодня)</td>
+<td><code>dismissed_on</code> только чтение, вложенные <code>schedules</code></td>
+</tr>
+<tr>
+<td><code>schedules/</code></td>
+<td><code>employee</code> (id), <code>floor</code> (id), <code>weekday</code> (0–6), <code>effective_from</code> (по умолчанию сегодня), <code>effective_to</code> (null)</td>
+<td><code>employee_name</code>, <code>floor_number</code>, <code>weekday_name</code></td>
+</tr>
+</tbody>
+</table>
+<p>Пустое <code>check_out</code> означает, что клиент ещё проживает. Будущие даты заселения/выселения не принимаются: здесь учёт фактического проживания, а бронирование было в ЛР2. Повторное проживание одного клиента во время другого и превышение вместимости запрещены. Выезд исключает указанный момент, так что следующий гость может въехать ровно в это время.</p>
+<p>Изменение цены типа номера не меняет <code>daily_rate</code> старых проживаний. Нельзя изменить этаж/тип комнаты с историей или вместимость использованного типа. Для переселения завершите старое проживание и создайте новое. Связанные справочники нельзя удалить, пока на них ссылаются записи.</p>
+<h3 id="_2">Действия</h3>
+<table>
+<thead>
+<tr>
+<th>POST endpoint</th>
+<th>Тело</th>
+<th>Результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/api/hotel/stays/{id}/checkout/</code></td>
+<td><code>{}</code> либо <code>{"check_out":"2026-11-22T16:00:00+03:00"}</code></td>
+<td>200, завершённое проживание; повторный выезд 400</td>
+</tr>
+<tr>
+<td><code>/api/hotel/employees/{id}/dismiss/</code></td>
+<td><code>{"dismissed_on":"2026-11-22"}</code></td>
+<td>200; старые расписания закрываются, будущие отменяются, сотрудник остаётся в истории</td>
+</tr>
+<tr>
+<td><code>/api/hotel/schedules/{id}/reschedule/</code></td>
+<td><code>{"effective_from":"2026-11-23","floor":2,"weekday":1}</code></td>
+<td>201; старая версия закрывается, создаётся новая. <code>weekday</code> необязателен</td>
+</tr>
+</tbody>
+</table>
+<p>Укажите актуальные даты. Новая версия расписания начинается не раньше сегодня, строго после начала и до конца старой. Окончание расписания и дата увольнения исключаются из периода. Прошлое/действующее расписание нельзя удалять или менять обычным PATCH: используйте <code>reschedule</code>. Будущие назначения допускают обычные PUT/PATCH/DELETE.</p>
+<h2 id="_3">Аналитика</h2>
+<p>Все методы GET, префикс <code>/api/hotel/analytics/</code>. Параметры передаются в URL. Начало и конец периода — включительные календарные даты.</p>
+<table>
+<thead>
+<tr>
+<th>Endpoint</th>
+<th>Параметры</th>
+<th>Ответ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>room-clients/</code></td>
+<td><code>room</code>, <code>start</code>, <code>end</code></td>
+<td>Номер, уникальные <code>clients_count</code>, список <code>stays</code> за период</td>
+</tr>
+<tr>
+<td><code>city-count/</code></td>
+<td><code>city</code></td>
+<td>Число разных клиентов с хотя бы одним проживанием, прибывших из города; точное совпадение без учёта регистра</td>
+</tr>
+<tr>
+<td><code>cleaners/</code></td>
+<td><code>client</code>, <code>weekday</code> (0 понедельник — 6 воскресенье), <code>on_date</code> опционально</td>
+<td>Номера клиента и действовавшие расписания/сотрудники в выбранную дату</td>
+</tr>
+<tr>
+<td><code>free-rooms/</code></td>
+<td>Нет</td>
+<td>Свободные целиком комнаты, свободные места и текущая загрузка каждой комнаты</td>
+</tr>
+<tr>
+<td><code>co-residents/</code></td>
+<td><code>client</code>, <code>start</code>, <code>end</code></td>
+<td>Другие клиенты, присутствовавшие хотя бы в один общий календарный день, их город и адрес</td>
+</tr>
+<tr>
+<td><code>quarterly/</code></td>
+<td><code>quarter</code> (1–4)</td>
+<td>Текущий год, клиенты/проживания/начисления по комнатам, комнаты по этажам, общий доход</td>
+</tr>
+</tbody>
+</table>
+<p>Без <code>on_date</code> запрос уборки выбирает последний указанный день недели, не позднее сегодня. Дата должна соответствовать <code>weekday</code>. Это ответ по плану уборки, а не подтверждение фактически выполненного выхода: отдельного журнала уборки в задании нет.</p>
+<p>В квартальном отчёте тариф считается <strong>за одного гостя за календарную ночь</strong>; выезд в день заезда — минимум сутки. Для незакрытого проживания начисление включает сегодня. Ночи распределяются по кварталам; будущие дни не учитываются. Например, 31 марта — 2 апреля при 100 руб./ночь дают 100 руб. в I и 100 руб. во II квартале. <code>clients_count</code> — разные люди, <code>stays_count</code> — число их посещений. Это начисленный доход, без платёжного журнала.</p>
+<h2 id="32">Практика 3.2</h2>
+<p>Авторизованный пользователь читает; изменять может администратор.</p>
+<table>
+<thead>
+<tr>
+<th>Ресурс после <code>/api/practice/</code></th>
+<th>Поля</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>professions/</code></td>
+<td><code>title</code>, <code>description</code></td>
+</tr>
+<tr>
+<td><code>skills/</code></td>
+<td><code>title</code>; список/создание выполнены через APIView, детали — generic view</td>
+</tr>
+<tr>
+<td><code>warriors/</code></td>
+<td><code>name</code>, <code>race</code> (<code>s</code>, <code>d</code>, <code>t</code>), <code>level</code>, <code>profession_id</code> (может быть null), <code>skill_links</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>GET /api/practice/warriors/with-professions/</code> — воины с профессиями; <code>/with-skills/</code> — воины с навыками и уровнем владения. <code>GET /api/practice/warriors/{id}/</code> возвращает всё вместе. PUT/PATCH/DELETE реализованы для всех трёх ресурсов.</p>
+<p>Пример создания воина (id справочников берите из GET):</p>
+<pre><code class="language-json">{&quot;name&quot;:&quot;Учебный воин&quot;,&quot;race&quot;:&quot;s&quot;,&quot;level&quot;:5,&quot;profession_id&quot;:1,
+ &quot;skill_links&quot;:[{&quot;skill&quot;:1,&quot;level&quot;:3},{&quot;skill&quot;:2,&quot;level&quot;:2}]}
+</code></pre>
+<p><code>skill_links</code> при PATCH заменяет весь набор; если поле не передано, набор сохраняется. Пустой список очищает навыки. Повтор одного навыка, отрицательные уровни и неизвестная раса возвращают 400.</p>
+<h2 id="_4">Ошибки</h2>
+<table>
+<thead>
+<tr>
+<th>Код</th>
+<th>Значение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>400</td>
+<td>Неверные поля, даты, вместимость, пересечения или повтор действия</td>
+</tr>
+<tr>
+<td>401</td>
+<td>Нет действующего токена/входа</td>
+</tr>
+<tr>
+<td>403</td>
+<td>Недостаточно прав либо нет CSRF для сессионного запроса</td>
+</tr>
+<tr>
+<td>404</td>
+<td>Не найден id/адрес</td>
+</tr>
+<tr>
+<td>405</td>
+<td>Метод не предусмотрен; например GET на login_token вместо POST</td>
+</tr>
+<tr>
+<td>409</td>
+<td>Удаляемый объект используется связанными данными</td>
+</tr>
+</tbody>
+</table>
+<p>В JSON ошибки находятся сообщения о полях или <code>detail</code>. Реальные успешные ответы приведены в <a href="api_examples.html">HTTP-примерах</a>.</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        <link rel="canonical" href="https://alexander-prel.github.io/ITMO_ICT_WebDevelopment_2026-2027/lr3/api_examples.html">
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>Примеры запросов - Веб-программирование · Прель Александр · К3441</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="../index.html">Веб-программирование · Прель Александр · К3441</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="../index.html" class="nav-link">Главная</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Лабораторная работа 1</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../lr1/index.html" class="dropdown-item">Обзор</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/report.html" class="dropdown-item">Отчёт</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/guide.html" class="dropdown-item">Запуск</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/evidence.html" class="dropdown-item">Проверка</a>
+</li>
+                                    
+<li>
+    <a href="../lr1/source.html" class="dropdown-item">Код</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Лабораторная работа 2</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../lr2/index.html" class="dropdown-item">Обзор</a>
+</li>
+                                    
+<li>
+    <a href="../lr2/report.html" class="dropdown-item">Отчёт</a>
+</li>
+                                    
+<li>
+    <a href="../lr2/guide.html" class="dropdown-item">Запуск</a>
+</li>
+                                    
+<li>
+    <a href="../lr2/practices.html" class="dropdown-item">Практики</a>
+</li>
+                                    
+<li>
+    <a href="../lr2/evidence.html" class="dropdown-item">Проверка</a>
+</li>
+                                    
+<li>
+    <a href="../lr2/source.html" class="dropdown-item">Код</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Лабораторная работа 3</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="report.html" class="dropdown-item">Отчёт</a>
+</li>
+                                    
+<li>
+    <a href="schema.html" class="dropdown-item">Модель БД</a>
+</li>
+                                    
+<li>
+    <a href="api.html" class="dropdown-item">API</a>
+</li>
+                                    
+<li>
+    <a href="api_examples.html" class="dropdown-item active" aria-current="page">Примеры запросов</a>
+</li>
+                                    
+<li>
+    <a href="practices.html" class="dropdown-item">Практики</a>
+</li>
+                                    
+<li>
+    <a href="practice_queries.html" class="dropdown-item">Результаты ORM</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Лабораторная работа 4</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../lr4/index.html" class="dropdown-item">Отчёт и интерфейсы</a>
+</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="api.html" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="practices.html" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#http-3" class="nav-link">Реальные HTTP-ответы ЛР3</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#get-apiauthusersme" class="nav-link">GET /api/auth/users/me/</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#get-apipracticewarriorswith-professions" class="nav-link">GET /api/practice/warriors/with-professions/</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#get-apipracticewarriorswith-skills" class="nav-link">GET /api/practice/warriors/with-skills/</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#get-apihotelfloors" class="nav-link">GET /api/hotel/floors/</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#get-apihotelclients1" class="nav-link">GET /api/hotel/clients/1/</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#get-apihotelanalyticsroom-clientsstart2026-11-01end2026-12-11room1" class="nav-link">GET /api/hotel/analytics/room-clients/?start=2026-11-01&amp;end=2026-12-11&amp;room=1</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#get-apihotelanalyticscity-countcityd09cd0bed181d0bad0b2d0b0" class="nav-link">GET /api/hotel/analytics/city-count/?city=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#get-apihotelanalyticscleanersclient1weekday4on_date2026-12-11" class="nav-link">GET /api/hotel/analytics/cleaners/?client=1&amp;weekday=4&amp;on_date=2026-12-11</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#get-apihotelanalyticsfree-rooms" class="nav-link">GET /api/hotel/analytics/free-rooms/</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#get-apihotelanalyticsco-residentsstart2026-11-01end2026-12-11client1" class="nav-link">GET /api/hotel/analytics/co-residents/?start=2026-11-01&amp;end=2026-12-11&amp;client=1</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#get-apihotelanalyticsquarterlyquarter4" class="nav-link">GET /api/hotel/analytics/quarterly/?quarter=4</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="http-3">Реальные HTTP-ответы ЛР3</h1>
+<p>Снято: 2026-12-11T00:14:50+03:00.</p>
+<p>Вход выполнен учебным администратором; токен остаётся в памяти программы и в документ не попадает. Все сведения вымышлены.</p>
+<h2 id="get-apiauthusersme">GET <code>/api/auth/users/me/</code></h2>
+<p>HTTP <strong>200</strong></p>
+<pre><code class="language-json">{
+  &quot;id&quot;: 1,
+  &quot;username&quot;: &quot;admin&quot;,
+  &quot;email&quot;: &quot;&quot;,
+  &quot;first_name&quot;: &quot;Администратор&quot;,
+  &quot;last_name&quot;: &quot;Демо&quot;,
+  &quot;is_staff&quot;: true
+}
+</code></pre>
+<h2 id="get-apipracticewarriorswith-professions">GET <code>/api/practice/warriors/with-professions/</code></h2>
+<p>HTTP <strong>200</strong></p>
+<pre><code class="language-json">{
+  &quot;count&quot;: 3,
+  &quot;next&quot;: null,
+  &quot;previous&quot;: null,
+  &quot;results&quot;: [
+    {
+      &quot;id&quot;: 1,
+      &quot;name&quot;: &quot;Алексей Учебный&quot;,
+      &quot;race&quot;: &quot;s&quot;,
+      &quot;level&quot;: 10,
+      &quot;profession&quot;: {
+        &quot;id&quot;: 1,
+        &quot;title&quot;: &quot;Разработчик&quot;,
+        &quot;description&quot;: &quot;Разрабатывает приложения&quot;
+      }
+    },
+    {
+      &quot;id&quot;: 2,
+      &quot;name&quot;: &quot;Мария Примерова&quot;,
+      &quot;race&quot;: &quot;d&quot;,
+      &quot;level&quot;: 15,
+      &quot;profession&quot;: {
+        &quot;id&quot;: 2,
+        &quot;title&quot;: &quot;Аналитик&quot;,
+        &quot;description&quot;: &quot;Исследует данные&quot;
+      }
+    },
+    {
+      &quot;id&quot;: 3,
+      &quot;name&quot;: &quot;Олег Макетов&quot;,
+      &quot;race&quot;: &quot;t&quot;,
+      &quot;level&quot;: 20,
+      &quot;profession&quot;: {
+        &quot;id&quot;: 1,
+        &quot;title&quot;: &quot;Разработчик&quot;,
+        &quot;description&quot;: &quot;Разрабатывает приложения&quot;
+      }
+    }
+  ]
+}
+</code></pre>
+<h2 id="get-apipracticewarriorswith-skills">GET <code>/api/practice/warriors/with-skills/</code></h2>
+<p>HTTP <strong>200</strong></p>
+<pre><code class="language-json">{
+  &quot;count&quot;: 3,
+  &quot;next&quot;: null,
+  &quot;previous&quot;: null,
+  &quot;results&quot;: [
+    {
+      &quot;id&quot;: 1,
+      &quot;name&quot;: &quot;Алексей Учебный&quot;,
+      &quot;race&quot;: &quot;s&quot;,
+      &quot;level&quot;: 10,
+      &quot;skills&quot;: [
+        {
+          &quot;skill&quot;: {
+            &quot;id&quot;: 1,
+            &quot;title&quot;: &quot;Python&quot;
+          },
+          &quot;level&quot;: 5
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: 2,
+      &quot;name&quot;: &quot;Мария Примерова&quot;,
+      &quot;race&quot;: &quot;d&quot;,
+      &quot;level&quot;: 15,
+      &quot;skills&quot;: [
+        {
+          &quot;skill&quot;: {
+            &quot;id&quot;: 1,
+            &quot;title&quot;: &quot;Python&quot;
+          },
+          &quot;level&quot;: 8
+        },
+        {
+          &quot;skill&quot;: {
+            &quot;id&quot;: 2,
+            &quot;title&quot;: &quot;SQL&quot;
+          },
+          &quot;level&quot;: 8
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: 3,
+      &quot;name&quot;: &quot;Олег Макетов&quot;,
+      &quot;race&quot;: &quot;t&quot;,
+      &quot;level&quot;: 20,
+      &quot;skills&quot;: [
+        {
+          &quot;skill&quot;: {
+            &quot;id&quot;: 1,
+            &quot;title&quot;: &quot;Python&quot;
+          },
+          &quot;level&quot;: 11
+        },
+        {
+          &quot;skill&quot;: {
+            &quot;id&quot;: 2,
+            &quot;title&quot;: &quot;SQL&quot;
+          },
+          &quot;level&quot;: 11
+        },
+        {
+          &quot;skill&quot;: {
+            &quot;id&quot;: 3,
+            &quot;title&quot;: &quot;Командная работа&quot;
+          },
+          &quot;level&quot;: 11
+        }
+      ]
+    }
+  ]
+}
+</code></pre>
+<h2 id="get-apihotelfloors">GET <code>/api/hotel/floors/</code></h2>
+<p>HTTP <strong>200</strong></p>
+<pre><code class="language-json">{
+  &quot;count&quot;: 2,
+  &quot;next&quot;: null,
+  &quot;previous&quot;: null,
+  &quot;results&quot;: [
+    {
+      &quot;id&quot;: 1,
+      &quot;number&quot;: 1,
+      &quot;description&quot;: &quot;&quot;,
+      &quot;rooms&quot;: [
+        {
+          &quot;id&quot;: 1,
+          &quot;number&quot;: &quot;101&quot;,
+          &quot;phone&quot;: &quot;+7-000-000-101&quot;,
+          &quot;floor&quot;: 1,
+          &quot;floor_number&quot;: 1,
+          &quot;room_type&quot;: {
+            &quot;id&quot;: 1,
+            &quot;title&quot;: &quot;Одноместный&quot;,
+            &quot;capacity&quot;: 1,
+            &quot;daily_rate&quot;: &quot;3150.00&quot;
+          }
+        },
+        {
+          &quot;id&quot;: 2,
+          &quot;number&quot;: &quot;102&quot;,
+          &quot;phone&quot;: &quot;+7-000-000-102&quot;,
+          &quot;floor&quot;: 1,
+          &quot;floor_number&quot;: 1,
+          &quot;room_type&quot;: {
+            &quot;id&quot;: 2,
+            &quot;title&quot;: &quot;Двухместный&quot;,
+            &quot;capacity&quot;: 2,
+            &quot;daily_rate&quot;: &quot;2200.00&quot;
+          }
+        },
+        {
+          &quot;id&quot;: 3,
+          &quot;number&quot;: &quot;103&quot;,
+          &quot;phone&quot;: &quot;+7-000-000-103&quot;,
+          &quot;floor&quot;: 1,
+          &quot;floor_number&quot;: 1,
+          &quot;room_type&quot;: {
+            &quot;id&quot;: 3,
+            &quot;title&quot;: &quot;Трёхместный&quot;,
+            &quot;capacity&quot;: 3,
+            &quot;daily_rate&quot;: &quot;1800.00&quot;
+          }
+        },
+        {
+          &quot;id&quot;: 7,
+          &quot;number&quot;: &quot;Т7288096&quot;,
+          &quot;phone&quot;: &quot;555-0001&quot;,
+          &quot;floor&quot;: 1,
+          &quot;floor_number&quot;: 1,
+          &quot;room_type&quot;: {
+            &quot;id&quot;: 1,
+            &quot;title&quot;: &quot;Одноместный&quot;,
+            &quot;capacity&quot;: 1,
+            &quot;daily_rate&quot;: &quot;3150.00&quot;
+          }
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: 2,
+      &quot;number&quot;: 2,
+      &quot;description&quot;: &quot;&quot;,
+      &quot;rooms&quot;: [
+        {
+          &quot;id&quot;: 4,
+          &quot;number&quot;: &quot;201&quot;,
+          &quot;phone&quot;: &quot;+7-000-000-201&quot;,
+          &quot;floor&quot;: 2,
+          &quot;floor_number&quot;: 2,
+          &quot;room_type&quot;: {
+            &quot;id&quot;: 1,
+            &quot;title&quot;: &quot;Одноместный&quot;,
+            &quot;capacity&quot;: 1,
+            &quot;daily_rate&quot;: &quot;3150.00&quot;
+          }
+        },
+        {
+          &quot;id&quot;: 5,
+          &quot;number&quot;: &quot;202&quot;,
+          &quot;phone&quot;: &quot;+7-000-000-202&quot;,
+          &quot;floor&quot;: 2,
+          &quot;floor_number&quot;: 2,
+          &quot;room_type&quot;: {
+            &quot;id&quot;: 2,
+            &quot;title&quot;: &quot;Двухместный&quot;,
+            &quot;capacity&quot;: 2,
+            &quot;daily_rate&quot;: &quot;2200.00&quot;
+          }
+        },
+        {
+          &quot;id&quot;: 6,
+          &quot;number&quot;: &quot;203&quot;,
+          &quot;phone&quot;: &quot;+7-000-000-203&quot;,
+          &quot;floor&quot;: 2,
+          &quot;floor_number&quot;: 2,
+          &quot;room_type&quot;: {
+            &quot;id&quot;: 3,
+            &quot;title&quot;: &quot;Трёхместный&quot;,
+            &quot;capacity&quot;: 3,
+            &quot;daily_rate&quot;: &quot;1800.00&quot;
+          }
+        }
+      ]
+    }
+  ]
+}
+</code></pre>
+<h2 id="get-apihotelclients1">GET <code>/api/hotel/clients/1/</code></h2>
+<p>HTTP <strong>200</strong></p>
+<pre><code class="language-json">{
+  &quot;id&quot;: 1,
+  &quot;passport_number&quot;: &quot;DEMO-LR3-001&quot;,
+  &quot;last_name&quot;: &quot;Примеров&quot;,
+  &quot;first_name&quot;: &quot;Олег&quot;,
+  &quot;patronymic&quot;: &quot;&quot;,
+  &quot;city&quot;: &quot;Москва&quot;,
+  &quot;home_address&quot;: &quot;Учебная улица, дом 1&quot;,
+  &quot;stays&quot;: [
+    {
+      &quot;id&quot;: 1,
+      &quot;client&quot;: 1,
+      &quot;client_name&quot;: &quot;Примеров Олег&quot;,
+      &quot;room&quot;: 1,
+      &quot;room_number&quot;: &quot;101&quot;,
+      &quot;check_in&quot;: &quot;2026-12-08T14:00:00+03:00&quot;,
+      &quot;check_out&quot;: null,
+      &quot;daily_rate&quot;: &quot;3000.00&quot;
+    }
+  ],
+  &quot;rooms&quot;: [
+    {
+      &quot;id&quot;: 1,
+      &quot;number&quot;: &quot;101&quot;
+    }
+  ]
+}
+</code></pre>
+<h2 id="get-apihotelanalyticsroom-clientsstart2026-11-01end2026-12-11room1">GET <code>/api/hotel/analytics/room-clients/?start=2026-11-01&amp;end=2026-12-11&amp;room=1</code></h2>
+<p>HTTP <strong>200</strong></p>
+<pre><code class="language-json">{
+  &quot;room&quot;: &quot;101&quot;,
+  &quot;start&quot;: &quot;2026-11-01&quot;,
+  &quot;end&quot;: &quot;2026-12-11&quot;,
+  &quot;clients_count&quot;: 1,
+  &quot;stays&quot;: [
+    {
+      &quot;id&quot;: 1,
+      &quot;client&quot;: 1,
+      &quot;client_name&quot;: &quot;Примеров Олег&quot;,
+      &quot;room&quot;: 1,
+      &quot;room_number&quot;: &quot;101&quot;,
+      &quot;check_in&quot;: &quot;2026-12-08T14:00:00+03:00&quot;,
+      &quot;check_out&quot;: null,
+      &quot;daily_rate&quot;: &quot;3000.00&quot;
+    }
+  ]
+}
+</code></pre>
+<h2 id="get-apihotelanalyticscity-countcityd09cd0bed181d0bad0b2d0b0">GET <code>/api/hotel/analytics/city-count/?city=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0</code></h2>
+<p>HTTP <strong>200</strong></p>
+<pre><code class="language-json">{
+  &quot;city&quot;: &quot;Москва&quot;,
+  &quot;clients_count&quot;: 2
+}
+</code></pre>
+<h2 id="get-apihotelanalyticscleanersclient1weekday4on_date2026-12-11">GET <code>/api/hotel/analytics/cleaners/?client=1&amp;weekday=4&amp;on_date=2026-12-11</code></h2>
+<p>HTTP <strong>200</strong></p>
+<pre><code class="language-json">{
+  &quot;client&quot;: 1,
+  &quot;on_date&quot;: &quot;2026-12-11&quot;,
+  &quot;weekday&quot;: 4,
+  &quot;results&quot;: [
+    {
+      &quot;room&quot;: &quot;101&quot;,
+      &quot;stay&quot;: 1,
+      &quot;schedules&quot;: [
+        {
+          &quot;id&quot;: 5,
+          &quot;employee&quot;: 1,
+          &quot;employee_name&quot;: &quot;Чистова Демо&quot;,
+          &quot;floor&quot;: 1,
+          &quot;floor_number&quot;: 1,
+          &quot;weekday&quot;: 4,
+          &quot;weekday_name&quot;: &quot;Пятница&quot;,
+          &quot;effective_from&quot;: &quot;2026-09-12&quot;,
+          &quot;effective_to&quot;: null
+        }
+      ]
+    }
+  ]
+}
+</code></pre>
+<h2 id="get-apihotelanalyticsfree-rooms">GET <code>/api/hotel/analytics/free-rooms/</code></h2>
+<p>HTTP <strong>200</strong></p>
+<pre><code class="language-json">{
+  &quot;as_of&quot;: &quot;2026-12-10T21:14:50.532722Z&quot;,
+  &quot;free_rooms_count&quot;: 5,
+  &quot;free_beds_count&quot;: 10,
+  &quot;rooms&quot;: [
+    {
+      &quot;id&quot;: 1,
+      &quot;number&quot;: &quot;101&quot;,
+      &quot;occupied&quot;: 1,
+      &quot;capacity&quot;: 1,
+      &quot;free_beds&quot;: 0
+    },
+    {
+      &quot;id&quot;: 2,
+      &quot;number&quot;: &quot;102&quot;,
+      &quot;occupied&quot;: 0,
+      &quot;capacity&quot;: 2,
+      &quot;free_beds&quot;: 2
+    },
+    {
+      &quot;id&quot;: 3,
+      &quot;number&quot;: &quot;103&quot;,
+      &quot;occupied&quot;: 0,
+      &quot;capacity&quot;: 3,
+      &quot;free_beds&quot;: 3
+    },
+    {
+      &quot;id&quot;: 4,
+      &quot;number&quot;: &quot;201&quot;,
+      &quot;occupied&quot;: 0,
+      &quot;capacity&quot;: 1,
+      &quot;free_beds&quot;: 1
+    },
+    {
+      &quot;id&quot;: 5,
+      &quot;number&quot;: &quot;202&quot;,
+      &quot;occupied&quot;: 2,
+      &quot;capacity&quot;: 2,
+      &quot;free_beds&quot;: 0
+    },
+    {
+      &quot;id&quot;: 6,
+      &quot;number&quot;: &quot;203&quot;,
+      &quot;occupied&quot;: 0,
+      &quot;capacity&quot;: 3,
+      &quot;free_beds&quot;: 3
+    },
+    {
+      &quot;id&quot;: 7,
+      &quot;number&quot;: &quot;Т7288096&quot;,
+      &quot;occupied&quot;: 0,
+      &quot;capacity&quot;: 1,
+      &quot;free_beds&quot;: 1
+    }
+  ]
+}
+</code></pre>
+<h2 id="get-apihotelanalyticsco-residentsstart2026-11-01end2026-12-11client1">GET <code>/api/hotel/analytics/co-residents/?start=2026-11-01&amp;end=2026-12-11&amp;client=1</code></h2>
+<p>HTTP <strong>200</strong></p>
+<pre><code class="language-json">{
+  &quot;client&quot;: 1,
+  &quot;start&quot;: &quot;2026-11-01&quot;,
+  &quot;end&quot;: &quot;2026-12-11&quot;,
+  &quot;count&quot;: 2,
+  &quot;results&quot;: [
+    {
+      &quot;id&quot;: 3,
+      &quot;name&quot;: &quot;Макетов Иван&quot;,
+      &quot;city&quot;: &quot;Москва&quot;,
+      &quot;home_address&quot;: &quot;Учебная улица, дом 3&quot;
+    },
+    {
+      &quot;id&quot;: 2,
+      &quot;name&quot;: &quot;Учебная Анна&quot;,
+      &quot;city&quot;: &quot;Казань&quot;,
+      &quot;home_address&quot;: &quot;Учебная улица, дом 2&quot;
+    }
+  ]
+}
+</code></pre>
+<h2 id="get-apihotelanalyticsquarterlyquarter4">GET <code>/api/hotel/analytics/quarterly/?quarter=4</code></h2>
+<p>HTTP <strong>200</strong></p>
+<pre><code class="language-json">{
+  &quot;year&quot;: 2026,
+  &quot;quarter&quot;: 4,
+  &quot;start&quot;: &quot;2026-10-01&quot;,
+  &quot;end&quot;: &quot;2026-12-31&quot;,
+  &quot;as_of&quot;: &quot;2026-12-11&quot;,
+  &quot;currency&quot;: &quot;RUB&quot;,
+  &quot;billing&quot;: &quot;Тариф за гостя/ночь; начисленный доход, без учёта платежей&quot;,
+  &quot;rooms&quot;: [
+    {
+      &quot;room&quot;: 1,
+      &quot;number&quot;: &quot;101&quot;,
+      &quot;floor&quot;: 1,
+      &quot;stays_count&quot;: 1,
+      &quot;billed_guest_days&quot;: 4,
+      &quot;revenue&quot;: &quot;12000.00&quot;,
+      &quot;clients_count&quot;: 1
+    },
+    {
+      &quot;room&quot;: 2,
+      &quot;number&quot;: &quot;102&quot;,
+      &quot;floor&quot;: 1,
+      &quot;stays_count&quot;: 0,
+      &quot;billed_guest_days&quot;: 0,
+      &quot;revenue&quot;: &quot;0.00&quot;,
+      &quot;clients_count&quot;: 0
+    },
+    {
+      &quot;room&quot;: 3,
+      &quot;number&quot;: &quot;103&quot;,
+      &quot;floor&quot;: 1,
+      &quot;stays_count&quot;: 1,
+      &quot;billed_guest_days&quot;: 3,
+      &quot;revenue&quot;: &quot;5400.00&quot;,
+      &quot;clients_count&quot;: 1
+    },
+    {
+      &quot;room&quot;: 4,
+      &quot;number&quot;: &quot;201&quot;,
+      &quot;floor&quot;: 2,
+      &quot;stays_count&quot;: 1,
+      &quot;billed_guest_days&quot;: 3,
+      &quot;revenue&quot;: &quot;9000.00&quot;,
+      &quot;clients_count&quot;: 1
+    },
+    {
+      &quot;room&quot;: 5,
+      &quot;number&quot;: &quot;202&quot;,
+      &quot;floor&quot;: 2,
+      &quot;stays_count&quot;: 2,
+      &quot;billed_guest_days&quot;: 5,
+      &quot;revenue&quot;: &quot;11000.00&quot;,
+      &quot;clients_count&quot;: 2
+    },
+    {
+      &quot;room&quot;: 6,
+      &quot;number&quot;: &quot;203&quot;,
+      &quot;floor&quot;: 2,
+      &quot;stays_count&quot;: 0,
+      &quot;billed_guest_days&quot;: 0,
+      &quot;revenue&quot;: &quot;0.00&quot;,
+      &quot;clients_count&quot;: 0
+    },
+    {
+      &quot;room&quot;: 7,
+      &quot;number&quot;: &quot;Т7288096&quot;,
+      &quot;floor&quot;: 1,
+      &quot;stays_count&quot;: 0,
+      &quot;billed_guest_days&quot;: 0,
+      &quot;revenue&quot;: &quot;0.00&quot;,
+      &quot;clients_count&quot;: 0
+    }
+  ],
+  &quot;floors&quot;: [
+    {
+      &quot;id&quot;: 2,
+      &quot;number&quot;: 2,
+      &quot;rooms_count&quot;: 3
+    },
+    {
+      &quot;id&quot;: 1,
+      &quot;number&quot;: 1,
+      &quot;rooms_count&quot;: 4
+    }
+  ],
+  &quot;total_revenue&quot;: &quot;37400.00&quot;
+}
+</code></pre></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>
